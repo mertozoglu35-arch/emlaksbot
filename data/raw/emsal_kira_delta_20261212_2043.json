@@ -1,0 +1,98 @@
+[
+  {
+    "il": "Aydın",
+    "ilce": "Söke",
+    "mahalle": "Yenicamii",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 20000,
+    "medyan_kira_tl": 32500,
+    "max_kira_tl": 36000,
+    "ornek_sayisi": 5,
+    "kaynak": "emlakjet",
+    "not": "Söke Yenicamii 2+1 canlı kiralık taraması (5 örnek)"
+  },
+  {
+    "il": "Manisa",
+    "ilce": "Akhisar",
+    "mahalle": "Reşat Bey",
+    "oda_tipi": "3+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 20000,
+    "max_kira_tl": 33000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Akhisar Reşat Bey 3+1 canlı kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 20250,
+    "max_kira_tl": 33000,
+    "ornek_sayisi": 14,
+    "kaynak": "emlakjet",
+    "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (14 örnek)"
+  },
+  {
+    "il": "Manisa",
+    "ilce": "Şehzadeler",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 23500,
+    "max_kira_tl": 52000,
+    "ornek_sayisi": 19,
+    "kaynak": "emlakjet",
+    "not": "Şehzadeler ilçe geneli 2+1 canlı kiralık taraması (19 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Kemalpaşa",
+    "mahalle": "Genel",
+    "oda_tipi": "3+1",
+    "min_kira_tl": 25000,
+    "medyan_kira_tl": 34000,
+    "max_kira_tl": 45000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Kemalpaşa ilçe geneli 3+1 canlı kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Konak",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 20000,
+    "medyan_kira_tl": 30000,
+    "max_kira_tl": 75000,
+    "ornek_sayisi": 19,
+    "kaynak": "emlakjet",
+    "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (19 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Torbalı",
+    "mahalle": "Cumhuriyet",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 16000,
+    "medyan_kira_tl": 18000,
+    "max_kira_tl": 20000,
+    "ornek_sayisi": 5,
+    "kaynak": "emlakjet",
+    "not": "Torbalı Cumhuriyet 2+1 canlı kiralık taraması (5 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Çiğli",
+    "mahalle": "Genel",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 17000,
+    "medyan_kira_tl": 27000,
+    "max_kira_tl": 45000,
+    "ornek_sayisi": 19,
+    "kaynak": "emlakjet",
+    "not": "Çiğli ilçe geneli 1+1 canlı kiralık taraması (19 örnek)"
+  }
+]
