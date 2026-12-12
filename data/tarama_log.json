@@ -1,0 +1,99 @@
+{
+  "son_kontrol_zamani": "2026-12-12T13:15:51",
+  "son_portal_durumlari": {
+    "sahibinden": {
+      "durum": "ok",
+      "tarih": "2026-12-12T12:31:16"
+    },
+    "emlakjet": {
+      "durum": "ok",
+      "tarih": "2026-12-12T12:31:16"
+    },
+    "hepsiemlak": {
+      "durum": "ok",
+      "tarih": "2026-12-12T12:31:16"
+    },
+    "zingat": {
+      "durum": "redirect_hepsiemlak",
+      "tarih": "2026-12-12T10:39:11"
+    }
+  },
+  "loglar": [
+    {
+      "tarih": "2026-12-12T10:39:11",
+      "mod": "saatlik_delta",
+      "portal_durumlari": {
+        "sahibinden": "ok",
+        "emlakjet": "ok",
+        "hepsiemlak": "ok"
+      },
+      "taranan_liste_sayisi": 46,
+      "detay_acilan_sayisi": 0,
+      "yeni_ilan": 0,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 0,
+      "not": "Saatlik delta ilk indeks ve pano yukseltme testi"
+    },
+    {
+      "tarih": "2026-12-12T11:11:01",
+      "mod": "saatlik_delta",
+      "portal_durumlari": {
+        "sahibinden": "cloudflare_skipped",
+        "emlakjet": "ok",
+        "hepsiemlak": "cloudflare_skipped"
+      },
+      "taranan_liste_sayisi": 90,
+      "detay_acilan_sayisi": 32,
+      "yeni_ilan": 15,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 2,
+      "not": ""
+    },
+    {
+      "tarih": "2026-12-12T11:49:19",
+      "mod": "30dk_delta",
+      "portal_durumlari": {
+        "sahibinden": "cloudflare_skipped",
+        "emlakjet": "ok",
+        "hepsiemlak": "cloudflare_skipped"
+      },
+      "taranan_liste_sayisi": 142,
+      "detay_acilan_sayisi": 66,
+      "yeni_ilan": 12,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 3,
+      "not": "Yeni bölge odağı (Salihli/İzmir aksı) + yaş/yakınlık puanlama güncellemesi"
+    },
+    {
+      "tarih": "2026-12-12T12:31:16",
+      "mod": "30dk_delta",
+      "portal_durumlari": {
+        "sahibinden": "ok",
+        "emlakjet": "ok",
+        "hepsiemlak": "ok"
+      },
+      "taranan_liste_sayisi": 277,
+      "detay_acilan_sayisi": 82,
+      "yeni_ilan": 15,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 4,
+      "not": "Yeni bölge odağı (Salihli/İzmir aksı) + Sahibinden & Hepsiemlak yerleşik tarayıcı canlı taraması"
+    },
+    {
+      "tarih": "2026-12-12T13:15:51",
+      "mod": "tam_tarama",
+      "portal_durumlari": {
+        "sahibinden": "ok",
+        "emlakjet": "ok",
+        "hepsiemlak": "ok",
+        "zingat": "redirect_hepsiemlak"
+      },
+      "taranan_liste_sayisi": 0,
+      "detay_acilan_sayisi": 0,
+      "yeni_ilan": 0,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 0,
+      "not": ""
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "butce": {
+    "max_fiyat_tl": 2000000,
+    "oncelikli_max_fiyat_tl": 1500000,
+    "supheli_dusuk_m2_orani": 0.65
+  },
+  "bolgeler": {
+    "oncelik_1": {
+      "İzmir": [
+        "Buca",
+        "Konak",
+        "Karabağlar",
+        "Bayraklı",
+        "Bornova",
+        "Çiğli",
+        "Menemen",
+        "Torbalı",
+        "Kemalpaşa",
+        "Aliağa",
+        "Tire",
+        "Ödemiş"
+      ]
+    },
+    "oncelik_2": {
+      "Manisa": [
+        "Salihli",
+        "Turgutlu",
+        "Yunusemre",
+        "Şehzadeler",
+        "Akhisar",
+        "Ahmetli",
+        "Saruhanlı"
+      ]
+    },
+    "oncelik_3": {
+      "Aydın": [
+        "Efeler",
+        "İncirliova",
+        "Germencik",
+        "Söke",
+        "Kuşadası"
+      ]
+    }
+  },
+  "oda_ve_buyukluk": {
+    "tercih_edilen_odalar": ["2+1", "2.5+1", "2+2", "3+1", "3+2", "4+1", "4+2"],
+    "izinli_1_1_min_net_m2": 55,
+    "elenen_odalar": ["Stüdyo (1+0)", "1+0", "Stüdyo"]
+  },
+  "kira_ve_getiri": {
+    "hedef_aylik_kira_min_tl": 20000,
+    "hedef_aylik_kira_ideal_tl": 25000,
+    "tam_puan_amortisman_yil": 10.0,
+    "kabul_edilebilir_amortisman_yil": 15.0
+  },
+  "kredi_parametreleri": {
+    "bddk_2_ev_kurali": "19 Kasım 2026 BDDK düzenlemesi: 5M TL altı konutlarda C-B-A enerji sınıfı / 2010+ binalarda %80-%90 LTV avantajı",
+    "ltv_standart_oran": 0.70,
+    "ltv_enerji_avantajli_oran": 0.80,
+    "ltv_maksimum_a_b_sinifi_oran": 0.90,
+    "tahmini_aylik_faiz_orani": 0.0289,
+    "vade_ay": 120
+  },
+  "tapu_ve_eleme_kurallari": {
+    "izinli_tapu_durumlari": [
+      "Kat Mülkiyeti",
+      "Kat Mülkiyetli",
+      "Kat İrtifakı",
+      "Kat İrtifaklı"
+    ],
+    "yasakli_tapu_kelimeleri": [
+      "arsa tapu",
+      "hisseli tapu",
+      "kooperatif hisse",
+      "kooperatiften",
+      "zilliyet",
+      "tahsis",
+      "tarla",
+      "devremülk",
+      "ofis",
+      "büro",
+      "depo",
+      "dükkan",
+      "işyeri"
+    ],
+    "yasakli_aciklama_kelimeleri": [
+      "imar barışı",
+      "yapı kayıt belgesi",
+      "hacizli",
+      "icralık",
+      "icradan",
+      "satılık hisse",
+      "hisseli",
+      "arsa tapulu",
+      "krediye uygun değil",
+      "kredi çıkmaz",
+      "nakit satılık",
+      "ağır tadilat",
+      "komple tadilat",
+      "harabe",
+      "metruk",
+      "rutubet",
+      "nem sorunu"
+    ],
+    "yasakli_katlar": [
+      "Bodrum",
+      "Bodrum Kat",
+      "Kot 2",
+      "Kot -2",
+      "Kot 3",
+      "Kot -3",
+      "Kot 4",
+      "Kot -4",
+      "Yarı Bodrum",
+      "Zemin Altı"
+    ]
+  },
+  "anti_yem_kurallari": {
+    "sablon_yem_kelimeleri": [
+      "finans ekibimiz",
+      "firmamıza özel kredi",
+      "kira garantili daire seçenekleri",
+      "hayalleriniz hedefimizdir",
+      "kira garantili",
+      "özel kredi oranları",
+      "kredi takip ekibimiz",
+      "tapu takip ekibimiz",
+      "anlaşmalı bankalarımızla",
+      "hem yatırım yapmak isteyenler hem de kendine konforlu"
+    ],
+    "bilgi_yok_sablonlari": [
+      "ilan hakkında detaylı bilgi için lütfen arayın",
+      "detaylı bilgi için bizleri arayınız",
+      "detaylı bilgi için arayınız"
+    ],
+    "piyasa_alti_iskonto_esigi": 0.40,
+    "ofis_yem_min_ilan_sayisi": 3
+  },
+  "skor_agirliklari": {
+    "kira_amortisman": 30,
+    "konum_kiralama_hizi": 25,
+    "tapu_kredi_enerji": 20,
+    "fiziksel_durum_kat": 15,
+    "fiyat_piyasa_avantaji": 10
+  },
+  "puanlama_bonus_ceza": {
+    "genc_bina_max_yas": 15,
+    "genc_bina_bonus_puan": 8.0,
+    "eski_bina_min_yas": 31,
+    "eski_bina_ceza_puan": -10.0,
+    "yakinlik_bonus_puan": 5.0,
+    "yakinlik_bonus_iller": ["İzmir"],
+    "yakinlik_bonus_ilceler": [
+      {"il": "Manisa", "ilce": "Salihli"},
+      {"il": "Manisa", "ilce": "Turgutlu"},
+      {"il": "Manisa", "ilce": "Yunusemre"},
+      {"il": "Manisa", "ilce": "Şehzadeler"}
+    ]
+  },
+  "otomasyon": {
+    "ad": "İzmir-Manisa Fırsat Avcısı (30 Dk | 08:00-23:00)",
+    "min_bildirim_puani": 75,
+    "mod": "30dk_delta",
+    "cron": "CRON_TZ=Europe/Istanbul */30 8-23 * * *",
+    "calisma_saatleri": "08:00-23:00",
+    "siralama": "en_yeni",
+    "max_liste_sayfa": 1,
+    "istek_arasi_bekleme_sn": 3,
+    "windows_bildirim_aktif": true,
+    "portallar": ["sahibinden", "emlakjet", "hepsiemlak"],
+    "tarayici_zorunlu_portallar": ["sahibinden", "hepsiemlak"],
+    "tarayici_tarama_kurali": "Sahibinden ve Hepsiemlak taramalarında asla terminal/Python HTTP isteği kullanma (Cloudflare 403); her zaman yerleşik tarayıcı (/browser) ile aktif oturumdan tara ve doğrulama/giriş gerekirse durakla."
+  }
+}

@@ -1,0 +1,100 @@
+name: Emlak Avcısı — 7/24 Bulut Delta Tarama
+
+on:
+  schedule:
+    # Türkiye saati (UTC+3) 08:00 - 23:00 arası her 30 dakikada bir
+    - cron: '*/30 5-20 * * *'
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: 'İl başına taranacak en fazla liste sayfası (1 veya 2)'
+        required: false
+        default: '1'
+      dry_run:
+        description: 'Sadece test çalıştırması yap (commit ve bildirim yapma)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: emlak-avcisi-cloud-scan
+  cancel-in-progress: false
+
+jobs:
+  delta-tarama:
+    name: Delta Tarama + Pano Güncelleme + Telegram Alarm
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Bağımlılıkları kur
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Playwright Chromium önbelleğini kontrol et
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Playwright Chromium tarayıcısını kur
+        run: |
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            playwright install chromium
+          fi
+          playwright install-deps chromium
+
+      - name: Bulut delta taramasını çalıştır (Sıfır AI Kotası)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ github.event.inputs.max_pages }}" != "" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --max-pages ${{ github.event.inputs.max_pages }}"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --dry-run"
+          fi
+          python scripts/tarayici.py --mode cloud $EXTRA_ARGS
+
+      - name: GitHub Pages panosunu (docs/index.html) eşitle
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          mkdir -p docs
+          if [ -f output/firsat_panosu.html ]; then
+            cp output/firsat_panosu.html docs/index.html
+          fi
+          touch docs/.nojekyll
+
+      - name: Güncel verileri ve canlı panoyu repoya kaydet
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "emlak-avcisi-bot"
+          git config user.email "actions@github.com"
+          git add data/ output/ docs/
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok, commit atlandı."
+          else
+            TS=$(TZ="Europe/Istanbul" date +"%d.%m.%Y %H:%M")
+            git commit -m "auto: delta tarama ve pano güncellemesi ($TS TSİ) [skip ci]"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push origin HEAD:"${{ github.ref_name }}"
+          fi

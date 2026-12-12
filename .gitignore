@@ -1,0 +1,24 @@
+# Gizli ortam değişkenleri
+.env
+.env.local
+
+# Yerel tarayıcı profili ve oturum çerezleri (ASLA repoya yükleme)
+.browser_profile/
+browser_profile/
+
+# Loglar ve geçici dosyalar
+logs/
+*.log
+*.tmp
+
+# Python önbellekleri ve sanal ortamlar
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db

@@ -1,0 +1,86 @@
+[
+  {
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Karabağlar",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 20000,
+    "medyan_kira_tl": 22000,
+    "max_kira_tl": 22500,
+    "ornek_sayisi": 3,
+    "kaynak": "emlakjet",
+    "not": "Karabağlar Karabağlar Mah. canlı 2+1 kiralık taraması (3 örnek)"
+  },
+  {
+    "il": "Aydın",
+    "ilce": "Nazilli",
+    "mahalle": "Sümer",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 8500,
+    "medyan_kira_tl": 13000,
+    "max_kira_tl": 16000,
+    "ornek_sayisi": 4,
+    "kaynak": "emlakjet",
+    "not": "Nazilli Sümer Mah. canlı 1+1 kiralık taraması (4 örnek)"
+  },
+  {
+    "il": "Aydın",
+    "ilce": "Nazilli",
+    "mahalle": "İsabeyli",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 12000,
+    "medyan_kira_tl": 12500,
+    "max_kira_tl": 13500,
+    "ornek_sayisi": 4,
+    "kaynak": "emlakjet",
+    "not": "Nazilli İsabeyli Mah. canlı 1+1 kiralık taraması (4 örnek)"
+  },
+  {
+    "il": "Manisa",
+    "ilce": "Akhisar",
+    "mahalle": "Atatürk",
+    "oda_tipi": "3+1",
+    "min_kira_tl": 20000,
+    "medyan_kira_tl": 25500,
+    "max_kira_tl": 34000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Akhisar Atatürk Mah. canlı 3+1 kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "Aydın",
+    "ilce": "Nazilli",
+    "mahalle": "Genel",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 8500,
+    "medyan_kira_tl": 13000,
+    "max_kira_tl": 20000,
+    "ornek_sayisi": 13,
+    "kaynak": "emlakjet",
+    "not": "Nazilli ilçe geneli 1+1 canlı kiralık taraması (13 örnek)"
+  },
+  {
+    "il": "Aydın",
+    "ilce": "Nazilli",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 7000,
+    "medyan_kira_tl": 17250,
+    "max_kira_tl": 28000,
+    "ornek_sayisi": 18,
+    "kaynak": "emlakjet",
+    "not": "Nazilli ilçe geneli 2+1 canlı kiralık taraması (18 örnek)"
+  },
+  {
+    "il": "Aydın",
+    "ilce": "Nazilli",
+    "mahalle": "Genel",
+    "oda_tipi": "3+1",
+    "min_kira_tl": 13000,
+    "medyan_kira_tl": 20000,
+    "max_kira_tl": 27000,
+    "ornek_sayisi": 19,
+    "kaynak": "emlakjet",
+    "not": "Nazilli ilçe geneli 3+1 canlı kiralık taraması (19 örnek)"
+  }
+]
