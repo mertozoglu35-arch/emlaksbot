@@ -19,3 +19,10 @@
 - **[YENİ İLAN] Manisa/Turgutlu (Albayrak)** — **1,700,000 TL** | **Puan: 80.6/100** | 2+1, 75 m² net, Kat Mülkiyeti | Emsal Kira: ~14,250 TL (9.9 yıl) | [İlana Git](https://www.hepsiemlak.com/manisa-turgutlu-albayrak-satilik/daire/165789-134)
 - **[YENİ İLAN] İzmir/Karabağlar (İhsan Alyanak)** — **1,800,000 TL** | **Puan: 78.0/100** | 1+1, 65 m² net, Kat Mülkiyeti | Emsal Kira: ~21,250 TL (7.1 yıl) | [İlana Git](https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981)
 - **[YENİ İLAN] Manisa/Salihli (Atatürk)** — **1,500,000 TL** | **Puan: 75.5/100** | 1+1, 60 m² net, Kat İrtifakı | Emsal Kira: ~20,000 TL (6.2 yıl) | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-akgul-is-merkezi-1-plus1-full-esyali-satilik-daire-firsat-1344847970/detay)
+
+## [12.12.2026 20:27] — 4 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] Manisa/Turgutlu (Yıldırım)** — **2,250,000 TL** | **Puan: 84.8/100** | 2+1, 70 m² net, Kat İrtifakı | Emsal Kira: ~21,000 TL (8.9 yıl) | [İlana Git](https://www.emlakjet.com/ilan/alankuyu-civari-21-daire-20138743)
+- **[YENİ İLAN] Manisa/Turgutlu (Yıldırım)** — **2,200,000 TL** | **Puan: 77.8/100** | 2+1, 90 m² net, Kat İrtifakı | Emsal Kira: ~21,000 TL (8.7 yıl) | [İlana Git](https://www.emlakjet.com/ilan/cumhuriyet-caddesinde-satilik-daire-20138761)
+- **[YENİ İLAN] Manisa/Turgutlu (Mustafa Kemal)** — **2,200,000 TL** | **Puan: 77.4/100** | 2+1, 70 m² net, Kat İrtifakı | Emsal Kira: ~19,750 TL (9.3 yıl) | [İlana Git](https://www.emlakjet.com/ilan/eymen-emlaktan-mustafa-kemal-mh-satilik-21-sifir-firsat-daire-20091618)
+- **[YENİ İLAN] İzmir/Karabağlar (Kibar)** — **2,250,000 TL** | **Puan: 76.5/100** | 2+1, 110 m² net, Kat Mülkiyeti | Emsal Kira: ~26,000 TL (7.2 yıl) | [İlana Git](https://www.emlakjet.com/ilan/turpadan-kibar-mahallesi-21-dogalgazli-masrafsiz-115-m2-satilik-20123799)
