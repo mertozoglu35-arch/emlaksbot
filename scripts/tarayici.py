@@ -362,6 +362,11 @@ def parse_emlakjet_detail_html(page_html: str, fallback_url: str) -> Optional[Di
     agent = obj.get("agent") or {}
     ofis_adi = agent.get("companyName") or agent.get("name") or None
 
+    raw_pga = obj.get("earthquakeRiskScore")
+    deprem_pga: Optional[float] = None
+    if isinstance(raw_pga, (int, float)) and 0.01 <= float(raw_pga) <= 2.0:
+        deprem_pga = round(float(raw_pga), 3)
+
     return {
         "portal": "emlakjet",
         "ilan_id": str(obj.get("id")),
@@ -386,7 +391,93 @@ def parse_emlakjet_detail_html(page_html: str, fallback_url: str) -> Optional[Di
         "aciklama": aciklama,
         "url": ilan_url,
         "ofis_adi": ofis_adi,
+        "deprem_pga": deprem_pga,
+        "endeksa_1y_prim_yuzde": None,
+        "mahalle_m2_ort_tl": None,
+        "ilce_m2_ort_tl": None,
+        "bolge_iskonto_yuzde": None,
     }
+
+
+def parse_emlakjet_endeksa_and_pga_text(body_text: str) -> Dict[str, Any]:
+    """
+    Emlakjet detay sayfasındaki canlı Endeksa Fiyat Değişimi + Bölge Ortalaması +
+    Bölgesel Yer İvmesi (PGA) bloklarını metinden ayrıştırır.
+    """
+    res: Dict[str, Any] = {
+        "deprem_pga": None,
+        "endeksa_1y_prim_yuzde": None,
+        "mahalle_m2_ort_tl": None,
+        "ilce_m2_ort_tl": None,
+        "bolge_iskonto_yuzde": None,
+    }
+    if not body_text:
+        return res
+
+    # 1) Bölgesel Yer İvmesi (PGA) örn: "Bölgesel Yer İvmesi (PGA) ... 0.435g"
+    m_pga = re.search(r"(?:Yer\s+İvmesi\s*\(PGA\)|PGA)[\s\S]{0,180}?(\d+[.,]\d+)\s*g\b", body_text, re.I)
+    if m_pga:
+        try:
+            val = float(m_pga.group(1).replace(",", "."))
+            if 0.01 <= val <= 2.0:
+                res["deprem_pga"] = round(val, 3)
+        except Exception:
+            pass
+
+    # 2) Endeksa son 1 yıllık m² değer artış oranı örn: "son 1 yılda +%39 arttı" veya "+%6,7 arttı"
+    m_1y = re.search(
+        r"son\s+1\s+y[ıi]lda[\s\n]*([+-])?\s*%\s*(\d+(?:[.,]\d+)?)[\s\n]*(artt[ıi]|azald[ıi]|de[ğg]i[şs]ti)",
+        body_text,
+        re.I,
+    )
+    if m_1y:
+        try:
+            sign_ch, num_s, verb = m_1y.group(1) or "+", m_1y.group(2), m_1y.group(3).lower()
+            val = float(num_s.replace(",", "."))
+            if sign_ch == "-" or "azal" in verb:
+                val = -abs(val)
+            res["endeksa_1y_prim_yuzde"] = round(val, 1)
+        except Exception:
+            pass
+
+    # 3) Bölge ortalamasına göre iskonto örn: "ortalamasından %36 daha uygun"
+    m_disc = re.search(
+        r"ortalamas[ıi]ndan\s*%\s*(\d+(?:[.,]\d+)?)\s*daha\s*(uygun|pahal[ıi])",
+        body_text,
+        re.I,
+    )
+    if m_disc:
+        try:
+            val = float(m_disc.group(1).replace(",", "."))
+            if "pahal" in m_disc.group(2).lower():
+                val = -abs(val)
+            res["bolge_iskonto_yuzde"] = round(val, 1)
+        except Exception:
+            pass
+
+    # 4) Mahalle ve ilçe m² ortalamaları: "Bu ilan | 30.000 TL/m² | Beşeylül Mahallesi | 46.811 TL/m² | Salihli | 40.092 TL/m²"
+    idx_bu = body_text.find("Bu ilan")
+    if idx_bu != -1:
+        snippet = body_text[idx_bu: idx_bu + 420]
+        m2_vals = [parse_price_int(x) for x in re.findall(r"(\d{1,3}(?:\.\d{3})+)\s*TL/m²", snippet)]
+        # m2_vals[0] = Bu ilan, m2_vals[1] = Mahalle ort., m2_vals[2] = İlçe ort.
+        if len(m2_vals) >= 2 and 5000 <= m2_vals[1] <= 500000:
+            res["mahalle_m2_ort_tl"] = m2_vals[1]
+        if len(m2_vals) >= 3 and 5000 <= m2_vals[2] <= 500000:
+            res["ilce_m2_ort_tl"] = m2_vals[2]
+
+    return res
+
+
+async def extract_emlakjet_live_widgets(page: Any) -> Dict[str, Any]:
+    """Endeksa ve Deprem PGA bileşenlerinin yüklenmesi için sayfayı kaydırır ve metni ayrıştırır."""
+    try:
+        await page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.55)")
+        await asyncio.sleep(1.3)
+        body_text = await page.evaluate("() => document.body ? document.body.innerText : ''")
+        return parse_emlakjet_endeksa_and_pga_text(body_text or "")
+    except Exception:
+        return {}
 
 
 async def scan_emlakjet(
@@ -480,10 +571,23 @@ async def scan_emlakjet(
             continue
         item = parse_emlakjet_detail_html(d_html, cand["url"])
         if item and item.get("fiyat_tl", 0) > 0:
+            live_w = await extract_emlakjet_live_widgets(page)
+            if item.get("deprem_pga") is None and live_w.get("deprem_pga") is not None:
+                item["deprem_pga"] = live_w["deprem_pga"]
+            for wk in ("endeksa_1y_prim_yuzde", "mahalle_m2_ort_tl", "ilce_m2_ort_tl", "bolge_iskonto_yuzde"):
+                if live_w.get(wk) is not None:
+                    item[wk] = live_w[wk]
             listings.append(item)
+            extra_info = []
+            if item.get("endeksa_1y_prim_yuzde") is not None:
+                extra_info.append(f"1Y:+%{item['endeksa_1y_prim_yuzde']}")
+            if item.get("deprem_pga") is not None:
+                extra_info.append(f"PGA:{item['deprem_pga']}g")
+            extra_s = f" | {' · '.join(extra_info)}" if extra_info else ""
             print(
                 f"  [emlakjet] + {cand['delta_reason']} | {item['ilan_id']} | "
-                f"{item['il']}/{item['ilce']} ({item['mahalle']}) | {item['oda_sayisi']} | {item['fiyat_tl']:,} TL"
+                f"{item['il']}/{item['ilce']} ({item['mahalle']}) | {item['oda_sayisi']} | "
+                f"{item['fiyat_tl']:,} TL{extra_s}"
             )
         await human_delay(base_delay)
 

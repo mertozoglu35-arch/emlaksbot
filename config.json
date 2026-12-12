@@ -58,6 +58,8 @@
     "ltv_standart_oran": 0.70,
     "ltv_enerji_avantajli_oran": 0.80,
     "ltv_maksimum_a_b_sinifi_oran": 0.90,
+    "kredi_aylik_faiz_orani": 0.0289,
+    "kredi_vade_ay": 120,
     "tahmini_aylik_faiz_orani": 0.0289,
     "vade_ay": 120
   },
@@ -156,6 +158,161 @@
       {"il": "Manisa", "ilce": "Yunusemre"},
       {"il": "Manisa", "ilce": "Şehzadeler"}
     ]
+  },
+  "bolge_buyume_katalizorleri": {
+    "İzmir/Buca": {
+      "varsayilan_1y_prim_yuzde": 32.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Üçyol–Buca Metro hattı, DEÜ Tınaztepe kampüsü ve yoğun öğrenci/kiracı talebi"
+    },
+    "İzmir/Bornova": {
+      "varsayilan_1y_prim_yuzde": 30.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Ege Üniversitesi, metro aksı ve güçlü beyaz yaka kiralama piyasası"
+    },
+    "İzmir/Bayraklı": {
+      "varsayilan_1y_prim_yuzde": 31.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Yeni kent merkezi, Şehir Hastanesi ve İZBAN aksı"
+    },
+    "İzmir/Çiğli": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Atatürk OSB, İZBAN + tramvay ve Katip Çelebi Üniversitesi aksı"
+    },
+    "İzmir/Menemen": {
+      "varsayilan_1y_prim_yuzde": 35.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "İZBAN, Kuzey İzmir konut büyüme koridoru ve serbest bölge/OSB"
+    },
+    "İzmir/Torbalı": {
+      "varsayilan_1y_prim_yuzde": 34.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "İZBAN, güçlü sanayi/OSB istihdam göçü ve hızlı nüfus artışı"
+    },
+    "İzmir/Aliağa": {
+      "varsayilan_1y_prim_yuzde": 34.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Petrokimya, liman ve OSB istihdamı + İZBAN ulaşım aksı"
+    },
+    "İzmir/Kemalpaşa": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "KOSBİ sanayi bölgesi ve İzmir–İstanbul otoyol lojistik aksı"
+    },
+    "İzmir/Konak": {
+      "varsayilan_1y_prim_yuzde": 25.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Kent merkezi, metro/tramvay erişimi ve yüksek kiralama hızı"
+    },
+    "İzmir/Karabağlar": {
+      "varsayilan_1y_prim_yuzde": 24.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Merkezi ulaşım, hastane yakını ve kentsel dönüşüm beklentisi"
+    },
+    "İzmir/Tire": {
+      "varsayilan_1y_prim_yuzde": 26.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "TOSBİ organize sanayi bölgesi ve gelişen ilçe merkezi"
+    },
+    "İzmir/Ödemiş": {
+      "varsayilan_1y_prim_yuzde": 21.0,
+      "potansiyel_seviye": "Sınırlı",
+      "katalizor": "Tarım ve yerel merkez ekonomisi; istikrarlı fakat sınırlı sermaye primi"
+    },
+    "Manisa/Salihli": {
+      "varsayilan_1y_prim_yuzde": 35.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Salihli OSB genişlemesi, İzmir–Ankara karayolu aksı ve jeotermal yatırımlar"
+    },
+    "Manisa/Turgutlu": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Turgutlu OSB, CBÜ Teknoloji Fakültesi ve İzmir'e 35 dk ulaşım aksı"
+    },
+    "Manisa/Yunusemre": {
+      "varsayilan_1y_prim_yuzde": 32.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Manisa OSB, CBÜ Muradiye Kampüsü ve modern konut büyümesi"
+    },
+    "Manisa/Şehzadeler": {
+      "varsayilan_1y_prim_yuzde": 26.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Manisa merkez idari/ticari aks ve OSB çalışan talebi"
+    },
+    "Manisa/Akhisar": {
+      "varsayilan_1y_prim_yuzde": 25.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Akhisar OSB ve İzmir–İstanbul otoyol bağlantısı"
+    },
+    "Manisa/Ahmetli": {
+      "varsayilan_1y_prim_yuzde": 20.0,
+      "potansiyel_seviye": "Sınırlı",
+      "katalizor": "Turgutlu–Salihli geçiş aksında küçük ölçekli yerleşim"
+    },
+    "Manisa/Saruhanlı": {
+      "varsayilan_1y_prim_yuzde": 22.0,
+      "potansiyel_seviye": "Sınırlı",
+      "katalizor": "Manisa OSB kuzey çeperi; orta-düşük likidite"
+    },
+    "Aydın/Efeler": {
+      "varsayilan_1y_prim_yuzde": 30.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Aydın il merkezi, ADÜ kampüsü ve Aydın–Denizli otoyolu"
+    },
+    "Aydın/İncirliova": {
+      "varsayilan_1y_prim_yuzde": 26.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Efeler banliyö aksı ve İzmir–Aydın ulaşım hattı"
+    },
+    "Aydın/Germencik": {
+      "varsayilan_1y_prim_yuzde": 21.0,
+      "potansiyel_seviye": "Sınırlı",
+      "katalizor": "Jeotermal/tarım ekonomisi; düşük ikincil piyasa hızı"
+    },
+    "Aydın/Söke": {
+      "varsayilan_1y_prim_yuzde": 27.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Söke OSB, ticaret merkezi ve Kuşadası/Didim kavşağı"
+    },
+    "Aydın/Kuşadası": {
+      "varsayilan_1y_prim_yuzde": 31.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Turizm, yıl boyu yerleşim göçü ve yüksek sermaye koruma gücü"
+    }
+  },
+  "deprem_risk_ayarlari": {
+    "dusuk_risk_max_yas": 10,
+    "orta_risk_max_yas": 25,
+    "yuksek_risk_min_yas": 26,
+    "yuksek_risk_min_pga": 0.40,
+    "yuksek_risk_ceza_puan": -6.0,
+    "ilce_pga_tablosu": {
+      "İzmir/Buca": 0.430,
+      "İzmir/Konak": 0.450,
+      "İzmir/Karabağlar": 0.440,
+      "İzmir/Bayraklı": 0.480,
+      "İzmir/Bornova": 0.460,
+      "İzmir/Çiğli": 0.470,
+      "İzmir/Menemen": 0.450,
+      "İzmir/Torbalı": 0.430,
+      "İzmir/Kemalpaşa": 0.420,
+      "İzmir/Aliağa": 0.440,
+      "İzmir/Tire": 0.450,
+      "İzmir/Ödemiş": 0.460,
+      "Manisa/Salihli": 0.435,
+      "Manisa/Turgutlu": 0.460,
+      "Manisa/Yunusemre": 0.480,
+      "Manisa/Şehzadeler": 0.480,
+      "Manisa/Akhisar": 0.430,
+      "Manisa/Ahmetli": 0.450,
+      "Manisa/Saruhanlı": 0.440,
+      "Aydın/Efeler": 0.520,
+      "Aydın/İncirliova": 0.530,
+      "Aydın/Germencik": 0.543,
+      "Aydın/Söke": 0.510,
+      "Aydın/Kuşadası": 0.490
+    }
   },
   "otomasyon": {
     "ad": "İzmir-Manisa Fırsat Avcısı (30 Dk | 08:00-23:00)",

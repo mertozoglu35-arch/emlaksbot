@@ -287,9 +287,15 @@ def deduplicate_listings(raw_listings: List[Dict[str, Any]]) -> List[Dict[str, A
         primary = dict(cl_sorted[0])
         primary["oda_sayisi"] = normalize_room(primary.get("oda_sayisi"))
 
-        # En zengin açıklamayı birleştir
+        # En zengin açıklamayı ve Endeksa/PGA telemetrisini birleştir
         best_desc = max((str(x.get("aciklama") or "") for x in cl_sorted), key=len)
         primary["aciklama"] = best_desc
+        for v2_key in ("deprem_pga", "endeksa_1y_prim_yuzde", "mahalle_m2_ort_tl", "ilce_m2_ort_tl", "bolge_iskonto_yuzde"):
+            if primary.get(v2_key) is None:
+                for x in cl_sorted:
+                    if x.get(v2_key) is not None:
+                        primary[v2_key] = x[v2_key]
+                        break
 
         portallar = []
         alt_linkler = []
@@ -755,14 +761,16 @@ def score_listing(
 
     skor_tapu = round(min(w_tapu, p_tapu * (w_tapu / 20.0)), 1)
 
-    # Kredi & Peşinat Hesabı
+    # Kredi, Peşinat & Gerçekçi Nakit Akışı Hesabı (BDDK 19 Kasım 2026 kuralı)
+    faiz_orani = float(kredi_cfg.get("kredi_aylik_faiz_orani", kredi_cfg.get("tahmini_aylik_faiz_orani", 0.0289)))
+    vade_ay = int(kredi_cfg.get("kredi_vade_ay", kredi_cfg.get("vade_ay", 120)))
     azami_kredi_min = int(round(fiyat * ltv_min / 5000.0) * 5000)
     azami_kredi_max = int(round(fiyat * ltv_max / 5000.0) * 5000)
     pesinat_min = fiyat - azami_kredi_max
     pesinat_max = fiyat - azami_kredi_min
-    taksit_max_kredi = calc_monthly_installment(
-        azami_kredi_max, kredi_cfg["tahmini_aylik_faiz_orani"], int(kredi_cfg["vade_ay"])
-    )
+    taksit_max_kredi = calc_monthly_installment(azami_kredi_max, faiz_orani, vade_ay)
+    kira_karsilama_orani_pct = round((gercekci_kira_tl / max(taksit_max_kredi, 1)) * 100.0, 1)
+    aylik_net_cepten_cikis_tl = int(taksit_max_kredi - gercekci_kira_tl)
 
     # --- 4) FİZİKSEL DURUM VE KAT (15 PUAN) ---
     w_fizik = cfg["skor_agirliklari"]["fiziksel_durum_kat"]
@@ -894,7 +902,116 @@ def score_listing(
         yakinlik_bonusu = yakinlik_bonus_val
         artilar.append(f"İzmir / Salihli–Turgutlu–Manisa Merkez yakınlık bonusu (+{yakinlik_bonus_val:g} puan)")
 
-    ham_toplam = skor_kira + skor_konum + skor_tapu + skor_fizik + skor_fiyat + bina_yasi_duzeltme + yakinlik_bonusu
+    # --- 7) V2: BÖLGE DEĞER ARTIŞ POTANSİYELİ (SERMAYE KAZANCI KATMANI) ---
+    kat_map_raw = cfg.get("bolge_buyume_katalizorleri", {})
+    kat_lookup = {
+        (ascii_key(k.split("/", 1)[0]), ascii_key(k.split("/", 1)[1])): v
+        for k, v in kat_map_raw.items()
+        if "/" in k
+    }
+    kat_info = kat_lookup.get(
+        (il_k, ilce_k),
+        {
+            "varsayilan_1y_prim_yuzde": 25.0,
+            "potansiyel_seviye": "Dengeli",
+            "katalizor": "Bölgesel konut piyasası standart büyüme eğilimi",
+        },
+    )
+    canli_1y_prim = item.get("endeksa_1y_prim_yuzde")
+    if canli_1y_prim is not None:
+        yillik_prim_yuzde = round(float(canli_1y_prim), 1)
+        prim_kaynagi = "Endeksa Canlı"
+    else:
+        yillik_prim_yuzde = round(float(kat_info.get("varsayilan_1y_prim_yuzde", 25.0)), 1)
+        prim_kaynagi = "İlçe Katalizör Tahmini"
+
+    potansiyel_rozeti = str(kat_info.get("potansiyel_seviye", "Dengeli"))
+    if canli_1y_prim is not None:
+        if yillik_prim_yuzde >= 32.0:
+            potansiyel_rozeti = "Yüksek Potansiyel"
+        elif yillik_prim_yuzde <= 15.0 and potansiyel_rozeti != "Yüksek Potansiyel":
+            potansiyel_rozeti = "Sınırlı"
+
+    mahalle_m2_ort_tl = item.get("mahalle_m2_ort_tl") or item.get("ilce_m2_ort_tl") or ref_m2
+    if item.get("bolge_iskonto_yuzde") is not None:
+        bolge_iskonto_yuzde = round(float(item["bolge_iskonto_yuzde"]), 1)
+        iskonto_kaynagi = "Endeksa Canlı"
+    else:
+        bolge_iskonto_yuzde = round((1.0 - (fiyat_m2 / max(float(mahalle_m2_ort_tl), 1.0))) * 100.0, 1)
+        iskonto_kaynagi = "İlçe m² Referansı"
+
+    toplam_yatirim_gucu_pct = round(yillik_brut_getiri_pct + yillik_prim_yuzde, 1)
+    bolge_potansiyel = {
+        "yillik_prim_yuzde": yillik_prim_yuzde,
+        "prim_kaynagi": prim_kaynagi,
+        "potansiyel_rozeti": potansiyel_rozeti,
+        "katalizor": str(kat_info.get("katalizor", "")),
+        "mahalle_m2_ort_tl": int(mahalle_m2_ort_tl),
+        "bolge_iskonto_yuzde": bolge_iskonto_yuzde,
+        "iskonto_kaynagi": iskonto_kaynagi,
+        "toplam_yatirim_gucu_pct": toplam_yatirim_gucu_pct,
+    }
+
+    # --- 8) V2: DEPREM & YAPISAL RİSK MATRİSİ (AFAD PGA × BİNA YAŞI) ---
+    dep_cfg = cfg.get("deprem_risk_ayarlari", {})
+    pga_lookup = {
+        (ascii_key(k.split("/", 1)[0]), ascii_key(k.split("/", 1)[1])): float(v)
+        for k, v in dep_cfg.get("ilce_pga_tablosu", {}).items()
+        if "/" in k
+    }
+    canli_pga = item.get("deprem_pga")
+    if canli_pga is not None:
+        pga_g = round(float(canli_pga), 3)
+        pga_kaynagi = "Emlakjet AFAD/PGA"
+    else:
+        pga_g = round(pga_lookup.get((il_k, ilce_k), 0.450), 3)
+        pga_kaynagi = "AFAD İlçe Ortalaması"
+
+    dusuk_max_yas = int(dep_cfg.get("dusuk_risk_max_yas", 10))
+    orta_max_yas = int(dep_cfg.get("orta_risk_max_yas", 25))
+    yuksek_min_yas = int(dep_cfg.get("yuksek_risk_min_yas", 26))
+    yuksek_min_pga = float(dep_cfg.get("yuksek_risk_min_pga", 0.40))
+    yuksek_ceza_cfg = float(dep_cfg.get("yuksek_risk_ceza_puan", -6.0))
+
+    deprem_risk_cezasi = 0.0
+    if age_yr is not None and age_yr <= dusuk_max_yas:
+        dep_seviye, dep_etiket, dep_renk = "dusuk", "Düşük Risk", "green"
+        dep_not = f"0–{dusuk_max_yas} yaş yeni yönetmelik binası (PGA {pga_g:.3f}g)"
+    elif age_yr is not None and age_yr >= yuksek_min_yas and pga_g >= yuksek_min_pga:
+        dep_seviye, dep_etiket, dep_renk = "yuksek", "Yüksek Risk", "red"
+        deprem_risk_cezasi = yuksek_ceza_cfg
+        dep_not = f"1999 öncesi ({age_yr}+ yaş) ve yüksek yer ivmesi (PGA {pga_g:.3f}g ≥ {yuksek_min_pga:.2f}g)"
+        uyarilar.insert(
+            0,
+            f"Yüksek Deprem / Yapısal Risk: {dep_not}. Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli ({deprem_risk_cezasi:g} puan).",
+        )
+    elif age_yr is not None and age_yr <= orta_max_yas:
+        dep_seviye, dep_etiket, dep_renk = "orta", "Orta Risk", "amber"
+        dep_not = f"11–{orta_max_yas} yaş (2000–2015 arası, PGA {pga_g:.3f}g)"
+    else:
+        dep_seviye, dep_etiket, dep_renk = "orta", "Orta Risk", "amber"
+        dep_not = f"Bina yaşı teyit edilmeli (PGA {pga_g:.3f}g)"
+
+    deprem_riski = {
+        "seviye": dep_seviye,
+        "etiket": dep_etiket,
+        "renk": dep_renk,
+        "pga_g": pga_g,
+        "pga_kaynagi": pga_kaynagi,
+        "aciklama": dep_not,
+        "ceza_puan": deprem_risk_cezasi,
+    }
+
+    ham_toplam = (
+        skor_kira
+        + skor_konum
+        + skor_tapu
+        + skor_fizik
+        + skor_fiyat
+        + bina_yasi_duzeltme
+        + yakinlik_bonusu
+        + deprem_risk_cezasi
+    )
     toplam_puan = round(max(0.0, min(100.0, ham_toplam)), 1)
 
     return {
@@ -911,6 +1028,8 @@ def score_listing(
         "satici_kira_iddiasi_tl": satici_kira_iddiasi,
         "amortisman_yil": amortisman_yil,
         "yillik_brut_getiri_pct": yillik_brut_getiri_pct,
+        "bolge_potansiyel": bolge_potansiyel,
+        "deprem_riski": deprem_riski,
         "kredi_ozeti": {
             "ltv_band": f"%{int(ltv_min*100)}–%{int(ltv_max*100)}",
             "azami_kredi_min_tl": azami_kredi_min,
@@ -918,6 +1037,10 @@ def score_listing(
             "gereken_pesinat_min_tl": pesinat_min,
             "gereken_pesinat_max_tl": pesinat_max,
             "tahmini_aylik_taksit_tl": taksit_max_kredi,
+            "kredi_aylik_faiz_orani": faiz_orani,
+            "kredi_vade_ay": vade_ay,
+            "kira_karsilama_orani_pct": kira_karsilama_orani_pct,
+            "aylik_net_cepten_cikis_tl": aylik_net_cepten_cikis_tl,
             "enerji_notu": enerji_notu,
         },
         "skor_detay": {
@@ -928,6 +1051,7 @@ def score_listing(
             "fiyat_piyasa_avantaji": skor_fiyat,
             "bina_yasi_duzeltme": bina_yasi_duzeltme,
             "yakinlik_bonusu": yakinlik_bonusu,
+            "deprem_risk_cezasi": deprem_risk_cezasi,
         },
         "toplam_puan": toplam_puan,
         "artilar": artilar,
@@ -1313,9 +1437,17 @@ def write_opportunities_csv(scored: List[Dict[str, Any]]) -> None:
         "emsal_kira_medyan_tl",
         "gercekci_kira_tl",
         "amortisman_yil",
+        "bolge_1y_prim_pct",
+        "bolge_potansiyel",
+        "toplam_yatirim_gucu_pct",
+        "deprem_riski",
+        "deprem_pga_g",
         "kredi_bandi",
         "azami_kredi_max_tl",
         "min_pesinat_tl",
+        "aylik_taksit_tl",
+        "kira_karsilama_pct",
+        "aylik_net_cepten_cikis_tl",
         "supheli_fiyat_uyarisi",
         "portallar",
         "baslik",
@@ -1345,9 +1477,17 @@ def write_opportunities_csv(scored: List[Dict[str, Any]]) -> None:
                     "emsal_kira_medyan_tl": x["emsal_kira"]["medyan_kira_tl"],
                     "gercekci_kira_tl": x["gercekci_aylik_kira_tl"],
                     "amortisman_yil": x["amortisman_yil"],
+                    "bolge_1y_prim_pct": x["bolge_potansiyel"]["yillik_prim_yuzde"],
+                    "bolge_potansiyel": x["bolge_potansiyel"]["potansiyel_rozeti"],
+                    "toplam_yatirim_gucu_pct": x["bolge_potansiyel"]["toplam_yatirim_gucu_pct"],
+                    "deprem_riski": x["deprem_riski"]["etiket"],
+                    "deprem_pga_g": x["deprem_riski"]["pga_g"],
                     "kredi_bandi": x["kredi_ozeti"]["ltv_band"],
                     "azami_kredi_max_tl": x["kredi_ozeti"]["azami_kredi_max_tl"],
                     "min_pesinat_tl": x["kredi_ozeti"]["gereken_pesinat_min_tl"],
+                    "aylik_taksit_tl": x["kredi_ozeti"]["tahmini_aylik_taksit_tl"],
+                    "kira_karsilama_pct": x["kredi_ozeti"]["kira_karsilama_orani_pct"],
+                    "aylik_net_cepten_cikis_tl": x["kredi_ozeti"]["aylik_net_cepten_cikis_tl"],
                     "supheli_fiyat_uyarisi": "EVET - Tapu/İskan Teyit Gerekli" if x["supheli_dusuk_fiyat"] else "Hayır",
                     "portallar": ", ".join(x.get("portallar", [])),
                     "baslik": x["baslik"],
@@ -1453,7 +1593,8 @@ def write_daily_summary_md(
             alts = ", ".join(f"{a['portal'].title()} ({a['fiyat_tl']:,} TL): {a['url']}" for a in x["alternatif_linkler"])
             lines.append(f"- **Alternatif Portal Linkleri:** {alts}")
         lines.append(f"- **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **{x['gercekci_aylik_kira_tl']:,} TL/ay** ({x['emsal_kira']['kaynak'].title()} — {x['emsal_kira']['eslesme_mahalle']}, {x['emsal_kira']['ornek_sayisi']} canlı kiralık ilan: min {x['emsal_kira']['min_kira_tl']:,} / medyan {x['emsal_kira']['medyan_kira_tl']:,} / max {x['emsal_kira']['max_kira_tl']:,} TL)")
-        lines.append(f"- **Kredi & Peşinat Özeti:** {x['kredi_ozeti']['enerji_notu']} → Azami Kredi: **{x['kredi_ozeti']['azami_kredi_min_tl']:,}–{x['kredi_ozeti']['azami_kredi_max_tl']:,} TL** | Min. Peşinat: **{x['kredi_ozeti']['gereken_pesinat_min_tl']:,} TL** | Tahmini Taksit (120 ay): ~{x['kredi_ozeti']['tahmini_aylik_taksit_tl']:,} TL/ay")
+        lines.append(f"- **Kredi & Nakit Akışı Özeti:** {x['kredi_ozeti']['enerji_notu']} → Azami Kredi: **{x['kredi_ozeti']['azami_kredi_min_tl']:,}–{x['kredi_ozeti']['azami_kredi_max_tl']:,} TL** | Min. Peşinat: **{x['kredi_ozeti']['gereken_pesinat_min_tl']:,} TL** | Taksit ({x['kredi_ozeti']['kredi_vade_ay']} ay): ~{x['kredi_ozeti']['tahmini_aylik_taksit_tl']:,} TL/ay | **Aylık Net Cepten Çıkış:** {x['kredi_ozeti']['aylik_net_cepten_cikis_tl']:,} TL (Kira Karşılama: %{x['kredi_ozeti']['kira_karsilama_orani_pct']})")
+        lines.append(f"- **Bölge Primi & Deprem Riski:** 1Y Prim **+%{x['bolge_potansiyel']['yillik_prim_yuzde']}** ({x['bolge_potansiyel']['potansiyel_rozeti']}, Toplam Yatırım Gücü: %{x['bolge_potansiyel']['toplam_yatirim_gucu_pct']}) · Deprem/Yaş: **{x['deprem_riski']['etiket']}** (PGA {x['deprem_riski']['pga_g']}g)")
         if x["uyarilar"]:
             lines.append("- **Risk Uyarıları:** " + " ; ".join(x["uyarilar"]))
         lines.append("")
@@ -1628,6 +1769,7 @@ def write_dashboard_html(
     }}
     .card:hover {{ transform: translateY(-2px); border-color: var(--accent); }}
     .card.suspicious {{ border-color: rgba(245, 158, 11, 0.55); }}
+    .card.high-quake {{ border-color: rgba(239, 68, 68, 0.65); }}
 
     .card-top {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }}
     .loc {{ font-size: 0.8rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }}
@@ -1650,6 +1792,29 @@ def write_dashboard_html(
     .badge.prio {{ background: rgba(34, 197, 94, 0.15); border-color: rgba(34, 197, 94, 0.4); color: #86efac; }}
     .badge.warn {{ background: rgba(245, 158, 11, 0.18); border-color: rgba(245, 158, 11, 0.55); color: #fde68a; }}
     .badge.multi {{ background: rgba(56, 189, 248, 0.18); border-color: rgba(56, 189, 248, 0.5); color: #7dd3fc; }}
+    .badge.risk-low {{ background: rgba(34, 197, 94, 0.16); border-color: rgba(34, 197, 94, 0.45); color: #86efac; }}
+    .badge.risk-mid {{ background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.45); color: #fde68a; }}
+    .badge.risk-high {{ background: rgba(239, 68, 68, 0.22); border-color: rgba(239, 68, 68, 0.68); color: #fecaca; }}
+    .badge.pot-high {{ background: rgba(16, 185, 129, 0.18); border-color: rgba(16, 185, 129, 0.5); color: #6ee7b7; }}
+    .badge.pot-mid {{ background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.4); color: #bae6fd; }}
+    .badge.pot-low {{ background: rgba(148, 163, 184, 0.14); border-color: rgba(148, 163, 184, 0.35); color: #cbd5e1; }}
+
+    .v2-strip {{
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      background: rgba(15, 23, 42, 0.65); border: 1px solid #26354d; border-radius: 10px; padding: 9px 11px;
+      font-size: 0.78rem;
+    }}
+    .v2-cell .v2-lbl {{ font-size: 0.68rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }}
+    .v2-cell .v2-val {{ font-weight: 700; margin-top: 2px; font-size: 0.85rem; }}
+    .v2-cell .v2-sub {{ font-size: 0.7rem; color: #94a3b8; margin-top: 2px; }}
+    .cashflow-row {{
+      margin-top: 7px; padding-top: 7px; border-top: 1px dashed #334155;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 0.8rem;
+    }}
+    .cf-out {{ font-weight: 800; color: #fbbf24; }}
+    .cf-out.good {{ color: #4ade80; }}
+    .cf-cov {{ font-weight: 700; color: #7dd3fc; }}
 
     .metrics {{
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
@@ -1742,6 +1907,7 @@ def write_dashboard_html(
         <label for="fSort">Sıralama</label>
         <select id="fSort">
           <option value="puan_desc">Yatırım Puanı (Yüksek → Düşük)</option>
+          <option value="cepten_asc">En Düşük Cepten Çıkış</option>
           <option value="fiyat_asc">Fiyat (Düşük → Yüksek)</option>
           <option value="amort_asc">Amortisman Süresi (En Kısa)</option>
           <option value="kira_desc">Emsal Kira (Yüksek → Düşük)</option>
@@ -1753,6 +1919,7 @@ def write_dashboard_html(
       </div>
       <div class="toggles">
         <label class="toggle-lbl"><input type="checkbox" id="tOnly24h" /> Sadece Son 24 Saat (Yeni / Fiyatı Düşen)</label>
+        <label class="toggle-lbl"><input type="checkbox" id="tHideHighQuake" /> Yüksek Deprem Risklileri (1999 Öncesi) Gizle</label>
         <label class="toggle-lbl"><input type="checkbox" id="tPrioBudget" /> Sadece ≤ 1.500.000 TL</label>
         <label class="toggle-lbl"><input type="checkbox" id="tHideSuspicious" /> Şüpheli Düşük Fiyatlıları Gizle</label>
         <label class="toggle-lbl"><input type="checkbox" id="tOnlyKatMulkiyet" /> Sadece Kat Mülkiyeti</label>
@@ -1799,6 +1966,7 @@ def write_dashboard_html(
     // Portal durum rozetleri
     const portalLabels = {{
       ok: ['Canlı OK', 'ok'],
+      cloud_skipped: ['Bulut Modu (Yerel Gerekli)', 'warn'],
       cloudflare_skipped: ['Cloudflare (Turda Atlandı)', 'warn'],
       blocked_429: ['HTTP 429 (Turda Atlandı)', 'warn'],
       login_required: ['Giriş Gerekli (Atlandı)', 'warn'],
@@ -1896,6 +2064,7 @@ def write_dashboard_html(
       const sort = document.getElementById('fSort').value;
       const q = document.getElementById('fSearch').value.trim().toLocaleLowerCase('tr-TR');
       const only24h = document.getElementById('tOnly24h').checked;
+      const hideHighQuake = document.getElementById('tHideHighQuake').checked;
       const onlyPrio = document.getElementById('tPrioBudget').checked;
       const hideSusp = document.getElementById('tHideSuspicious').checked;
       const onlyKM = document.getElementById('tOnlyKatMulkiyet').checked;
@@ -1908,6 +2077,7 @@ def write_dashboard_html(
         if (x.fiyat_tl > maxFiyat) return false;
         if (x.toplam_puan < minPuan) return false;
         if (only24h && !(x.son_24_saatte_yeni || x.son_24_saatte_fiyat_dustu || x.durum_degisimi === 'YENI' || x.durum_degisimi === 'FIYAT_DUSTU')) return false;
+        if (hideHighQuake && ((x.deprem_riski && x.deprem_riski.seviye === 'yuksek') || (x.bina_yasi_sayisal !== null && x.bina_yasi_sayisal >= 26))) return false;
         if (onlyPrio && x.fiyat_tl > DATA.config_priority_budget) return false;
         if (hideSusp && x.supheli_dusuk_fiyat) return false;
         if (onlyKM && !String(x.tapu_durumu || '').toLocaleLowerCase('tr-TR').includes('mülkiyet')) return false;
@@ -1920,6 +2090,11 @@ def write_dashboard_html(
       }});
 
       rows.sort((a, b) => {{
+        if (sort === 'cepten_asc') {{
+          const ca = (a.kredi_ozeti && a.kredi_ozeti.aylik_net_cepten_cikis_tl != null) ? a.kredi_ozeti.aylik_net_cepten_cikis_tl : 9999999;
+          const cb = (b.kredi_ozeti && b.kredi_ozeti.aylik_net_cepten_cikis_tl != null) ? b.kredi_ozeti.aylik_net_cepten_cikis_tl : 9999999;
+          return ca - cb;
+        }}
         if (sort === 'fiyat_asc') return a.fiyat_tl - b.fiyat_tl;
         if (sort === 'amort_asc') return a.amortisman_yil - b.amortisman_yil;
         if (sort === 'kira_desc') return b.gercekci_aylik_kira_tl - a.gercekci_aylik_kira_tl;
@@ -1939,16 +2114,24 @@ def write_dashboard_html(
         const sd = x.skor_detay;
         const kr = x.kredi_ozeti;
         const em = x.emsal_kira;
+        const bp = x.bolge_potansiyel || {{}};
+        const dr = x.deprem_riski || {{ seviye: 'orta', etiket: 'Orta Risk', pga_g: 0.45 }};
+        const riskCls = dr.seviye === 'dusuk' ? 'risk-low' : (dr.seviye === 'yuksek' ? 'risk-high' : 'risk-mid');
+        const riskDot = dr.seviye === 'dusuk' ? '🟢' : (dr.seviye === 'yuksek' ? '🔴' : '🟡');
+        const potCls = bp.potansiyel_rozeti === 'Yüksek Potansiyel' ? 'pot-high' : (bp.potansiyel_rozeti === 'Sınırlı' ? 'pot-low' : 'pot-mid');
         const badges = [
           `<span class="badge">${{x.oda_sayisi}} · ${{x.net_m2 || '?'}} m² net</span>`,
           `<span class="badge">${{x.kat_etiketi}}</span>`,
           `<span class="badge">${{x.tapu_durumu}}</span>`,
           `<span class="badge">${{x.isitma}}</span>`,
           `<span class="badge">${{x.bina_yasi}} yaş</span>`,
+          `<span class="badge ${{potCls}}">📈 1Y +%${{bp.yillik_prim_yuzde ?? '-'}} · ${{bp.potansiyel_rozeti || 'Dengeli'}}</span>`,
+          `<span class="badge ${{riskCls}}">${{riskDot}} Deprem: ${{dr.etiket}} (${{dr.pga_g}}g)</span>`,
         ];
         if (x.fiyat_tl <= DATA.config_priority_budget) badges.unshift('<span class="badge prio">≤ 1.5M Öncelikli</span>');
         if ((sd.bina_yasi_duzeltme || 0) > 0) badges.push(`<span class="badge prio">+${{sd.bina_yasi_duzeltme}} Genç Bina</span>`);
         if ((sd.bina_yasi_duzeltme || 0) < 0) badges.push(`<span class="badge drop">${{sd.bina_yasi_duzeltme}} Eski Bina (31+)</span>`);
+        if ((sd.deprem_risk_cezasi || 0) < 0) badges.push(`<span class="badge risk-high">${{sd.deprem_risk_cezasi}} Deprem/1999 Öncesi</span>`);
         if ((sd.yakinlik_bonusu || 0) > 0) badges.push(`<span class="badge multi">+${{sd.yakinlik_bonusu}} Yakın Aks</span>`);
         if (x.supheli_dusuk_fiyat) badges.unshift('<span class="badge warn">⚠️ Tapu/İskan Teyit Gerekli</span>');
         if ((x.portallar || []).length >= 2) badges.push(`<span class="badge multi">Çoklu Portal: ${{x.portallar.join(' + ')}}</span>`);
@@ -1956,6 +2139,13 @@ def write_dashboard_html(
         const isNew = x.son_24_saatte_yeni || x.durum_degisimi === 'YENI';
         if (isDrop) badges.unshift(`<span class="badge drop">FİYAT DÜŞTÜ (-%${{x.fiyat_degisimi_yuzde || 0}})</span>`);
         else if (isNew) badges.unshift('<span class="badge new">YENİ</span>');
+
+        const netCikis = kr.aylik_net_cepten_cikis_tl != null ? kr.aylik_net_cepten_cikis_tl : (kr.tahmini_aylik_taksit_tl - x.gercekci_aylik_kira_tl);
+        const kiraKars = kr.kira_karsilama_orani_pct != null ? kr.kira_karsilama_orani_pct : Math.round((x.gercekci_aylik_kira_tl / Math.max(kr.tahmini_aylik_taksit_tl, 1)) * 1000) / 10;
+        const cfLabel = netCikis <= 0 ? `+${{fmtTL(Math.abs(netCikis))}}/ay (Artı Nakit)` : `${{fmtTL(netCikis)}}/ay`;
+        const iskontoText = (bp.bolge_iskonto_yuzde != null && bp.bolge_iskonto_yuzde > 0)
+          ? `Bölge ort. %${{bp.bolge_iskonto_yuzde}} uygun`
+          : (bp.bolge_iskonto_yuzde != null && bp.bolge_iskonto_yuzde < 0 ? `Bölge ort. %${{Math.abs(bp.bolge_iskonto_yuzde)}} üzeri` : 'Piyasa bandında');
 
         const warnHtml = (x.uyarilar && x.uyarilar.length)
           ? `<div class="warns"><strong>⚠️ Kritik Uyarılar:</strong><br/>${{x.uyarilar.join('<br/>')}}</div>`
@@ -1971,7 +2161,7 @@ def write_dashboard_html(
         ).join('');
 
         return `
-          <article class="card ${{x.supheli_dusuk_fiyat ? 'suspicious' : ''}}">
+          <article class="card ${{x.supheli_dusuk_fiyat ? 'suspicious' : ''}} ${{dr.seviye === 'yuksek' ? 'high-quake' : ''}}">
             <div class="card-top">
               <div>
                 <div class="loc">${{x.il}} / ${{x.ilce}} · ${{x.mahalle}} (Öncelik ${{x.bolge_oncelik}})</div>
@@ -1986,7 +2176,7 @@ def write_dashboard_html(
               <div class="m-item">
                 <div class="m-lbl">Satış Fiyatı</div>
                 <div class="m-val">${{(isDrop && x.onceki_fiyat_tl) ? `<span class="old-price">${{fmtTL(x.onceki_fiyat_tl)}}</span>` : ''}}${{fmtTL(x.fiyat_tl)}}</div>
-                <div class="m-sub">${{new Intl.NumberFormat('tr-TR').format(x.fiyat_m2_brut)}} TL/m²</div>
+                <div class="m-sub">${{new Intl.NumberFormat('tr-TR').format(x.fiyat_m2_brut)}} TL/m² · ${{iskontoText}}</div>
               </div>
               <div class="m-item">
                 <div class="m-lbl">Bölge Emsal Kirası</div>
@@ -2000,10 +2190,27 @@ def write_dashboard_html(
               </div>
             </div>
 
+            <div class="v2-strip">
+              <div class="v2-cell">
+                <div class="v2-lbl">Bölge 1Y Primi &amp; Yatırım Gücü</div>
+                <div class="v2-val" style="color:#6ee7b7;">+%${{bp.yillik_prim_yuzde ?? '-'}} · Toplam Güç %${{bp.toplam_yatirim_gucu_pct ?? '-'}}</div>
+                <div class="v2-sub">${{bp.prim_kaynagi || ''}} · ${{bp.katalizor || ''}}</div>
+              </div>
+              <div class="v2-cell">
+                <div class="v2-lbl">Deprem &amp; Yapısal Risk (AFAD PGA)</div>
+                <div class="v2-val" style="color:${{dr.seviye === 'dusuk' ? '#4ade80' : (dr.seviye === 'yuksek' ? '#f87171' : '#fbbf24')}};">${{riskDot}} ${{dr.etiket}} · ${{dr.pga_g}}g</div>
+                <div class="v2-sub">${{dr.aciklama || ''}}</div>
+              </div>
+            </div>
+
             <div class="credit-box">
-              <strong>Kredi Özeti (${{kr.ltv_band}}):</strong> Azami ${{fmtTL(kr.azami_kredi_min_tl)}} – ${{fmtTL(kr.azami_kredi_max_tl)}}<br/>
-              <strong>Gereken Peşinat:</strong> ${{fmtTL(kr.gereken_pesinat_min_tl)}} – ${{fmtTL(kr.gereken_pesinat_max_tl)}} · <span style="color:#94a3b8;">Tahmini Taksit: ~${{fmtTL(kr.tahmini_aylik_taksit_tl)}}/ay</span><br/>
+              <strong>Kredi Özeti (${{kr.ltv_band}} · ${{kr.kredi_vade_ay || 120}} ay):</strong> Azami ${{fmtTL(kr.azami_kredi_min_tl)}} – ${{fmtTL(kr.azami_kredi_max_tl)}}<br/>
+              <strong>Gereken Peşinat:</strong> ${{fmtTL(kr.gereken_pesinat_min_tl)}} – ${{fmtTL(kr.gereken_pesinat_max_tl)}} · <span style="color:#94a3b8;">Taksit: ~${{fmtTL(kr.tahmini_aylik_taksit_tl)}}/ay</span><br/>
               <span style="color:#7dd3fc;font-size:0.74rem;">${{kr.enerji_notu}}</span>
+              <div class="cashflow-row">
+                <span>💸 <strong>Aylık Net Cepten Çıkış:</strong> <span class="cf-out ${{netCikis <= 15000 ? 'good' : ''}}">${{cfLabel}}</span></span>
+                <span>📊 <strong>Kira Karşılama:</strong> <span class="cf-cov">%${{kiraKars}}</span></span>
+              </div>
             </div>
 
             <div class="score-bars">
@@ -2014,6 +2221,7 @@ def write_dashboard_html(
               <div class="sb"><div class="sb-v">${{sd.fiyat_piyasa_avantaji}}/10</div><div class="sb-l">Fiyat</div></div>
               <div class="sb"><div class="sb-v" style="color:${{(sd.bina_yasi_duzeltme||0)>0?'#4ade80':((sd.bina_yasi_duzeltme||0)<0?'#fca5a5':'#94a3b8')}}">${{(sd.bina_yasi_duzeltme||0)>0?'+':''}}${{sd.bina_yasi_duzeltme||0}}</div><div class="sb-l">Yaş Etki</div></div>
               <div class="sb"><div class="sb-v" style="color:${{(sd.yakinlik_bonusu||0)>0?'#7dd3fc':'#94a3b8'}}">${{(sd.yakinlik_bonusu||0)>0?'+':''}}${{sd.yakinlik_bonusu||0}}</div><div class="sb-l">Yakınlık</div></div>
+              <div class="sb"><div class="sb-v" style="color:${{(sd.deprem_risk_cezasi||0)<0?'#f87171':'#4ade80'}}">${{sd.deprem_risk_cezasi||0}}</div><div class="sb-l">Deprem</div></div>
             </div>
 
             ${{warnHtml}}
@@ -2045,7 +2253,7 @@ def write_dashboard_html(
     `).join('');
 
     fIl.addEventListener('change', () => {{ updateDistrictDropdown(); render(); }});
-    ['fIlce','fOda','fMaxFiyat','fMinPuan','fSort','fSearch','tOnly24h','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75']
+    ['fIlce','fOda','fMaxFiyat','fMinPuan','fSort','fSearch','tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75']
       .forEach(id => document.getElementById(id).addEventListener('input', render));
     document.getElementById('btnReset').addEventListener('click', () => {{
       fIl.value = ''; updateDistrictDropdown(); fIlce.value = ''; fOda.value = '';
@@ -2053,7 +2261,7 @@ def write_dashboard_html(
       document.getElementById('fMinPuan').value = 0;
       document.getElementById('fSort').value = 'puan_desc';
       document.getElementById('fSearch').value = '';
-      ['tOnly24h','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75'].forEach(id => document.getElementById(id).checked = false);
+      ['tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75'].forEach(id => document.getElementById(id).checked = false);
       render();
     }});
 

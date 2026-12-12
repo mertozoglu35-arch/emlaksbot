@@ -126,6 +126,45 @@ def format_opportunity_message(
     puan = item.get("toplam_puan") or 0
     portal = html.escape(str(item.get("portal") or "").title())
 
+    # V2: Bölge 1Y Primi, Deprem/Yaş Riski ve Aylık Net Cepten Çıkış
+    bp = item.get("bolge_potansiyel") or {}
+    prim_1y = bp.get("yillik_prim_yuzde")
+    pot_rozet = html.escape(str(bp.get("potansiyel_rozeti") or "Dengeli"))
+    top_guc = bp.get("toplam_yatirim_gucu_pct")
+    prim_satiri = (
+        f"🚀 <b>Bölge 1Y Primi:</b> +%{prim_1y} ({pot_rozet} · Toplam Güç: %{top_guc})"
+        if prim_1y is not None
+        else f"🚀 <b>Bölge Potansiyeli:</b> {pot_rozet}"
+    )
+
+    dr = item.get("deprem_riski") or {}
+    dep_sev = dr.get("seviye", "orta")
+    dep_dot = "🟢" if dep_sev == "dusuk" else ("🔴" if dep_sev == "yuksek" else "🟡")
+    dep_etiket = html.escape(str(dr.get("etiket") or "Orta Risk"))
+    dep_pga = dr.get("pga_g")
+    dep_pga_s = f"PGA {dep_pga:.3f}g" if isinstance(dep_pga, (int, float)) else "PGA -"
+    deprem_satiri = f"🛡️ <b>Deprem / Yaş Riski:</b> {dep_dot} {dep_etiket} ({dep_pga_s} · {bina_yasi} yaş)"
+
+    taksit_tl = kredi.get("tahmini_aylik_taksit_tl") or 0
+    net_cikis = kredi.get("aylik_net_cepten_cikis_tl")
+    if net_cikis is None and taksit_tl:
+        net_cikis = int(taksit_tl) - int(kira_tl)
+    kira_kars = kredi.get("kira_karsilama_orani_pct")
+    if kira_kars is None and taksit_tl:
+        kira_kars = round((float(kira_tl) / max(float(taksit_tl), 1.0)) * 100.0, 1)
+    if net_cikis is not None:
+        cikis_fmt = (
+            f"+{_fmt_tl(abs(net_cikis))}/ay (Artı Nakit)"
+            if net_cikis <= 0
+            else f"{_fmt_tl(net_cikis)}/ay"
+        )
+        nakit_satiri = (
+            f"💸 <b>Aylık Net Cepten Çıkış:</b> <b>{cikis_fmt}</b> "
+            f"(Taksit: ~{_fmt_tl(taksit_tl)} · Kira Karşılama: %{kira_kars})"
+        )
+    else:
+        nakit_satiri = ""
+
     url = str(item.get("url") or "").strip()
     safe_url = html.escape(url, quote=True)
     safe_dash = html.escape(dashboard_url.strip(), quote=True) if dashboard_url else ""
@@ -141,6 +180,9 @@ def format_opportunity_message(
         f"🏦 <b>Tahmini Kredi:</b> {kredi_str}",
         f"💵 <b>Gereken Peşinat:</b> {pesinat_str}",
         f"📈 <b>Emsal Kira:</b> ~{_fmt_tl(kira_tl)}/ay · <b>Amortisman:</b> {amortisman} yıl (%{brut_getiri})",
+        nakit_satiri,
+        prim_satiri,
+        deprem_satiri,
         "",
     ]
 
@@ -244,11 +286,24 @@ def main() -> None:
             "toplam_puan": 84.5,
             "url": dash or "https://www.emlakjet.com",
             "kredi_ozeti": {
-                "ltv_band": "%70–%80",
-                "azami_kredi_min_tl": 1225000,
+                "ltv_band": "%75–%80",
+                "azami_kredi_min_tl": 1315000,
                 "azami_kredi_max_tl": 1400000,
                 "gereken_pesinat_min_tl": 350000,
-                "gereken_pesinat_max_tl": 525000,
+                "gereken_pesinat_max_tl": 435000,
+                "tahmini_aylik_taksit_tl": 41850,
+                "kira_karsilama_orani_pct": 57.3,
+                "aylik_net_cepten_cikis_tl": 17850,
+            },
+            "bolge_potansiyel": {
+                "yillik_prim_yuzde": 35.0,
+                "potansiyel_rozeti": "Yüksek Potansiyel",
+                "toplam_yatirim_gucu_pct": 51.5,
+            },
+            "deprem_riski": {
+                "seviye": "dusuk",
+                "etiket": "Düşük Risk",
+                "pga_g": 0.435,
             },
         }
         res = send_opportunity_alerts([sample], dashboard_url=dash)

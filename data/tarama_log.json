@@ -1,5 +1,5 @@
 {
-  "son_kontrol_zamani": "2026-12-12T13:15:51",
+  "son_kontrol_zamani": "2026-12-12T18:02:26",
   "son_portal_durumlari": {
     "sahibinden": {
       "durum": "ok",
@@ -81,6 +81,22 @@
     },
     {
       "tarih": "2026-12-12T13:15:51",
+      "mod": "tam_tarama",
+      "portal_durumlari": {
+        "sahibinden": "ok",
+        "emlakjet": "ok",
+        "hepsiemlak": "ok",
+        "zingat": "redirect_hepsiemlak"
+      },
+      "taranan_liste_sayisi": 0,
+      "detay_acilan_sayisi": 0,
+      "yeni_ilan": 0,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 0,
+      "not": ""
+    },
+    {
+      "tarih": "2026-12-12T18:02:26",
       "mod": "tam_tarama",
       "portal_durumlari": {
         "sahibinden": "ok",
