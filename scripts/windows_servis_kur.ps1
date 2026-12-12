@@ -1,23 +1,25 @@
 ﻿<#
 .SYNOPSIS
-    Emlak Avcısı Yerel Arka Plan Servisi (Windows Görev Zamanlayıcı Kurulumu).
-    Bilgisayarınız açıkken saatte 1 kez sessizce `scripts/tarayici.py --mode local`
-    çalıştırarak Sahibinden + Emlakjet + Hepsiemlak taraması yapar.
+    Emlak Avcısı Yerel Sahibinden Hibrit Servisi (Windows Görev Zamanlayıcı Kurulumu).
+    Emlakjet ve Hepsiemlak zaten GitHub Actions üzerinde 7/24 bulutta çalıştığı için
+    yerel bilgisayarınız açıkken her 45 dakikada bir (08:00–23:00) sessizce yalnızca
+    Sahibinden.com taraması yapar, 75+ fırsatları Telegram'a yollar ve canlı GitHub Pages
+    panosunu (--sync-git) otomatik günceller.
 
 .EXAMPLE
-    # Tek tıkla kurulum (saatte 1 kez, 08:00-23:00 sessiz arka plan)
-    powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1
-
-.EXAMPLE
-    # Sahibinden oturum/Cloudflare çerezini tarayıcı penceresiyle 1 kez ısındır
+    # 1) İlk kez gerçek Chrome ile Sahibinden oturumunu .browser_profile içine kaydet
     powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1 -ProfilHazirla
 
 .EXAMPLE
-    # Kurulmuş görevi hemen şimdi test çalıştır
+    # 2) Tek tıkla kurulum (her 45 dk, 08:00-23:00 sessiz Sahibinden + canlı site senkronu)
+    powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1
+
+.EXAMPLE
+    # 3) Kurulmuş görevi hemen şimdi test çalıştır
     powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1 -SimdiCalistir
 
 .EXAMPLE
-    # Zamanlanmış görevi kaldır
+    # 4) Zamanlanmış görevi kaldır
     powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1 -Kaldir
 #>
 
@@ -26,7 +28,7 @@ param(
     [switch]$Kaldir,
     [switch]$SimdiCalistir,
     [switch]$ProfilHazirla,
-    [int]$AralikDakika = 60,
+    [int]$AralikDakika = 45,
     [string]$GorevAdi = "EmlakAvcisiYerelTarama"
 )
 
@@ -82,9 +84,11 @@ Write-Host "[BILGI] Proje Dizini : $ProjectDir" -ForegroundColor Cyan
 Write-Host "[BILGI] Python Yolu  : $PythonExe" -ForegroundColor Cyan
 
 if ($ProfilHazirla) {
-    Write-Host "[BILGI] Kalıcı tarayıcı profili görünür pencerede açılıyor (.browser_profile)..." -ForegroundColor Yellow
-    Write-Host "        Sahibinden doğrulaması çıkarsa tamamlayıp pencere kapanana kadar bekleyin." -ForegroundColor Yellow
-    & $PythonExe $ScriptPath --mode local --headed --dry-run --portals sahibinden --city Manisa --district Salihli --max-pages 1
+    Write-Host ""
+    Write-Host "[BILGI] Gerçek Chrome ile kalıcı profil (.browser_profile) açılıyor..." -ForegroundColor Yellow
+    Write-Host "        1) Açılan pencerede Sahibinden'e 1 kez giriş yapın / doğrulamayı tamamlayın." -ForegroundColor Yellow
+    Write-Host "        2) İlanların açıldığını gördükten sonra Chrome penceresini kapatın." -ForegroundColor Yellow
+    & $PythonExe $ScriptPath --mode local --prep-profile
     exit $LASTEXITCODE
 }
 
@@ -92,7 +96,7 @@ if (-not (Test-Path $LogDir)) {
     New-Item -ItemType Directory -Path $LogDir -Force | Out-Null
 }
 
-# Sessiz çalıştırıcı sarmalayıcı (08:00-23:00 saat kontrolü + loglama)
+# Sessiz çalıştırıcı sarmalayıcı (08:00-23:00 saat kontrolü + sadece Sahibinden + canlı GitHub Pages senkronu)
 $runnerContent = @"
 `$ErrorActionPreference = 'Continue'
 `$hour = (Get-Date).Hour
@@ -100,9 +104,9 @@ if (`$hour -lt 8 -or `$hour -gt 23) {
     exit 0
 }
 `$ts = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
-Add-Content -Path '$LogFile' -Value "`n================ [`$ts] YEREL TARAMA BASLADI ================"
+Add-Content -Path '$LogFile' -Value "`n================ [`$ts] SAHIBINDEN YEREL TARAMA BASLADI ================"
 Set-Location '$ProjectDir'
-& '$PythonExe' '$ScriptPath' --mode local *>> '$LogFile'
+& '$PythonExe' '$ScriptPath' --mode local --only-sahibinden --sync-git *>> '$LogFile'
 `$code = `$LASTEXITCODE
 Add-Content -Path '$LogFile' -Value "================ [`$(Get-Date -Format 'HH:mm:ss')] BITTI (kod=`$code) ================"
 "@
@@ -114,7 +118,7 @@ $Action = New-ScheduledTaskAction `
     -WorkingDirectory $ProjectDir
 
 $TriggerStartup = New-ScheduledTaskTrigger -AtLogOn
-$TriggerHourly = New-ScheduledTaskTrigger `
+$TriggerInterval = New-ScheduledTaskTrigger `
     -Once `
     -At ((Get-Date).Date.AddHours(8)) `
     -RepetitionInterval (New-TimeSpan -Minutes $AralikDakika) `
@@ -131,17 +135,19 @@ $Principal = New-ScheduledTaskPrincipal -UserId $env:USERNAME -LogonType Interac
 
 Register-ScheduledTask `
     -TaskName $GorevAdi `
-    -Description "Emlak Avcısı yerel hibrit tarayıcı (Sahibinden + Emlakjet + Hepsiemlak, saatte 1 kez, sıfır AI kotası)" `
+    -Description "Emlak Avcısı yerel Sahibinden hibrit tarayıcı (her 45 dk, 08:00-23:00, canlı GitHub Pages senkronlu, sıfır AI kotası)" `
     -Action $Action `
-    -Trigger @($TriggerHourly, $TriggerStartup) `
+    -Trigger @($TriggerInterval, $TriggerStartup) `
     -Settings $Settings `
     -Principal $Principal `
     -Force | Out-Null
 
 Write-Host ""
 Write-Host "[OK] '$GorevAdi' başarıyla kuruldu!" -ForegroundColor Green
+Write-Host "     • Mod             : Yalnızca Sahibinden (--mode local --only-sahibinden --sync-git)"
 Write-Host "     • Çalışma sıklığı : Her $AralikDakika dakikada bir (08:00–23:00 arası, sessiz arka plan)"
 Write-Host "     • Log dosyası     : $LogFile"
+Write-Host "     • Profil yenile   : powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1 -ProfilHazirla"
 Write-Host "     • Kaldırmak için  : powershell -ExecutionPolicy Bypass -File .\scripts\windows_servis_kur.ps1 -Kaldir"
 
 if ($SimdiCalistir) {

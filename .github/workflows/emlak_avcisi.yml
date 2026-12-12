@@ -2,8 +2,8 @@ name: Emlak Avcısı — 7/24 Bulut Delta Tarama
 
 on:
   schedule:
-    # Türkiye saati (UTC+3) 08:00 - 23:00 arası her 30 dakikada bir
-    - cron: '*/30 5-20 * * *'
+    # Türkiye saati (UTC+3) 08:00 - 23:00 arası her saat :13 ve :43 (GitHub Actions yoğunluğundan kaçınmak için)
+    - cron: '13,43 5-20 * * *'
   workflow_dispatch:
     inputs:
       max_pages:

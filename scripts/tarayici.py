@@ -1098,6 +1098,23 @@ async def _extract_sahibinden_detail(page: Any, cand: Dict[str, Any]) -> Optiona
     }
 
 
+async def sahibinden_delay() -> None:
+    """Sahibinden için insan benzeri 3-6 saniye rastgele hız limiti."""
+    await asyncio.sleep(random.uniform(3.0, 6.0))
+
+
+async def natural_scroll(page: Any) -> None:
+    """Sayfada doğal insan benzeri kademeli kaydırma yapar."""
+    try:
+        steps = random.randint(2, 4)
+        for i in range(1, steps + 1):
+            frac = min(0.85, (i / (steps + 0.5)) * random.uniform(0.85, 1.05))
+            await page.evaluate(f"window.scrollTo({{top: Math.floor(document.body.scrollHeight * {frac:.2f}), behavior: 'smooth'}})")
+            await asyncio.sleep(random.uniform(0.45, 1.1))
+    except Exception:
+        pass
+
+
 async def scan_sahibinden(
     page: Any,
     targets: List[Tuple[str, str, List[str]]],
@@ -1114,6 +1131,8 @@ async def scan_sahibinden(
     same_price_skipped = 0
     seen_cards: Dict[str, Dict[str, Any]] = {}
     status = "ok"
+    # Sahibinden ban koruması: yalnızca "En Yeni İlanlar" 1. sayfa (varsayılan)
+    sh_pages = max(1, min(max_pages, 1))
 
     for il_slug, il_name, ilce_list in targets:
         loc_slug = (
@@ -1121,7 +1140,7 @@ async def scan_sahibinden(
             if single_district_mode and len(ilce_list) == 1
             else il_slug
         )
-        for p_num in range(1, max_pages + 1):
+        for p_num in range(1, sh_pages + 1):
             url = f"https://www.sahibinden.com/satilik-daire/{loc_slug}?price_max={max_fiyat}&sorting=date_desc"
             if p_num > 1:
                 url += f"&pagingOffset={(p_num - 1) * 20}"
@@ -1141,12 +1160,13 @@ async def scan_sahibinden(
                 if liste_taranan == 0:
                     status = "network_error"
                 break
+            await natural_scroll(page)
             cards = await _extract_sahibinden_cards(page, il_name)
             liste_taranan += len(cards)
             for c in cards:
                 seen_cards.setdefault(c["ilan_id"], c)
             print(f"[sahibinden] {loc_slug} s{p_num}: {len(cards)} ilan satırı kontrol edildi")
-            await human_delay(base_delay)
+            await sahibinden_delay()
             if not cards:
                 break
 
@@ -1169,6 +1189,11 @@ async def scan_sahibinden(
             c["delta_reason"] = "YENI"
         candidates.append(c)
 
+    print(
+        f"[sahibinden] Liste özeti: taranan={liste_taranan} | tekil={len(seen_cards)} | "
+        f"ayni_fiyat_atlanan={same_price_skipped} | yeni_veya_indirimli_aday={len(candidates)}"
+    )
+
     listings: List[Dict[str, Any]] = []
     for cand in candidates[:max_details]:
         d_code, _, d_html, block = await safe_goto(page, cand["url"])
@@ -1179,6 +1204,7 @@ async def scan_sahibinden(
             break
         if d_code is None or not d_html:
             continue
+        await natural_scroll(page)
         item = await _extract_sahibinden_detail(page, cand)
         if item and (ascii_key(item["il"]), ascii_key(item["ilce"])) in allowed_pairs:
             listings.append(item)
@@ -1186,7 +1212,7 @@ async def scan_sahibinden(
                 f"  [sahibinden] + {cand['delta_reason']} | {item['ilan_id']} | "
                 f"{item['il']}/{item['ilce']} ({item['mahalle']}) | {item['oda_sayisi']} | {item['fiyat_tl']:,} TL"
             )
-        await human_delay(base_delay)
+        await sahibinden_delay()
 
     return {
         "portal": "sahibinden",
@@ -1196,6 +1222,97 @@ async def scan_sahibinden(
         "same_price_skipped": same_price_skipped,
         "listings": listings,
     }
+
+
+def sync_git_changes(commit_label: str = "sahibinden yerel delta") -> bool:
+    """
+    Yerel tarama sonrası data/, output/, docs/ değişikliklerini canlı GitHub Pages
+    reposu ile senkronize eder. Değişiklik yoksa push atmaz.
+    """
+    try:
+        st = subprocess.run(
+            ["git", "status", "--porcelain", "data/", "output/", "docs/"],
+            cwd=str(BASE_DIR),
+            capture_output=True,
+            text=True,
+            timeout=20,
+        )
+        if st.returncode != 0:
+            print(f"[sync-git] Git deposu hazır değil (kod={st.returncode}): {st.stderr.strip()}")
+            return False
+        if not st.stdout.strip():
+            print("[sync-git] data/output/docs içinde değişiklik yok — git push atlandı.")
+            return True
+
+        ts = now_tr().strftime("%d.%m.%Y %H:%M")
+        steps = [
+            ["git", "add", "data/", "output/", "docs/"],
+            ["git", "commit", "-m", f"auto(local): {commit_label} ({ts} TSİ) [skip ci]"],
+            ["git", "pull", "--no-rebase", "-X", "ours", "origin", "main"],
+            ["git", "push", "origin", "main"],
+        ]
+        for cmd in steps:
+            r = subprocess.run(cmd, cwd=str(BASE_DIR), capture_output=True, text=True, timeout=60)
+            if r.returncode != 0:
+                print(f"[sync-git] Komut uyarısı ({' '.join(cmd)}): {(r.stderr or r.stdout).strip()[:300]}")
+                return False
+        print("[sync-git] Canlı GitHub Pages panosu (data/ + output/ + docs/) başarıyla senkronize edildi.")
+        return True
+    except Exception as exc:
+        print(f"[sync-git] Senkronizasyon hatası: {exc}")
+        return False
+
+
+async def run_prep_profile(profile_dir: Path) -> int:
+    """
+    Gerçek Google Chrome (yoksa Chromium) ile .browser_profile profilinde Sahibinden'i
+    görünür açar ve kullanıcının giriş/doğrulama yapıp tarayıcıyı kapatmasını bekler.
+    """
+    try:
+        from playwright.async_api import async_playwright
+    except ImportError:
+        print("HATA: 'playwright' paketi kurulu değil. Kurmak için: pip install -r requirements.txt")
+        return 1
+
+    print("=== SAHİBİNDEN KALICI PROFİL HAZIRLAMA ===")
+    print(f"Profil dizini: {profile_dir}")
+    print("1) Açılan gerçek Chrome penceresinde Sahibinden'e giriş yapın / doğrulamayı tamamlayın.")
+    print("2) İlan listesinin açıldığını gördükten sonra Chrome penceresini kapatın.")
+    print("   Çerezler otomatik olarak .browser_profile klasörüne kaydedilecektir.\n")
+
+    async with async_playwright() as pw:
+        _, context, page = await create_browser_session(
+            pw,
+            mode="local",
+            headed=True,
+            profile_dir=profile_dir,
+        )
+        closed_evt = asyncio.Event()
+        context.on("close", lambda: closed_evt.set())
+        try:
+            await page.goto(
+                "https://www.sahibinden.com/satilik-daire/manisa-salihli?sorting=date_desc",
+                wait_until="domcontentloaded",
+                timeout=30000,
+            )
+        except Exception:
+            pass
+
+        # Kullanıcı tarayıcıyı kapatana kadar bekle
+        while not closed_evt.is_set():
+            try:
+                if len(context.pages) == 0:
+                    break
+            except Exception:
+                break
+            await asyncio.sleep(1.0)
+        try:
+            await context.close()
+        except Exception:
+            pass
+
+    print("[OK] Tarayıcı kapatıldı, Sahibinden oturum profili kaydedildi.")
+    return 0
 
 
 # ---------------------------------------------------------------------------
@@ -1274,6 +1391,9 @@ async def create_browser_session(
 
 
 async def run_crawler(args: argparse.Namespace) -> int:
+    if args.prep_profile:
+        return await run_prep_profile(Path(args.profile_dir))
+
     try:
         from playwright.async_api import async_playwright
     except ImportError:
@@ -1284,6 +1404,9 @@ async def run_crawler(args: argparse.Namespace) -> int:
             "  playwright install chromium"
         )
         return 1
+
+    # --only-sahibinden yerel kalıcı gerçek Chrome profilini zorunlu kılar
+    effective_mode = "local" if args.only_sahibinden else args.mode
 
     cfg = load_config()
     portal_idx = load_portal_index()
@@ -1301,19 +1424,19 @@ async def run_crawler(args: argparse.Namespace) -> int:
         print(f"HATA: Belirtilen bölge filtresi (il={args.city}, ilce={args.district}) config.json ile eşleşmedi.")
         return 1
 
-    if args.portals:
+    if args.only_sahibinden:
+        active_portals = ["sahibinden"]
+    elif args.portals:
         active_portals = [p.strip().lower() for p in args.portals.split(",") if p.strip()]
-    elif args.mode == "cloud":
+    elif effective_mode == "cloud":
         active_portals = ["emlakjet", "hepsiemlak"]
     else:
         active_portals = ["sahibinden", "emlakjet", "hepsiemlak"]
 
     single_district_mode = bool(args.district)
-    portal_statuses: Dict[str, str] = {
-        "sahibinden": "cloud_skipped" if args.mode == "cloud" and "sahibinden" not in active_portals else "skipped",
-        "emlakjet": "skipped",
-        "hepsiemlak": "skipped",
-    }
+    portal_statuses: Dict[str, str] = {}
+    if effective_mode == "cloud" and "sahibinden" not in active_portals:
+        portal_statuses["sahibinden"] = "cloud_skipped"
 
     total_liste = 0
     total_detay = 0
@@ -1322,7 +1445,8 @@ async def run_crawler(args: argparse.Namespace) -> int:
 
     ts_tag = now_tr().strftime("%Y%m%d_%H%M")
     print(
-        f"=== EMLAK AVCISI TARAYICI ({args.mode.upper()}"
+        f"=== EMLAK AVCISI TARAYICI ({effective_mode.upper()}"
+        f"{' | ONLY-SAHIBINDEN' if args.only_sahibinden else ''}"
         f"{' | DRY-RUN' if args.dry_run else ''}) | {now_tr().strftime('%d.%m.%Y %H:%M')} TSİ ==="
     )
     print(
@@ -1333,7 +1457,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
     async with async_playwright() as pw:
         browser, context, page = await create_browser_session(
             pw,
-            mode=args.mode,
+            mode=effective_mode,
             headed=args.headed,
             profile_dir=Path(args.profile_dir),
         )
@@ -1408,6 +1532,18 @@ async def run_crawler(args: argparse.Namespace) -> int:
             )
         return 0
 
+    # Sahibinden oturum düşmesi / Cloudflare alarmı (günde en fazla 1 kez Telegram)
+    sh_status = portal_statuses.get("sahibinden")
+    if "sahibinden" in active_portals and sh_status in {"cloudflare_skipped", "login_required", "blocked_429"}:
+        try:
+            import telegram_bildir
+
+            warned = telegram_bildir.send_session_warning_once_per_day("sahibinden", sh_status)
+            if warned:
+                print("[telegram] Sahibinden oturum yenileme uyarısı gönderildi (günlük 1/1).")
+        except Exception as exc:
+            print(f"[telegram] Oturum uyarısı gönderilemedi: {exc}")
+
     # Doğrulanmış delta dosyalarını kaydet
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     for portal, rows in collected_by_portal.items():
@@ -1432,24 +1568,29 @@ async def run_crawler(args: argparse.Namespace) -> int:
         sys.executable,
         str(SCORING_SCRIPT),
         "--delta",
-        "--log-portal",
-        f"sahibinden={portal_statuses['sahibinden']}",
-        "--log-portal",
-        f"emlakjet={portal_statuses['emlakjet']}",
-        "--log-portal",
-        f"hepsiemlak={portal_statuses['hepsiemlak']}",
-        "--liste-taranan",
-        str(total_liste),
-        "--detay-acilan",
-        str(total_detay),
-        "--not",
-        f"Bağımsız Playwright tarayıcı ({args.mode} modu)",
     ]
-    if args.mode == "cloud":
+    for p_name, p_st in portal_statuses.items():
+        cmd.extend(["--log-portal", f"{p_name}={p_st}"])
+    mode_note = "sahibinden yerel hibrit" if args.only_sahibinden else f"{effective_mode} modu"
+    cmd.extend(
+        [
+            "--liste-taranan",
+            str(total_liste),
+            "--detay-acilan",
+            str(total_detay),
+            "--not",
+            f"Bağımsız Playwright tarayıcı ({mode_note})",
+        ]
+    )
+    if effective_mode == "cloud":
         cmd.append("--no-toast")
 
     print(f"[skorlama] Çalıştırılıyor: {' '.join(cmd)}")
     proc = subprocess.run(cmd, cwd=str(BASE_DIR))
+
+    if proc.returncode == 0 and args.sync_git:
+        sync_git_changes(commit_label=mode_note)
+
     return proc.returncode
 
 
@@ -1461,7 +1602,22 @@ def parse_args() -> argparse.Namespace:
         "--mode",
         choices=["cloud", "local"],
         default="cloud",
-        help="cloud: headless Emlakjet+Hepsiemlak | local: kalıcı profille Sahibinden+Emlakjet+Hepsiemlak",
+        help="cloud: headless Emlakjet+Hepsiemlak | local: kalıcı Chrome profiliyle yerel tarama",
+    )
+    parser.add_argument(
+        "--only-sahibinden",
+        action="store_true",
+        help="Yalnızca Sahibinden.com'u gerçek Chrome + kalıcı profil ile tara (yerel PC modu)",
+    )
+    parser.add_argument(
+        "--sync-git",
+        action="store_true",
+        help="Yeni/güncel veri varsa data/, output/, docs/ değişikliklerini canlı GitHub Pages'e push et",
+    )
+    parser.add_argument(
+        "--prep-profile",
+        action="store_true",
+        help="Gerçek Chrome ile .browser_profile profilinde Sahibinden'i aç ve giriş/kapatma bekle",
     )
     parser.add_argument(
         "--dry-run",

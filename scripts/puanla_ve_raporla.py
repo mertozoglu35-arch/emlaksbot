@@ -845,9 +845,18 @@ def score_listing(
             f"Tapu/İskan Teyit Gerekli: {fiyat_m2:,} TL/m² bölge ortalamasının (~{ref_m2:,} TL/m²) çok altında (%{int(m2_orani*100)}). Olta ilan, düşük kredi limiti, iskan/tapu şerhi veya eksik fiyat riski kontrol edilmeli!"
         )
 
+    hedef_max_fiyat = int(cfg["butce"].get("hedef_max_fiyat_tl", 2000000))
+    pazarlik_payli = fiyat > hedef_max_fiyat
+
     if fiyat <= int(cfg["butce"]["oncelikli_max_fiyat_tl"]):
         p_fiyat = 8.5 if not supheli_dusuk else 7.0
         artilar.append(f"Öncelikli bütçe bandında (≤ 1.500.000 TL: {fiyat:,} TL)")
+    elif pazarlik_payli:
+        pazarlik_pct = round(((fiyat - hedef_max_fiyat) / max(hedef_max_fiyat, 1)) * 100.0, 1)
+        p_fiyat = 5.0 if m2_orani <= 0.85 else 4.0
+        eksiler.append(
+            f"Pazarlık paylı bant (2M–2.25M TL): {hedef_max_fiyat:,} TL hedefi için ~%{pazarlik_pct} pazarlık gerekli"
+        )
     elif m2_orani <= 0.80:
         p_fiyat = 8.5 if not supheli_dusuk else 7.0
         artilar.append(f"Bölge m² ortalamasına göre iskontolu ({fiyat_m2:,} TL/m² vs ~{ref_m2:,} TL/m²)")
@@ -1023,6 +1032,7 @@ def score_listing(
         "fiyat_m2_brut": fiyat_m2,
         "bolge_ref_m2": ref_m2,
         "supheli_dusuk_fiyat": supheli_dusuk,
+        "pazarlik_payli": pazarlik_payli,
         "emsal_kira": rent_info,
         "gercekci_aylik_kira_tl": gercekci_kira_tl,
         "satici_kira_iddiasi_tl": satici_kira_iddiasi,
@@ -1652,6 +1662,7 @@ def write_dashboard_html(
             "son_degisiklik_zamani": last_change_str,
             "portal_durumlari": portal_statuses,
             "config_max_budget": cfg["butce"]["max_fiyat_tl"],
+            "config_target_budget": cfg["butce"].get("hedef_max_fiyat_tl", 2000000),
             "config_priority_budget": cfg["butce"]["oncelikli_max_fiyat_tl"],
             "raw_count": raw_count,
             "dedup_count": dedup_count,
@@ -1798,6 +1809,7 @@ def write_dashboard_html(
     .badge.pot-high {{ background: rgba(16, 185, 129, 0.18); border-color: rgba(16, 185, 129, 0.5); color: #6ee7b7; }}
     .badge.pot-mid {{ background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.4); color: #bae6fd; }}
     .badge.pot-low {{ background: rgba(148, 163, 184, 0.14); border-color: rgba(148, 163, 184, 0.35); color: #cbd5e1; }}
+    .badge.pazarlik {{ background: rgba(251, 146, 60, 0.18); border-color: rgba(251, 146, 60, 0.55); color: #fed7aa; }}
 
     .v2-strip {{
       display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
@@ -2129,6 +2141,7 @@ def write_dashboard_html(
           `<span class="badge ${{riskCls}}">${{riskDot}} Deprem: ${{dr.etiket}} (${{dr.pga_g}}g)</span>`,
         ];
         if (x.fiyat_tl <= DATA.config_priority_budget) badges.unshift('<span class="badge prio">≤ 1.5M Öncelikli</span>');
+        if (x.pazarlik_payli || x.fiyat_tl > (DATA.config_target_budget || 2000000)) badges.unshift('<span class="badge pazarlik">🤝 Pazarlık Paylı (≤ 2M Hedef)</span>');
         if ((sd.bina_yasi_duzeltme || 0) > 0) badges.push(`<span class="badge prio">+${{sd.bina_yasi_duzeltme}} Genç Bina</span>`);
         if ((sd.bina_yasi_duzeltme || 0) < 0) badges.push(`<span class="badge drop">${{sd.bina_yasi_duzeltme}} Eski Bina (31+)</span>`);
         if ((sd.deprem_risk_cezasi || 0) < 0) badges.push(`<span class="badge risk-high">${{sd.deprem_risk_cezasi}} Deprem/1999 Öncesi</span>`);

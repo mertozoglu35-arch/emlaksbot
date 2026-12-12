@@ -1,6 +1,7 @@
 {
   "butce": {
-    "max_fiyat_tl": 2000000,
+    "max_fiyat_tl": 2250000,
+    "hedef_max_fiyat_tl": 2000000,
     "oncelikli_max_fiyat_tl": 1500000,
     "supheli_dusuk_m2_orani": 0.65
   },

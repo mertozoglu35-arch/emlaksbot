@@ -16,11 +16,15 @@ import json
 import os
 import urllib.error
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR / ".env"
+SESSION_WARN_STATE_PATH = BASE_DIR / ".browser_profile" / "oturum_uyari.json"
+DEFAULT_DASHBOARD_URL = "https://mertozoglu35-arch.github.io/emlaksbot/"
+TR_TZ = timezone(timedelta(hours=3))
 
 
 def load_dotenv_file(env_path: Path = ENV_PATH) -> None:
@@ -48,7 +52,7 @@ def get_telegram_credentials() -> Tuple[str, str, str]:
     load_dotenv_file()
     token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
     chat_id = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
-    dashboard_url = (os.environ.get("DASHBOARD_URL") or "").strip()
+    dashboard_url = (os.environ.get("DASHBOARD_URL") or "").strip() or DEFAULT_DASHBOARD_URL
     return token, chat_id, dashboard_url
 
 
@@ -254,6 +258,56 @@ def send_opportunity_alerts(
         else:
             failed += 1
     return {"configured": True, "sent": sent, "failed": failed}
+
+
+def send_session_warning_once_per_day(
+    portal: str,
+    reason: str,
+    state_path: Path = SESSION_WARN_STATE_PATH,
+) -> bool:
+    """
+    Sahibinden oturum düşmesi / Cloudflare engeli durumunda günde en fazla 1 kez
+    Telegram uyarısı gönderir. Token yoksa hata vermeden sessizce atlar.
+    """
+    token, chat_id, dash = get_telegram_credentials()
+    if not token or not chat_id:
+        return False
+
+    today_tr = datetime.now(TR_TZ).strftime("%Y-%m-%d")
+    portal_key = (portal or "sahibinden").lower().strip()
+    state: Dict[str, str] = {}
+    if state_path.exists():
+        try:
+            with open(state_path, "r", encoding="utf-8") as f:
+                state = json.load(f) or {}
+        except Exception:
+            state = {}
+
+    if state.get(portal_key) == today_tr:
+        return False
+
+    portal_title = portal_key.title()
+    safe_reason = html.escape(str(reason or "cloudflare_skipped"))
+    msg = (
+        f"⚠️ <b>{portal_title} oturumu yenilenmeli — PC'de -ProfilHazirla çalıştır</b>\n\n"
+        f"• Tespit edilen durum: <code>{safe_reason}</code>\n"
+        f"• Komut:\n"
+        f"<code>powershell -ExecutionPolicy Bypass -File .\\scripts\\windows_servis_kur.ps1 -ProfilHazirla</code>\n\n"
+        f"<i>Not: Bu uyarı günde en fazla 1 kez gönderilir; Emlakjet &amp; Hepsiemlak bulutta kesintisiz devam eder.</i>"
+    )
+    if dash:
+        msg += f'\n📊 <a href="{html.escape(dash, quote=True)}">Canlı Fırsat Panosu</a>'
+
+    ok = send_telegram_html(msg, token, chat_id)
+    if ok:
+        try:
+            state_path.parent.mkdir(parents=True, exist_ok=True)
+            state[portal_key] = today_tr
+            with open(state_path, "w", encoding="utf-8") as f:
+                json.dump(state, f, ensure_ascii=False, indent=2)
+        except Exception:
+            pass
+    return ok
 
 
 def main() -> None:
