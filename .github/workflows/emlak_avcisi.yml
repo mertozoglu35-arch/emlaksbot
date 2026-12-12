@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       max_pages:
-        description: 'İl başına taranacak en fazla liste sayfası (1 veya 2)'
+        description: 'İl başına taranacak en fazla liste sayfası (varsayılan: 2)'
         required: false
-        default: '1'
+        default: '2'
       dry_run:
         description: 'Sadece test çalıştırması yap (commit ve bildirim yapma)'
         required: false
@@ -91,6 +91,21 @@ jobs:
             EXTRA_ARGS="$EXTRA_ARGS --dry-run"
           fi
           python scripts/tarayici.py --mode cloud $EXTRA_ARGS
+
+      - name: Sahibinden & Hepsiemlak resmi e-posta bildirim köprüsü (IMAP)
+        if: ${{ github.event.inputs.test_telegram != 'true' }}
+        env:
+          IMAP_EMAIL: ${{ secrets.IMAP_EMAIL }}
+          IMAP_APP_PASSWORD: ${{ secrets.IMAP_APP_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/mail_okuyucu.py --dry-run
+          else
+            python scripts/mail_okuyucu.py
+          fi
 
       - name: GitHub Pages panosunu (docs/index.html) eşitle
         if: ${{ github.event.inputs.test_telegram != 'true' && github.event.inputs.dry_run != 'true' }}

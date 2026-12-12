@@ -279,7 +279,7 @@ def deduplicate_listings(raw_listings: List[Dict[str, Any]]) -> List[Dict[str, A
     merged: List[Dict[str, Any]] = []
     for cl in clusters:
         # En düşük fiyatlıyı (eşitlikte Sahibinden > Emlakjet > Hepsiemlak önceliğiyle) seç
-        portal_prio = {"sahibinden": 0, "emlakjet": 1, "hepsiemlak": 2, "zingat": 3}
+        portal_prio = {"sahibinden": 0, "emlakjet": 1, "hepsiemlak": 2}
         cl_sorted = sorted(
             cl,
             key=lambda x: (int(x.get("fiyat_tl") or 999999999), portal_prio.get(x.get("portal", ""), 9)),
@@ -1244,13 +1244,12 @@ def update_scan_log(
                 "sahibinden": {"durum": "ok", "tarih": now_iso},
                 "emlakjet": {"durum": "ok", "tarih": now_iso},
                 "hepsiemlak": {"durum": "ok", "tarih": now_iso},
-                "zingat": {"durum": "redirect_hepsiemlak", "tarih": now_iso},
             },
             "loglar": [],
         }
 
     son_durumlar = log_data.setdefault("son_portal_durumlari", {})
-    son_durumlar.setdefault("zingat", {"durum": "redirect_hepsiemlak", "tarih": now_iso})
+    son_durumlar.pop("zingat", None)
     for p, st in portal_statuses.items():
         son_durumlar[p.lower()] = {"durum": st, "tarih": now_iso}
 
@@ -1552,15 +1551,14 @@ def write_daily_summary_md(
     lines.append("")
     lines.append(f"- **Tarama Tarihi:** {now_str}")
     lines.append(f"- **Bütçe Limiti (`config.json`):** Maksimum **{cfg['butce']['max_fiyat_tl']:,} TL** (Öncelikli eşik: ≤ {cfg['butce']['oncelikli_max_fiyat_tl']:,} TL)")
-    lines.append(f"- **Canlı Veri Özeti:** 4 portal taraması → **{raw_count} canlı detay sayfası** → **{dedup_count} tekilleştirilmiş ilan** → **{len(scored)} kriter içi fırsat** | **{len(eliminated)} elenen riskli/uygunsuz ilan**")
+    lines.append(f"- **Canlı Veri Özeti:** 3 portal taraması → **{raw_count} canlı detay sayfası** → **{dedup_count} tekilleştirilmiş ilan** → **{len(scored)} kriter içi fırsat** | **{len(eliminated)} elenen riskli/uygunsuz ilan**")
     lines.append(f"- **Öne Çıkanlar:** **{len(p75_list)} adet 75+ puanlı** ilan | **{len(yeni_list)} yeni düşen** | **{len(dusen_list)} fiyatı kırılan**")
     lines.append("")
     lines.append("## Portal Durumu ve Veri Doğrulama Notları")
-    lines.append("- **Sahibinden (`sahibinden.com`):** Manuel doğrulama sonrası aktif oturumda 17 satılık daire detay sayfası + 18 İzmir mahalle/oda kırılımında canlı emsal kira verisi doğrulandı.")
-    lines.append("- **Emlakjet (`emlakjet.com`):** 20 satılık daire detay sayfası + 19 Manisa/Aydın/dış İzmir emsal kira verisi doğrulandı.")
-    lines.append("- **Hepsiemlak (`hepsiemlak.com`):** Manisa ve Aydın'da 9 canlı satılık detay sayfası doğrulandı; İzmir dış ilçelerde Cloudflare HTTP 429 hız sınırında güvenli şekilde duraklandı.")
-    lines.append("- **Zingat (`zingat.com`):** Canlı kontrolde `zingat.com` alan adının doğrudan `hepsiemlak.com` adresine yönlendiği doğrulandı (Zingat portföyü Hepsiemlak altında birleşmiş durumda).")
-    lines.append("- **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar (örn. *Aydın Efeler Zafer eşyalı 2+1* Emlakjet+Hepsiemlak, *Bayraklı Alpaslan* ve *Kemalpaşa Bağyurdu* Sahibinden+Emlakjet) başarıyla eşleştirilip tekilleştirildi.")
+    lines.append("- **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü ile takip edilir.")
+    lines.append("- **Emlakjet (`emlakjet.com`):** 7/24 bulut Playwright motoru ile İzmir, Manisa ve yakın Aydın ilk 2 sayfa delta taraması yapılır.")
+    lines.append("- **Hepsiemlak (`hepsiemlak.com`):** Bulut Playwright taraması + resmi e-posta bildirim köprüsü ile takip edilir.")
+    lines.append("- **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.")
     lines.append("")
 
     if dusen_list:
@@ -1978,16 +1976,15 @@ def write_dashboard_html(
     // Portal durum rozetleri
     const portalLabels = {{
       ok: ['Canlı OK', 'ok'],
-      cloud_skipped: ['Bulut Modu (Yerel Gerekli)', 'warn'],
+      cloud_skipped: ['Bulut Modu (Yerel/Mail)', 'warn'],
       cloudflare_skipped: ['Cloudflare (Turda Atlandı)', 'warn'],
       blocked_429: ['HTTP 429 (Turda Atlandı)', 'warn'],
-      login_required: ['Giriş Gerekli (Atlandı)', 'warn'],
-      redirect_hepsiemlak: ['Hepsiemlak Yönlendirmesi', 'warn']
+      login_required: ['Giriş Gerekli (Atlandı)', 'warn']
     }};
     const pd = DATA.portal_durumlari || {{}};
-    const portalOrder = [['sahibinden', 'Sahibinden'], ['emlakjet', 'Emlakjet'], ['hepsiemlak', 'Hepsiemlak'], ['zingat', 'Zingat']];
+    const portalOrder = [['sahibinden', 'Sahibinden'], ['emlakjet', 'Emlakjet'], ['hepsiemlak', 'Hepsiemlak']];
     document.getElementById('portalPills').innerHTML = portalOrder.map(([k, name]) => {{
-      const info = pd[k] || {{ durum: k === 'zingat' ? 'redirect_hepsiemlak' : 'ok' }};
+      const info = pd[k] || {{ durum: 'ok' }};
       const [lbl, cls] = portalLabels[info.durum] || [info.durum || 'OK', ''];
       return `<span class="pill ${{cls}}">${{name}}: ${{lbl}}</span>`;
     }}).join('');

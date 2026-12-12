@@ -1415,7 +1415,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
     if args.dry_run:
         base_delay = min(base_delay, 1.8)
 
-    default_max_pages = max(1, min(2, int(cfg.get("otomasyon", {}).get("max_liste_sayfa", 1))))
+    default_max_pages = max(1, min(2, int(cfg.get("otomasyon", {}).get("max_liste_sayfa", 2))))
     max_pages = args.max_pages if args.max_pages is not None else default_max_pages
     max_details = args.max_details
 

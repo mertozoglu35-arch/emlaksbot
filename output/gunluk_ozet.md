@@ -1,16 +1,15 @@
 # İzmir ve Yakın Çevresi Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 12.12.2026 18:02
-- **Bütçe Limiti (`config.json`):** Maksimum **2,000,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
-- **Canlı Veri Özeti:** 4 portal taraması → **201 canlı detay sayfası** → **180 tekilleştirilmiş ilan** → **51 kriter içi fırsat** | **129 elenen riskli/uygunsuz ilan**
+- **Tarama Tarihi:** 12.12.2026 20:27
+- **Bütçe Limiti (`config.json`):** Maksimum **2,250,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
+- **Canlı Veri Özeti:** 3 portal taraması → **201 canlı detay sayfası** → **180 tekilleştirilmiş ilan** → **51 kriter içi fırsat** | **129 elenen riskli/uygunsuz ilan**
 - **Öne Çıkanlar:** **6 adet 75+ puanlı** ilan | **0 yeni düşen** | **0 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
-- **Sahibinden (`sahibinden.com`):** Manuel doğrulama sonrası aktif oturumda 17 satılık daire detay sayfası + 18 İzmir mahalle/oda kırılımında canlı emsal kira verisi doğrulandı.
-- **Emlakjet (`emlakjet.com`):** 20 satılık daire detay sayfası + 19 Manisa/Aydın/dış İzmir emsal kira verisi doğrulandı.
-- **Hepsiemlak (`hepsiemlak.com`):** Manisa ve Aydın'da 9 canlı satılık detay sayfası doğrulandı; İzmir dış ilçelerde Cloudflare HTTP 429 hız sınırında güvenli şekilde duraklandı.
-- **Zingat (`zingat.com`):** Canlı kontrolde `zingat.com` alan adının doğrudan `hepsiemlak.com` adresine yönlendiği doğrulandı (Zingat portföyü Hepsiemlak altında birleşmiş durumda).
-- **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar (örn. *Aydın Efeler Zafer eşyalı 2+1* Emlakjet+Hepsiemlak, *Bayraklı Alpaslan* ve *Kemalpaşa Bağyurdu* Sahibinden+Emlakjet) başarıyla eşleştirilip tekilleştirildi.
+- **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü ile takip edilir.
+- **Emlakjet (`emlakjet.com`):** 7/24 bulut Playwright motoru ile İzmir, Manisa ve yakın Aydın ilk 2 sayfa delta taraması yapılır.
+- **Hepsiemlak (`hepsiemlak.com`):** Bulut Playwright taraması + resmi e-posta bildirim köprüsü ile takip edilir.
+- **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.
 
 ## En Yüksek Puanlı İlk 10 Fırsat Karşılaştırma Tablosu
 
