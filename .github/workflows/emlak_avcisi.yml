@@ -15,6 +15,11 @@ on:
         required: false
         type: boolean
         default: false
+      test_telegram:
+        description: 'Sadece Telegram bağlantı testi mesajı + canlı pano linki gönder'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -41,12 +46,22 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
+      - name: Telegram bağlantı testi gönder
+        if: ${{ github.event.inputs.test_telegram == 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python scripts/telegram_bildir.py --ping
+
       - name: Bağımlılıkları kur
+        if: ${{ github.event.inputs.test_telegram != 'true' }}
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Playwright Chromium önbelleğini kontrol et
+        if: ${{ github.event.inputs.test_telegram != 'true' }}
         id: pw-cache
         uses: actions/cache@v4
         with:
@@ -54,6 +69,7 @@ jobs:
           key: playwright-chromium-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
 
       - name: Playwright Chromium tarayıcısını kur
+        if: ${{ github.event.inputs.test_telegram != 'true' }}
         run: |
           if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
             playwright install chromium
@@ -61,6 +77,7 @@ jobs:
           playwright install-deps chromium
 
       - name: Bulut delta taramasını çalıştır (Sıfır AI Kotası)
+        if: ${{ github.event.inputs.test_telegram != 'true' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -76,7 +93,7 @@ jobs:
           python scripts/tarayici.py --mode cloud $EXTRA_ARGS
 
       - name: GitHub Pages panosunu (docs/index.html) eşitle
-        if: ${{ github.event.inputs.dry_run != 'true' }}
+        if: ${{ github.event.inputs.test_telegram != 'true' && github.event.inputs.dry_run != 'true' }}
         run: |
           mkdir -p docs
           if [ -f output/firsat_panosu.html ]; then
@@ -85,7 +102,7 @@ jobs:
           touch docs/.nojekyll
 
       - name: Güncel verileri ve canlı panoyu repoya kaydet
-        if: ${{ github.event.inputs.dry_run != 'true' }}
+        if: ${{ github.event.inputs.test_telegram != 'true' && github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "emlak-avcisi-bot"
           git config user.email "actions@github.com"

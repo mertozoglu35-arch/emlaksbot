@@ -312,12 +312,27 @@ def send_session_warning_once_per_day(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Emlak Avcısı Telegram Bildirim Testi")
-    parser.add_argument("--test", action="store_true", help="Örnek bir test mesajı gönder")
+    parser.add_argument("--test", action="store_true", help="Örnek bir fırsat test mesajı gönder")
+    parser.add_argument("--ping", action="store_true", help="Hızlı bağlantı doğrulama mesajı + canlı pano linki gönder")
     args = parser.parse_args()
 
     token, chat_id, dash = get_telegram_credentials()
     if not token or not chat_id:
         print("TELEGRAM_PASIF | TELEGRAM_BOT_TOKEN veya TELEGRAM_CHAT_ID ayarlı değil (sessizce atlandı).")
+        if args.ping:
+            raise SystemExit(1)
+        return
+
+    if args.ping:
+        safe_dash = html.escape(dash, quote=True)
+        ping_msg = (
+            "✅ <b>Emlak Avcısı 7/24 Telegram Bağlantısı Aktif!</b>\n\n"
+            f'📊 <a href="{safe_dash}">Canlı Fırsat Panosu</a> ({html.escape(dash)})'
+        )
+        ok = send_telegram_html(ping_msg, token, chat_id)
+        print(f"TELEGRAM_PING | sonuc={'OK' if ok else 'HATA'} | pano={dash}")
+        if not ok:
+            raise SystemExit(1)
         return
 
     if args.test:
