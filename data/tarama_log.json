@@ -2,16 +2,16 @@
   "son_kontrol_zamani": "2026-12-12T18:02:26",
   "son_portal_durumlari": {
     "sahibinden": {
-      "durum": "ok",
-      "tarih": "2026-12-12T12:31:16"
+      "durum": "cloud_skipped",
+      "tarih": "2026-12-12T17:52:40"
     },
     "emlakjet": {
       "durum": "ok",
-      "tarih": "2026-12-12T12:31:16"
+      "tarih": "2026-12-12T17:52:40"
     },
     "hepsiemlak": {
-      "durum": "ok",
-      "tarih": "2026-12-12T12:31:16"
+      "durum": "cloudflare_skipped",
+      "tarih": "2026-12-12T17:52:40"
     },
     "zingat": {
       "durum": "redirect_hepsiemlak",
