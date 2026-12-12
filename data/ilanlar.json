@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-12T18:02:26",
-  "son_kontrol_zamani": "2026-12-12T18:02:26",
+  "son_guncelleme": "2026-12-12T19:26:43",
+  "son_kontrol_zamani": "2026-12-12T19:26:43",
   "son_degisiklik_zamani": "2026-12-12T12:31:16",
   "toplam_taranan_detay": 201,
   "tekillestirilen_toplam": 180,
@@ -5961,126 +5961,6 @@
     },
     {
       "portal": "emlakjet",
-      "ilan_id": "20184101",
-      "baslik": "Ragıpbey Sevgi Yolunda 95 M2 2+1 Bakımlı Doğalgazlı Daire",
-      "fiyat_tl": 1675000,
-      "il": "Manisa",
-      "ilce": "Akhisar",
-      "mahalle": "Ragıp Bey",
-      "oda_sayisi": "2+1",
-      "brut_m2": 95,
-      "net_m2": 90,
-      "bulundugu_kat": "4.Kat",
-      "kat_sayisi": 4,
-      "bina_yasi": "31 Ve Üzeri",
-      "isitma": "Kombi Doğalgaz",
-      "tapu_durumu": "Kat İrtifakı",
-      "krediye_uygun": "Evet",
-      "esyali": "Eşyasız",
-      "kullanim_durumu": "Boş",
-      "aidat": null,
-      "ilan_tarihi": "9 Aralık 2026",
-      "aciklama": "DAİREMİZ RAGIPBEY MAHALLESİNDE ŞEHRİN TAM MERKEZİNDE TÜM SOSYAL OLANAKLARA SIFIR KONUMDADIR. 95 M2 BAĞIMSIZ MUTFAKLI 2+1 ODA YAPISINA SAHİP GAYRİMENKULÜMÜZDE ÇİFT WC,DOĞALGAZ VE DIŞ CEPHESİNDE ISI VE SES YALITIMI BULUNMAKTADIR. BİNA GİRİŞ CEPHESİNE GÖRE ARKADA KONUMLANAN DAİREMİZ PENCERE VE BALKONUNDAN ÖĞRETMEN EVİ,VERGİ DAİRESİ VE HÜKÜMET KONAĞINA BAKMAKTA OLUP ODALAR AYDINLIK VE FERAHTIR. KREDİ SORUNU BULUNMAYAN DAİREMİZ İÇİN DİLEDİĞİNİZ KADAR KREDİ KULLANIMI YAPABİLİRSİNİZ. GAYRİMENKULÜMÜZÜ YAKINDAN GÖRMEK VE DETAYLI BİLGİ İÇİN İLETİŞİME GEÇEBİLİRSİNİZ. FİRMAMIZ PAZARLADIĞI TÜM MÜLKLERDE TEK YETKİLİ OFİS OLARAK FAALİYET GÖSTERMEKTE OLUP KONUM VE ÇEVRE BİLGİSİ DOĞRU VERİLMİŞTİR.",
-      "url": "https://www.emlakjet.com/ilan/ragipbey-sevgi-yolunda-95-m2-21-bakimli-dogalgazli-daire-20184101",
-      "ofis_adi": "Mkm Yatırım Gayrimenkul",
-      "portallar": [
-        "emlakjet"
-      ],
-      "alternatif_linkler": [],
-      "tekil_anahtar": "5e2ba990b7",
-      "ofis_kimligi": "ofis:mkm yatirim gayrimenkul",
-      "bolge_oncelik": 2,
-      "kat_sinifi": "son_kat",
-      "kat_etiketi": "4. Kat (Son Kat)",
-      "bina_yasi_sayisal": 31,
-      "fiyat_m2_brut": 17632,
-      "bolge_ref_m2": 23000,
-      "supheli_dusuk_fiyat": false,
-      "emsal_kira": {
-        "min_kira_tl": 13000,
-        "medyan_kira_tl": 21750,
-        "max_kira_tl": 32000,
-        "ornek_sayisi": 18,
-        "kaynak": "emlakjet",
-        "eslesme_mahalle": "Genel / Atatürk, Ragıp Bey",
-        "not": "Atatürk Mah. 22.500-27.500 TL, Ragıp Bey 13.000-20.000 TL",
-        "eslesme_seviyesi": "İlçe"
-      },
-      "gercekci_aylik_kira_tl": 21750,
-      "satici_kira_iddiasi_tl": null,
-      "amortisman_yil": 6.4,
-      "yillik_brut_getiri_pct": 15.6,
-      "bolge_potansiyel": {
-        "yillik_prim_yuzde": 25.0,
-        "prim_kaynagi": "İlçe Katalizör Tahmini",
-        "potansiyel_rozeti": "Dengeli",
-        "katalizor": "Akhisar OSB ve İzmir–İstanbul otoyol bağlantısı",
-        "mahalle_m2_ort_tl": 23000,
-        "bolge_iskonto_yuzde": 23.3,
-        "iskonto_kaynagi": "İlçe m² Referansı",
-        "toplam_yatirim_gucu_pct": 40.6
-      },
-      "deprem_riski": {
-        "seviye": "yuksek",
-        "etiket": "Yüksek Risk",
-        "renk": "red",
-        "pga_g": 0.43,
-        "pga_kaynagi": "AFAD İlçe Ortalaması",
-        "aciklama": "1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.430g ≥ 0.40g)",
-        "ceza_puan": -6.0
-      },
-      "kredi_ozeti": {
-        "ltv_band": "%65–%70",
-        "azami_kredi_min_tl": 1090000,
-        "azami_kredi_max_tl": 1170000,
-        "gereken_pesinat_min_tl": 505000,
-        "gereken_pesinat_max_tl": 585000,
-        "tahmini_aylik_taksit_tl": 34958,
-        "kredi_aylik_faiz_orani": 0.0289,
-        "kredi_vade_ay": 120,
-        "kira_karsilama_orani_pct": 62.2,
-        "aylik_net_cepten_cikis_tl": 13208,
-        "enerji_notu": "Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski)"
-      },
-      "skor_detay": {
-        "kira_amortisman": 27.4,
-        "konum_kiralama_hizi": 11.5,
-        "tapu_kredi_enerji": 11.0,
-        "fiziksel_durum_kat": 9.0,
-        "fiyat_piyasa_avantaji": 8.5,
-        "bina_yasi_duzeltme": -10.0,
-        "yakinlik_bonusu": 0.0,
-        "deprem_risk_cezasi": -6.0
-      },
-      "toplam_puan": 51.4,
-      "artilar": [
-        "Hedef bandında emsal kira (~21,750 TL/ay)",
-        "Çok hızlı brüt amortisman (6.4 yıl / %15.6 getiri)",
-        "Konum avantajı: Merkezi / toplu ulaşım kolay",
-        "Isıtma avantajı (Kombi Doğalgaz)",
-        "Bakımlı / masrafsız / oturuma hazır",
-        "Bölge m² ortalamasına göre iskontolu (17,632 TL/m² vs ~23,000 TL/m²)"
-      ],
-      "eksiler": [
-        "31+ yaş eski bina cezası (-10 puan · deprem, ekspertiz ve tadilat riski)",
-        "Kat İrtifakı tapulu — iskan ve mesken niteliği mutlaka teyit edilmeli",
-        "Bina yaşı yüksek (31 Ve Üzeri) — banka ekspertiz ve enerji sınıfı sınırı kontrol edilmeli",
-        "En üst/son kat (4. Kat (Son Kat)) — çatı yalıtımı/akıntı kontrolü yapılmalı"
-      ],
-      "uyarilar": [
-        "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.430g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
-      ],
-      "ilk_gorulme": "2026-12-12T11:11:01",
-      "fiyat_degisimi_tl": 0,
-      "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 0.0,
-      "onceki_fiyat_tl": null,
-      "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
-      "son_24_saatte_fiyat_dustu": false
-    },
-    {
-      "portal": "emlakjet",
       "ilan_id": "19691905",
       "baslik": "Manisa Akhisarda Satılık 2+1 Daire",
       "fiyat_tl": 1950000,
@@ -6375,6 +6255,25 @@
       "satici_kira_iddiasi_tl": null,
       "amortisman_yil": 7.8,
       "yillik_brut_getiri_pct": 12.9,
+      "bolge_potansiyel": {
+        "yillik_prim_yuzde": 25.0,
+        "prim_kaynagi": "İlçe Katalizör Tahmini",
+        "potansiyel_rozeti": "Dengeli",
+        "katalizor": "Akhisar OSB ve İzmir–İstanbul otoyol bağlantısı",
+        "mahalle_m2_ort_tl": 23000,
+        "bolge_iskonto_yuzde": 23.3,
+        "iskonto_kaynagi": "İlçe m² Referansı",
+        "toplam_yatirim_gucu_pct": 37.9
+      },
+      "deprem_riski": {
+        "seviye": "yuksek",
+        "etiket": "Yüksek Risk",
+        "renk": "red",
+        "pga_g": 0.43,
+        "pga_kaynagi": "AFAD İlçe Ortalaması",
+        "aciklama": "1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.430g ≥ 0.40g)",
+        "ceza_puan": -6.0
+      },
       "kredi_ozeti": {
         "ltv_band": "%65–%70",
         "azami_kredi_min_tl": 1090000,
@@ -6382,6 +6281,10 @@
         "gereken_pesinat_min_tl": 505000,
         "gereken_pesinat_max_tl": 585000,
         "tahmini_aylik_taksit_tl": 34958,
+        "kredi_aylik_faiz_orani": 0.0289,
+        "kredi_vade_ay": 120,
+        "kira_karsilama_orani_pct": 51.5,
+        "aylik_net_cepten_cikis_tl": 16958,
         "enerji_notu": "Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski)"
       },
       "skor_detay": {
@@ -6391,9 +6294,10 @@
         "fiziksel_durum_kat": 9.0,
         "fiyat_piyasa_avantaji": 8.5,
         "bina_yasi_duzeltme": -10.0,
-        "yakinlik_bonusu": 0.0
+        "yakinlik_bonusu": 0.0,
+        "deprem_risk_cezasi": -6.0
       },
-      "toplam_puan": 54.0,
+      "toplam_puan": 48.0,
       "artilar": [
         "Çok hızlı brüt amortisman (7.8 yıl / %12.9 getiri)",
         "Konum avantajı: Merkezi / toplu ulaşım kolay",
@@ -6408,7 +6312,9 @@
         "Bina yaşı yüksek (31 Ve Üzeri) — banka ekspertiz ve enerji sınıfı sınırı kontrol edilmeli",
         "En üst/son kat (4. Kat (Son Kat)) — çatı yalıtımı/akıntı kontrolü yapılmalı"
       ],
-      "uyarilar": [],
+      "uyarilar": [
+        "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.430g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
+      ],
       "ilk_gorulme": "2026-12-12T11:11:01",
       "fiyat_degisimi_tl": 0,
       "durum_degisimi": "MEVCUT",
