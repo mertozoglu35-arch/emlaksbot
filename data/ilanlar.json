@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-12T20:48:22",
-  "son_kontrol_zamani": "2026-12-12T20:48:22",
+  "son_guncelleme": "2026-12-12T20:50:05",
+  "son_kontrol_zamani": "2026-12-12T20:50:05",
   "son_degisiklik_zamani": "2026-12-12T20:48:22",
   "toplam_taranan_detay": 246,
   "tekillestirilen_toplam": 224,
@@ -548,6 +548,102 @@
       "not": "Karabağlar Kibar 2+1 canlı kiralık taraması (2 örnek)"
     },
     {
+      "il": "Aydın",
+      "ilce": "Söke",
+      "mahalle": "Yenicamii",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 20000,
+      "medyan_kira_tl": 32500,
+      "max_kira_tl": 36000,
+      "ornek_sayisi": 5,
+      "kaynak": "emlakjet",
+      "not": "Söke Yenicamii 2+1 canlı kiralık taraması (5 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalle": "Reşat Bey",
+      "oda_tipi": "3+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 20000,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Akhisar Reşat Bey 3+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 20250,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 14,
+      "kaynak": "emlakjet",
+      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (14 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 23500,
+      "max_kira_tl": 52000,
+      "ornek_sayisi": 19,
+      "kaynak": "emlakjet",
+      "not": "Şehzadeler ilçe geneli 2+1 canlı kiralık taraması (19 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Kemalpaşa",
+      "mahalle": "Genel",
+      "oda_tipi": "3+1",
+      "min_kira_tl": 25000,
+      "medyan_kira_tl": 34000,
+      "max_kira_tl": 45000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Kemalpaşa ilçe geneli 3+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Konak",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 20000,
+      "medyan_kira_tl": 30000,
+      "max_kira_tl": 75000,
+      "ornek_sayisi": 19,
+      "kaynak": "emlakjet",
+      "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (19 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Torbalı",
+      "mahalle": "Cumhuriyet",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 16000,
+      "medyan_kira_tl": 18000,
+      "max_kira_tl": 20000,
+      "ornek_sayisi": 5,
+      "kaynak": "emlakjet",
+      "not": "Torbalı Cumhuriyet 2+1 canlı kiralık taraması (5 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Çiğli",
+      "mahalle": "Genel",
+      "oda_tipi": "1+1",
+      "min_kira_tl": 17000,
+      "medyan_kira_tl": 27000,
+      "max_kira_tl": 45000,
+      "ornek_sayisi": 19,
+      "kaynak": "emlakjet",
+      "not": "Çiğli ilçe geneli 1+1 canlı kiralık taraması (19 örnek)"
+    },
+    {
       "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
@@ -990,102 +1086,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Aydın",
-      "ilce": "Söke",
-      "mahalle": "Yenicamii",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 20000,
-      "medyan_kira_tl": 32500,
-      "max_kira_tl": 36000,
-      "ornek_sayisi": 5,
-      "kaynak": "emlakjet",
-      "not": "Söke Yenicamii 2+1 canlı kiralık taraması (5 örnek)"
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Akhisar",
-      "mahalle": "Reşat Bey",
-      "oda_tipi": "3+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 20000,
-      "max_kira_tl": 33000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Akhisar Reşat Bey 3+1 canlı kiralık taraması (6 örnek)"
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Turgutlu",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 20250,
-      "max_kira_tl": 33000,
-      "ornek_sayisi": 14,
-      "kaynak": "emlakjet",
-      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (14 örnek)"
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Şehzadeler",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 23500,
-      "max_kira_tl": 52000,
-      "ornek_sayisi": 19,
-      "kaynak": "emlakjet",
-      "not": "Şehzadeler ilçe geneli 2+1 canlı kiralık taraması (19 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Kemalpaşa",
-      "mahalle": "Genel",
-      "oda_tipi": "3+1",
-      "min_kira_tl": 25000,
-      "medyan_kira_tl": 34000,
-      "max_kira_tl": 45000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Kemalpaşa ilçe geneli 3+1 canlı kiralık taraması (6 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Konak",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 20000,
-      "medyan_kira_tl": 30000,
-      "max_kira_tl": 75000,
-      "ornek_sayisi": 19,
-      "kaynak": "emlakjet",
-      "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (19 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Torbalı",
-      "mahalle": "Cumhuriyet",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 16000,
-      "medyan_kira_tl": 18000,
-      "max_kira_tl": 20000,
-      "ornek_sayisi": 5,
-      "kaynak": "emlakjet",
-      "not": "Torbalı Cumhuriyet 2+1 canlı kiralık taraması (5 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Çiğli",
-      "mahalle": "Genel",
-      "oda_tipi": "1+1",
-      "min_kira_tl": 17000,
-      "medyan_kira_tl": 27000,
-      "max_kira_tl": 45000,
-      "ornek_sayisi": 19,
-      "kaynak": "emlakjet",
-      "not": "Çiğli ilçe geneli 1+1 canlı kiralık taraması (19 örnek)"
     }
   ],
   "ilanlar": [
@@ -2765,11 +2765,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%12.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -2886,11 +2886,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%12.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -3251,11 +3251,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.402g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -3610,11 +3610,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%9.2 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -3854,11 +3854,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.465g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -4797,11 +4797,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.459g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -5408,11 +5408,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.409g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -5530,11 +5530,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%7.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -6424,18 +6424,18 @@
       "pazarlik_payli": false,
       "emsal_kira": {
         "min_kira_tl": 15000,
-        "medyan_kira_tl": 24000,
-        "max_kira_tl": 30000,
-        "ornek_sayisi": 15,
+        "medyan_kira_tl": 23500,
+        "max_kira_tl": 52000,
+        "ornek_sayisi": 19,
         "kaynak": "emlakjet",
-        "eslesme_mahalle": "Genel / Utku, Tunca",
-        "not": "15 adet 2+1 örneği (52.000 TL uç lüks teraslı hariç 15.000-30.000 TL; Utku 16.500+ TL; Tunca 3+1 22.500-32.000 TL)",
+        "eslesme_mahalle": "Genel",
+        "not": "Şehzadeler ilçe geneli 2+1 canlı kiralık taraması (19 örnek)",
         "eslesme_seviyesi": "İlçe"
       },
-      "gercekci_aylik_kira_tl": 24000,
+      "gercekci_aylik_kira_tl": 23500,
       "satici_kira_iddiasi_tl": null,
-      "amortisman_yil": 6.9,
-      "yillik_brut_getiri_pct": 14.4,
+      "amortisman_yil": 7.1,
+      "yillik_brut_getiri_pct": 14.1,
       "bolge_potansiyel": {
         "yillik_prim_yuzde": 26.0,
         "prim_kaynagi": "İlçe Katalizör Tahmini",
@@ -6444,7 +6444,7 @@
         "mahalle_m2_ort_tl": 25000,
         "bolge_iskonto_yuzde": 27.3,
         "iskonto_kaynagi": "İlçe m² Referansı",
-        "toplam_yatirim_gucu_pct": 40.4
+        "toplam_yatirim_gucu_pct": 40.1
       },
       "deprem_riski": {
         "seviye": "yuksek",
@@ -6464,12 +6464,12 @@
         "tahmini_aylik_taksit_tl": 41830,
         "kredi_aylik_faiz_orani": 0.0289,
         "kredi_vade_ay": 120,
-        "kira_karsilama_orani_pct": 57.4,
-        "aylik_net_cepten_cikis_tl": 17830,
+        "kira_karsilama_orani_pct": 56.2,
+        "aylik_net_cepten_cikis_tl": 18330,
         "enerji_notu": "Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski)"
       },
       "skor_detay": {
-        "kira_amortisman": 29.2,
+        "kira_amortisman": 28.8,
         "konum_kiralama_hizi": 18.5,
         "tapu_kredi_enerji": 11.0,
         "fiziksel_durum_kat": 4.0,
@@ -6478,10 +6478,10 @@
         "yakinlik_bonusu": 5.0,
         "deprem_risk_cezasi": -6.0
       },
-      "toplam_puan": 60.2,
+      "toplam_puan": 59.8,
       "artilar": [
-        "Hedef bandında emsal kira (~24,000 TL/ay)",
-        "Çok hızlı brüt amortisman (6.9 yıl / %14.4 getiri)",
+        "Hedef bandında emsal kira (~23,500 TL/ay)",
+        "Çok hızlı brüt amortisman (7.1 yıl / %14.1 getiri)",
         "Konum avantajı: Raylı sistem/İZBAN/metro yakını, Hastane/sağlık kurumu yakını, Merkezi / toplu ulaşım kolay",
         "Bölge m² ortalamasına göre iskontolu (18,182 TL/m² vs ~25,000 TL/m²)",
         "İzmir / Salihli–Turgutlu–Manisa Merkez yakınlık bonusu (+5 puan)"
@@ -9339,18 +9339,18 @@
       "pazarlik_payli": true,
       "emsal_kira": {
         "min_kira_tl": 15000,
-        "medyan_kira_tl": 24000,
-        "max_kira_tl": 30000,
-        "ornek_sayisi": 15,
+        "medyan_kira_tl": 23500,
+        "max_kira_tl": 52000,
+        "ornek_sayisi": 19,
         "kaynak": "emlakjet",
-        "eslesme_mahalle": "Genel / Utku, Tunca",
-        "not": "15 adet 2+1 örneği (52.000 TL uç lüks teraslı hariç 15.000-30.000 TL; Utku 16.500+ TL; Tunca 3+1 22.500-32.000 TL)",
+        "eslesme_mahalle": "Genel",
+        "not": "Şehzadeler ilçe geneli 2+1 canlı kiralık taraması (19 örnek)",
         "eslesme_seviyesi": "İlçe"
       },
-      "gercekci_aylik_kira_tl": 21000,
+      "gercekci_aylik_kira_tl": 20750,
       "satici_kira_iddiasi_tl": null,
-      "amortisman_yil": 8.6,
-      "yillik_brut_getiri_pct": 11.6,
+      "amortisman_yil": 8.7,
+      "yillik_brut_getiri_pct": 11.4,
       "bolge_potansiyel": {
         "yillik_prim_yuzde": 19.0,
         "prim_kaynagi": "Endeksa Canlı",
@@ -9359,7 +9359,7 @@
         "mahalle_m2_ort_tl": 35850,
         "bolge_iskonto_yuzde": 24.0,
         "iskonto_kaynagi": "Endeksa Canlı",
-        "toplam_yatirim_gucu_pct": 30.6
+        "toplam_yatirim_gucu_pct": 30.4
       },
       "deprem_riski": {
         "seviye": "yuksek",
@@ -9379,12 +9379,12 @@
         "tahmini_aylik_taksit_tl": 45415,
         "kredi_aylik_faiz_orani": 0.0289,
         "kredi_vade_ay": 120,
-        "kira_karsilama_orani_pct": 46.2,
-        "aylik_net_cepten_cikis_tl": 24415,
+        "kira_karsilama_orani_pct": 45.7,
+        "aylik_net_cepten_cikis_tl": 24665,
         "enerji_notu": "Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski)"
       },
       "skor_detay": {
-        "kira_amortisman": 26.8,
+        "kira_amortisman": 26.6,
         "konum_kiralama_hizi": 11.5,
         "tapu_kredi_enerji": 11.0,
         "fiziksel_durum_kat": 3.5,
@@ -9393,10 +9393,10 @@
         "yakinlik_bonusu": 5.0,
         "deprem_risk_cezasi": -6.0
       },
-      "toplam_puan": 45.8,
+      "toplam_puan": 45.6,
       "artilar": [
-        "Hedef bandında emsal kira (~21,000 TL/ay)",
-        "Çok hızlı brüt amortisman (8.6 yıl / %11.6 getiri)",
+        "Hedef bandında emsal kira (~20,750 TL/ay)",
+        "Çok hızlı brüt amortisman (8.7 yıl / %11.4 getiri)",
         "Konum avantajı: Merkezi / toplu ulaşım kolay",
         "İzmir / Salihli–Turgutlu–Manisa Merkez yakınlık bonusu (+5 puan)"
       ],
@@ -9411,11 +9411,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.476g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-12T20:48:22",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
