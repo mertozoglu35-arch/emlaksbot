@@ -1677,6 +1677,9 @@ def write_dashboard_html(
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
   <title>İzmir &amp; Ege Yatırımlık Konut Fırsat Panosu</title>
   <style>
     :root {{
@@ -1781,6 +1784,11 @@ def write_dashboard_html(
     .card.high-quake {{ border-color: rgba(239, 68, 68, 0.65); }}
 
     .card-top {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }}
+    .entry-ts {{
+      display: inline-block; font-size: 0.7rem; color: #94a3b8; background: rgba(15, 23, 42, 0.75);
+      border: 1px solid #26354d; border-radius: 6px; padding: 2px 7px; margin-bottom: 5px;
+      font-weight: 600; letter-spacing: 0.01em;
+    }}
     .loc {{ font-size: 0.8rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }}
     .title {{ font-size: 1.02rem; font-weight: 700; margin: 3px 0 0; color: #fff; }}
     .score-box {{
@@ -1917,6 +1925,7 @@ def write_dashboard_html(
         <label for="fSort">Sıralama</label>
         <select id="fSort">
           <option value="puan_desc">Yatırım Puanı (Yüksek → Düşük)</option>
+          <option value="yeni_desc">En Son Eklenenler (Yeni → Eski)</option>
           <option value="cepten_asc">En Düşük Cepten Çıkış</option>
           <option value="fiyat_asc">Fiyat (Düşük → Yüksek)</option>
           <option value="amort_asc">Amortisman Süresi (En Kısa)</option>
@@ -1928,6 +1937,7 @@ def write_dashboard_html(
         <input id="fSearch" type="text" placeholder="Örn: Buca, Efeler, doğalgaz..." />
       </div>
       <div class="toggles">
+        <label class="toggle-lbl"><input type="checkbox" id="tOnlyToday" /> Sadece Son Turda / Bugün Eklenenler</label>
         <label class="toggle-lbl"><input type="checkbox" id="tOnly24h" /> Sadece Son 24 Saat (Yeni / Fiyatı Düşen)</label>
         <label class="toggle-lbl"><input type="checkbox" id="tHideHighQuake" /> Yüksek Deprem Risklileri (1999 Öncesi) Gizle</label>
         <label class="toggle-lbl"><input type="checkbox" id="tPrioBudget" /> Sadece ≤ 1.500.000 TL</label>
@@ -1969,6 +1979,40 @@ def write_dashboard_html(
   <script>
     const DATA = {data_blob};
     const fmtTL = (n) => new Intl.NumberFormat('tr-TR').format(Math.round(n || 0)) + ' TL';
+
+    const TR_MONTHS = {{
+      ocak: 0, subat: 1, şubat: 1, mart: 2, nisan: 3, mayis: 4, mayıs: 4, haziran: 5,
+      temmuz: 6, agustos: 7, ağustos: 7, eylul: 8, eylül: 8, ekim: 9, kasim: 10, kasım: 10, aralik: 11, aralık: 11
+    }};
+    function parseListingEpoch(x) {{
+      if (x.ilk_gorulme) {{
+        const t = Date.parse(x.ilk_gorulme);
+        if (!Number.isNaN(t)) return t;
+      }}
+      const raw = String(x.ilan_tarihi || '').trim();
+      if (raw) {{
+        const mSlash = raw.match(/(\\d{{1,2}})[./-](\\d{{1,2}})[./-](\\d{{4}})/);
+        if (mSlash) return new Date(Number(mSlash[3]), Number(mSlash[2]) - 1, Number(mSlash[1])).getTime();
+        const mTr = raw.toLocaleLowerCase('tr-TR').match(/(\\d{{1,2}})\\s+([a-zçğıöşü]+)\\s+(\\d{{4}})/);
+        if (mTr && TR_MONTHS[mTr[2]] !== undefined) {{
+          return new Date(Number(mTr[3]), TR_MONTHS[mTr[2]], Number(mTr[1])).getTime();
+        }}
+      }}
+      return 0;
+    }}
+    function fmtEntryDate(x) {{
+      if (x.ilk_gorulme) {{
+        const m = String(x.ilk_gorulme).match(/^(\\d{{4}})-(\\d{{2}})-(\\d{{2}})T(\\d{{2}}):(\\d{{2}})/);
+        if (m) return `${{m[3]}}.${{m[2]}}.${{m[1]}} ${{m[4]}}:${{m[5]}}`;
+      }}
+      return x.ilan_tarihi || '-';
+    }}
+    function getTodayIsoPrefix() {{
+      const m = String(DATA.son_kontrol_zamani || '').match(/^(\\d{{2}})\\.(\\d{{2}})\\.(\\d{{4}})/);
+      if (m) return `${{m[3]}}-${{m[2]}}-${{m[1]}}`;
+      return new Date().toISOString().slice(0, 10);
+    }}
+    const TODAY_ISO_PREFIX = getTodayIsoPrefix();
 
     document.getElementById('metaSubtitle').textContent =
       `Son Kontrol: ${{DATA.son_kontrol_zamani}} · Son Veri Değişikliği: ${{DATA.son_degisiklik_zamani}} · Bütçe Limiti: ${{fmtTL(DATA.config_max_budget)}}`;
@@ -2072,6 +2116,7 @@ def write_dashboard_html(
       const minPuan = Number(document.getElementById('fMinPuan').value) || 0;
       const sort = document.getElementById('fSort').value;
       const q = document.getElementById('fSearch').value.trim().toLocaleLowerCase('tr-TR');
+      const onlyToday = document.getElementById('tOnlyToday').checked;
       const only24h = document.getElementById('tOnly24h').checked;
       const hideHighQuake = document.getElementById('tHideHighQuake').checked;
       const onlyPrio = document.getElementById('tPrioBudget').checked;
@@ -2085,6 +2130,11 @@ def write_dashboard_html(
         if (oda && x.oda_sayisi !== oda) return false;
         if (x.fiyat_tl > maxFiyat) return false;
         if (x.toplam_puan < minPuan) return false;
+        if (onlyToday) {{
+          const isThisRun = x.durum_degisimi === 'YENI' || x.durum_degisimi === 'FIYAT_DUSTU';
+          const isTodayEntry = String(x.ilk_gorulme || '').startsWith(TODAY_ISO_PREFIX) || String(x.son_fiyat_dususu_tarihi || '').startsWith(TODAY_ISO_PREFIX);
+          if (!(isThisRun || isTodayEntry)) return false;
+        }}
         if (only24h && !(x.son_24_saatte_yeni || x.son_24_saatte_fiyat_dustu || x.durum_degisimi === 'YENI' || x.durum_degisimi === 'FIYAT_DUSTU')) return false;
         if (hideHighQuake && ((x.deprem_riski && x.deprem_riski.seviye === 'yuksek') || (x.bina_yasi_sayisal !== null && x.bina_yasi_sayisal >= 26))) return false;
         if (onlyPrio && x.fiyat_tl > DATA.config_priority_budget) return false;
@@ -2099,6 +2149,10 @@ def write_dashboard_html(
       }});
 
       rows.sort((a, b) => {{
+        if (sort === 'yeni_desc') {{
+          const diff = parseListingEpoch(b) - parseListingEpoch(a);
+          return diff !== 0 ? diff : (b.toplam_puan - a.toplam_puan);
+        }}
         if (sort === 'cepten_asc') {{
           const ca = (a.kredi_ozeti && a.kredi_ozeti.aylik_net_cepten_cikis_tl != null) ? a.kredi_ozeti.aylik_net_cepten_cikis_tl : 9999999;
           const cb = (b.kredi_ozeti && b.kredi_ozeti.aylik_net_cepten_cikis_tl != null) ? b.kredi_ozeti.aylik_net_cepten_cikis_tl : 9999999;
@@ -2174,6 +2228,7 @@ def write_dashboard_html(
           <article class="card ${{x.supheli_dusuk_fiyat ? 'suspicious' : ''}} ${{dr.seviye === 'yuksek' ? 'high-quake' : ''}}">
             <div class="card-top">
               <div>
+                <div class="entry-ts">🕒 Sisteme Giriş: ${{fmtEntryDate(x)}}</div>
                 <div class="loc">${{x.il}} / ${{x.ilce}} · ${{x.mahalle}} (Öncelik ${{x.bolge_oncelik}})</div>
                 <div class="title">${{x.baslik}}</div>
               </div>
@@ -2263,7 +2318,7 @@ def write_dashboard_html(
     `).join('');
 
     fIl.addEventListener('change', () => {{ updateDistrictDropdown(); render(); }});
-    ['fIlce','fOda','fMaxFiyat','fMinPuan','fSort','fSearch','tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75']
+    ['fIlce','fOda','fMaxFiyat','fMinPuan','fSort','fSearch','tOnlyToday','tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75']
       .forEach(id => document.getElementById(id).addEventListener('input', render));
     document.getElementById('btnReset').addEventListener('click', () => {{
       fIl.value = ''; updateDistrictDropdown(); fIlce.value = ''; fOda.value = '';
@@ -2271,7 +2326,7 @@ def write_dashboard_html(
       document.getElementById('fMinPuan').value = 0;
       document.getElementById('fSort').value = 'puan_desc';
       document.getElementById('fSearch').value = '';
-      ['tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75'].forEach(id => document.getElementById(id).checked = false);
+      ['tOnlyToday','tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75'].forEach(id => document.getElementById(id).checked = false);
       render();
     }});
 
