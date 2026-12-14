@@ -40,3 +40,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** TURAN MAHALLESİNDE SATILIK 1+1 DOĞALGAZLI BALKONLU DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-turan-mahallesinde-satilik-1-plus1-dogalgazli-balkonlu-daire-1356368556/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** MİRAY EMLAKTAN SÜMER MAHALLESİNDE EŞYALI 2+0 DAİRE — Fiyat ilanda · 2+0 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-miray-emlaktan-sumer-mahallesinde-esyali-2-plus0-daire-1356354440/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** SATILIK 1+1 AYRI MUTFAK DOĞALGAZLI DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-satilik-1-plus1-ayri-mutfak-dogalgazli-daire-1356348621/detay)
+
+## [14.12.2026 10:44] — E-posta Bildirim Köprüsü (1 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** _444'DEN_MANİSA TURGUTLUDA KAPALI MUTFAK 3+1 SATILIK — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-444-den_manisa-turgutluda-kapali-mutfak-3-plus1-satilik-1356478321/detay)
