@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-14T08:15:29",
-  "son_kontrol_zamani": "2026-12-14T08:15:29",
+  "son_guncelleme": "2026-12-14T08:44:37",
+  "son_kontrol_zamani": "2026-12-14T08:44:37",
   "son_degisiklik_zamani": "2026-12-14T08:15:29",
   "toplam_taranan_detay": 251,
   "tekillestirilen_toplam": 228,
@@ -644,6 +644,30 @@
       "not": "Çiğli ilçe geneli 1+1 canlı kiralık taraması (19 örnek)"
     },
     {
+      "il": "İzmir",
+      "ilce": "Karabağlar",
+      "mahalle": "Barış",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 14000,
+      "medyan_kira_tl": 16500,
+      "max_kira_tl": 35000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Karabağlar Barış 2+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Karabağlar",
+      "mahalle": "Uğur Mumcu",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 14000,
+      "medyan_kira_tl": 17000,
+      "max_kira_tl": 20000,
+      "ornek_sayisi": 5,
+      "kaynak": "emlakjet",
+      "not": "Karabağlar Uğur Mumcu 2+1 canlı kiralık taraması (5 örnek)"
+    },
+    {
       "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
@@ -1086,30 +1110,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Karabağlar",
-      "mahalle": "Barış",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 14000,
-      "medyan_kira_tl": 16500,
-      "max_kira_tl": 35000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Karabağlar Barış 2+1 canlı kiralık taraması (6 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Karabağlar",
-      "mahalle": "Uğur Mumcu",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 14000,
-      "medyan_kira_tl": 17000,
-      "max_kira_tl": 20000,
-      "ornek_sayisi": 5,
-      "kaynak": "emlakjet",
-      "not": "Karabağlar Uğur Mumcu 2+1 canlı kiralık taraması (5 örnek)"
     }
   ],
   "ilanlar": [
@@ -3633,11 +3633,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%7.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-14T08:15:29",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-14T08:15:29",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -7001,11 +7001,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-14T08:15:29",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-14T08:15:29",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
