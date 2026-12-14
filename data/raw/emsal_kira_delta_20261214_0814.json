@@ -1,0 +1,26 @@
+[
+  {
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Barış",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 14000,
+    "medyan_kira_tl": 16500,
+    "max_kira_tl": 35000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Karabağlar Barış 2+1 canlı kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Uğur Mumcu",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 14000,
+    "medyan_kira_tl": 17000,
+    "max_kira_tl": 20000,
+    "ornek_sayisi": 5,
+    "kaynak": "emlakjet",
+    "not": "Karabağlar Uğur Mumcu 2+1 canlı kiralık taraması (5 örnek)"
+  }
+]
