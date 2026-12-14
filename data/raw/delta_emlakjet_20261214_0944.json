@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20167481",
+    "baslik": "Kurtuluş Mah Satılık 2+1 Zemin Kat",
+    "fiyat_tl": 2200000,
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Kurtuluş",
+    "oda_sayisi": "2+1",
+    "brut_m2": 90,
+    "net_m2": 85,
+    "bulundugu_kat": "Düz Giriş (Zemin)",
+    "kat_sayisi": 4,
+    "bina_yasi": "6-10",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "14 Aralık 2026",
+    "aciklama": "KURTULUŞ MAHALLESİ’NDE SATILIK 2+1 DAİRE! ✨ 85 m² kullanım alanı 2+1 açık mutfak Doğalgazlı Zemin kat Fiyat: 2.500.000 TL Detaylı bilgi ve yerinde görmek için iletişime geçebilirsiniz. Güler Emlak | Ela Ortakavak Ara",
+    "url": "https://www.emlakjet.com/ilan/kurtulus-mah-satilik-21-zemin-kat-20167481",
+    "ofis_adi": "Güler Emlak",
+    "deprem_pga": 0.441,
+    "endeksa_1y_prim_yuzde": 2.9,
+    "mahalle_m2_ort_tl": 28345,
+    "ilce_m2_ort_tl": 33569,
+    "bolge_iskonto_yuzde": 14.0,
+    "ofis_kimligi": "ofis:guler emlak"
+  }
+]
