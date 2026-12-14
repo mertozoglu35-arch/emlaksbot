@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20197697",
+    "baslik": "H-s Gayrimenkul'den Cadde Üstünde 2+1 Kat Mülkiyetli Daire",
+    "fiyat_tl": 1495000,
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Çalıkuşu",
+    "oda_sayisi": "2+1",
+    "brut_m2": 69,
+    "net_m2": 63,
+    "bulundugu_kat": "4.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Klimalı",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "14 Aralık 2026",
+    "aciklama": "KARABAĞLAR SARIYER MAHALLESİ’NDE SATILIK 2+1 DAİRE Karabağlar Sarıyer Mahallesi’nde, merkezi konumda bulunan 69 m², 2+1, kat mülkiyetli dairemiz satışa sunulmuştur. Cadde üzerinde Dalgıçlar’a 2 dakika mesafede Kapalı pazar yerine 2 dakika mesafede Otobüs ve dolmuş güzergâhı üzerinde Sandviç panel çatı Okul, market, kasap, manav ve birçok günlük ihtiyaç noktasına yürüme mesafesinde. Ulaşım kolaylığı ve merkezi konumuyla hem oturum hem de yatırım için değerlendirebileceğiniz bir fırsat!",
+    "url": "https://www.emlakjet.com/ilan/h-s-gayrimenkul-den-cadde-ustunde-21-kat-mulkiyetli-daire-20197697",
+    "ofis_adi": "H-S GAYRİMENKUL",
+    "deprem_pga": 0.446,
+    "endeksa_1y_prim_yuzde": 6.7,
+    "mahalle_m2_ort_tl": 38471,
+    "ilce_m2_ort_tl": 44031,
+    "bolge_iskonto_yuzde": 44.0,
+    "ofis_kimligi": "ofis:h s gayrimenkul"
+  }
+]

@@ -1,15 +1,18 @@
 # İzmir ve Yakın Çevresi Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 14.12.2026 08:15
+- **Tarama Tarihi:** 14.12.2026 22:14
 - **Bütçe Limiti (`config.json`):** Maksimum **2,250,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
-- **Canlı Veri Özeti:** 3 portal taraması → **251 canlı detay sayfası** → **228 tekilleştirilmiş ilan** → **74 kriter içi fırsat** | **154 elenen riskli/uygunsuz ilan**
-- **Öne Çıkanlar:** **10 adet 75+ puanlı** ilan | **2 yeni düşen** | **0 fiyatı kırılan**
+- **Canlı Veri Özeti:** 3 portal taraması → **252 canlı detay sayfası** → **229 tekilleştirilmiş ilan** → **74 kriter içi fırsat** | **155 elenen riskli/uygunsuz ilan**
+- **Öne Çıkanlar:** **10 adet 75+ puanlı** ilan | **0 yeni düşen** | **1 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
 - **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü ile takip edilir.
 - **Emlakjet (`emlakjet.com`):** 7/24 bulut Playwright motoru ile İzmir, Manisa ve yakın Aydın ilk 2 sayfa delta taraması yapılır.
 - **Hepsiemlak (`hepsiemlak.com`):** Bulut Playwright taraması + resmi e-posta bildirim köprüsü ile takip edilir.
 - **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.
+
+## Fiyatı Kırılan İlanlar
+- **İzmir/Karabağlar Çalıkuşu** — 1,495,000 TL (-50,000 TL düşüş) | Puan: **63.0** | [İlan Linki](https://www.emlakjet.com/ilan/h-s-gayrimenkul-den-cadde-ustunde-21-kat-mulkiyetli-daire-20197697)
 
 ## En Yüksek Puanlı İlk 10 Fırsat Karşılaştırma Tablosu
 
@@ -316,6 +319,8 @@
 | Emlakjet | Manisa/Saruhanlı (Cengiz Topel) | 2,100,000 | 1+1 / 40 m² | Kat İrtifakı / Yüksek Giriş | 1+1 net alan yetersiz (40 m² < 55 m²) |
 | Emlakjet | Aydın/Efeler (Orta) | 2,230,000 | 1+1 / 50 m² | Kat Mülkiyeti / 4.Kat | 1+1 net alan yetersiz (50 m² < 55 m²) |
 | Emlakjet | İzmir/Bornova (Merkez) | 1,250,000 | 1+1 / 65 m² | Hisseli Tapu / Düz Giriş (Zemin) | Konut kredisine uygun değil ; Tapu uygun değil (Hisseli Tapu — Kat Mülkiyeti/Kat İrtifakı şart) ; Yasaklı tapu türü: hisseli tapu ; Hisseli tapu riski |
+| Emlakjet | İzmir/Bayraklı (R.şevket İnce) | 1,890,000 | 1+1 / 40 m² | Hisseli Tapu / Düz Giriş (Zemin) | 1+1 net alan yetersiz (40 m² < 55 m²) ; Konut kredisine uygun değil ; Tapu uygun değil (Hisseli Tapu — Kat Mülkiyeti/Kat İrtifakı şart) ; Yasaklı tapu türü: hisseli tapu |
+| Emlakjet | Manisa/Turgutlu (Kurtuluş) | 2,200,000 | 2+1 / 85 m² | Kat Mülkiyeti / Düz Giriş (Zemin) | Konut kredisine uygun değil |
 | Hepsiemlak | Manisa/Salihli (Sağlık) | 1,450,000 | 2+1 / 70 m² | Hisseli Tapu / 5. Kat | Tapu uygun değil (Hisseli Tapu — Kat Mülkiyeti/Kat İrtifakı şart) ; Yasaklı tapu türü: hisseli tapu |
 | Hepsiemlak | Manisa/Turgutlu (Atatürk) | 1,750,000 | 2+1 / 67 m² | Kat Mülkiyeti / Yüksek Giriş | Komple/ağır tadilat gerektiriyor |
 | Hepsiemlak | İzmir/Buca (Adatepe) | 1,510,000 | 2+1 / 87 m² | Yabancıdan / 1. Kat | Tapu uygun değil (Yabancıdan — Kat Mülkiyeti/Kat İrtifakı şart) ; Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili daire seçenekleri') ; Anti-yem: Genç bina (1 yaş) piyasa ort. %54 altında ve somut daire bilgisi yetersiz/çelişkili |
@@ -326,4 +331,3 @@
 | Sahibinden | Manisa/Ahmetli (Altıeylül) | 1,700,000 | 3+1 / 149 m² | Kat İrtifakı / 2. Kat | Kaba inşaat / yapım aşamasında (oturuma hazır değil) ; Bina yapım aşamasında (oturuma hazır değil) |
 | Sahibinden | İzmir/Buca (Adatepe) | 1,510,000 | 2+1 / 90 m² | Kat İrtifakı / 2. Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili') ; Anti-yem: Genç bina (0 yaş) piyasa ort. %61 altında ve somut daire bilgisi yetersiz/çelişkili |
 | Sahibinden | İzmir/Buca (Atatürk) | 1,750,000 | 2+1 / 70 m² | Kat Mülkiyeti / 2. Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili') |
-| Emlakjet | İzmir/Bayraklı (R.şevket İnce) | 1,890,000 | 1+1 / 40 m² | Hisseli Tapu / Düz Giriş (Zemin) | 1+1 net alan yetersiz (40 m² < 55 m²) ; Konut kredisine uygun değil ; Tapu uygun değil (Hisseli Tapu — Kat Mülkiyeti/Kat İrtifakı şart) ; Yasaklı tapu türü: hisseli tapu |
