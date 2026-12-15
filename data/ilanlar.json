@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-15T21:56:19",
-  "son_kontrol_zamani": "2026-12-15T21:56:19",
+  "son_guncelleme": "2026-12-15T22:14:28",
+  "son_kontrol_zamani": "2026-12-15T22:14:28",
   "son_degisiklik_zamani": "2026-12-14T22:14:21",
   "toplam_taranan_detay": 256,
   "tekillestirilen_toplam": 232,
@@ -6161,13 +6161,13 @@
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "fiyat_degisimi_tl": -50000,
+      "fiyat_degisimi_tl": 0,
       "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 3.2,
-      "onceki_fiyat_tl": 1545000,
+      "fiyat_degisimi_yuzde": 0.0,
+      "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": "2026-12-14T22:14:21",
       "son_24_saatte_yeni": false,
-      "son_24_saatte_fiyat_dustu": true
+      "son_24_saatte_fiyat_dustu": false
     },
     {
       "portal": "emlakjet",
