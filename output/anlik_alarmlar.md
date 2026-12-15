@@ -44,3 +44,9 @@
 ## [14.12.2026 10:44] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden]** _444'DEN_MANİSA TURGUTLUDA KAPALI MUTFAK 3+1 SATILIK — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-444-den_manisa-turgutluda-kapali-mutfak-3-plus1-satilik-1356478321/detay)
+
+## [15.12.2026 10:44] — E-posta Bildirim Köprüsü (3 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** BALLIKUYU DA. 2+1. 3.KAT SÜPER DENİZ GÖRÜR — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ballikuyu-da-2-plus1-3.kat-super-deniz-gorur-1356749299/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ARAZ DAN SATILIK 1+1 KREDİYE UYGUN LOFT DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-araz-dan-satilik-1-plus1-krediye-uygun-loft-daire-1356624385/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Bergama Zafer mahallesi — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-bergama-zafer-mahallesi-1356614155/detay)
