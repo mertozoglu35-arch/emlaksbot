@@ -1,11 +1,11 @@
 {
-  "son_guncelleme": "2026-12-15T13:44:13",
-  "son_kontrol_zamani": "2026-12-15T13:44:13",
+  "son_guncelleme": "2026-12-15T14:15:09",
+  "son_kontrol_zamani": "2026-12-15T14:15:09",
   "son_degisiklik_zamani": "2026-12-14T22:14:21",
-  "toplam_taranan_detay": 254,
-  "tekillestirilen_toplam": 231,
+  "toplam_taranan_detay": 256,
+  "tekillestirilen_toplam": 232,
   "uygun_ilan_sayisi": 74,
-  "elenen_ilan_sayisi": 157,
+  "elenen_ilan_sayisi": 158,
   "emsal_kiralar": [
     {
       "il": "İzmir",
@@ -6920,7 +6920,14 @@
       "portallar": [
         "emlakjet"
       ],
-      "alternatif_linkler": [],
+      "alternatif_linkler": [
+        {
+          "portal": "emlakjet",
+          "ilan_id": "20205634",
+          "fiyat_tl": 2200000,
+          "url": "https://www.emlakjet.com/ilan/karabaglar-ugur-mumcu-mh-satlik-daire-20205634"
+        }
+      ],
       "tekil_anahtar": "5c7cb9ecc9",
       "bolge_oncelik": 1,
       "kat_sinifi": "zemin",
