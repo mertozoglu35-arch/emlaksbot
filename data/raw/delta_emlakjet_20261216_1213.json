@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20208809",
+    "baslik": "İzmir Torbalı Ertuğrul Mahallesi Kentsel Dönüşüm İçin Satılık 3+1 Daire",
+    "fiyat_tl": 2200000,
+    "il": "İzmir",
+    "ilce": "Torbalı",
+    "mahalle": "Ertuğrul",
+    "oda_sayisi": "3+1",
+    "brut_m2": 120,
+    "net_m2": 109,
+    "bulundugu_kat": "3.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "16 Aralık 2026",
+    "aciklama": "Torbalı Ertuğrul Mahallesi'nde merkezi konumda Kentsel Dönüşüm için Satılık 3+1 daire İzmir'in gelişen bölgelerinden Torbalı Ertuğrul Mahallesi'nde yer alan bu 3+1 daire, hem geniş yaşam alanı hem de merkezi konumuyla dikkat çekiyor. Brüt 120 m² kullanım alanına sahip olan mülk, boş durumda olması sayesinde taşınma sürecinizi hızlandırıyor. Şehrin günlük temposuna kolayca dahil olabileceğiniz bir noktada, ferah bir yaşam sizi bekliyor. Geniş ve kullanışlı iç mekan detayları Dairenin iç planı, 109 m² net alanı ile aile yaşamı için oldukça elverişli bir düzen sunuyor. Kapalı mutfak tasarımı sayesinde yemek hazırlık süreçlerinizi ana yaşam alanından bağımsız bir şekilde yürütebilirsiniz. Eşyasız olarak teslim edilen bu konut, dekorasyon zevkinize göre kendi yaşam alanınızı baştan tasarlamanız için uygun bir zemin hazırlıyor. 4 katlı binanın 3. katında yer alan daire, gün boyu doğal ışıktan verimli bir şekilde yararlanmanızı sağlar. Teknik özellikler ve bina yapısı Brüt alan: 120 m² Net alan: 109 m² Oda sayısı: 3+1 Bulunduğu kat: 3 Bina kat sayısı: 4 Mutfak tipi: Kapalı Kullanım durumu: Boş Otopark: Açık otopark Merkezi konum ve çevre imkanları Ertuğrul Mahallesi'nin kalbinde bulunan bu satılık mülk, günlük ihtiyaçlarınıza kısa bir yürüyüşle ulaşabileceğiniz bir noktadadır. Yakın çevresinde marketler, eczaneler ve sağlık kuruluşları yer almaktadır. Eğitim kurumlarına olan yakınlığı ile çocuklu aileler için pratik bir konum sunarken, toplu taşıma noktalarına ve tren istasyonuna olan kolay erişimi sayesinde şehir içi ulaşım konforu sağlanmaktadır. Ayrıca aracınız için bina bünyesinde açık otopark alanı mevcuttur.",
+    "url": "https://www.emlakjet.com/ilan/izmir-torbali-ertugrul-mahallesi-kentsel-donusum-icin-satilik-31-daire-20208809",
+    "ofis_adi": "DIALOG PORT GAYRİMENKUL",
+    "deprem_pga": 0.356,
+    "endeksa_1y_prim_yuzde": 25.0,
+    "mahalle_m2_ort_tl": 35626,
+    "ilce_m2_ort_tl": 43481,
+    "bolge_iskonto_yuzde": 49.0,
+    "ofis_kimligi": "ofis:dialog port gayrimenkul"
+  }
+]
