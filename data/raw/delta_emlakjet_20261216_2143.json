@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20150201",
+    "baslik": "Sahibinden Sahibinden Fırsat Daire 3+1 Doğalgazlı, Kapalı Otopaklı Genç Daire",
+    "fiyat_tl": 2250000,
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Doğanay",
+    "oda_sayisi": "3+1",
+    "brut_m2": 110,
+    "net_m2": 100,
+    "bulundugu_kat": "Kot 1 (-1).Kat",
+    "kat_sayisi": 5,
+    "bina_yasi": "6-10",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "16 Aralık 2026",
+    "aciklama": "FIRSAT DAİRE SON FIYAT CİDDİ ALICIYSANIZ HAYIRLI OLSUN KREDİYE UYGUN DEĞİLDİR. Hem oturum hem de yatırım açısından değerlendirilebilecek avantajlı bir daire. İZMİR KARABAĞLAR YEŞİLYURT DOĞANAY MAHALLESİ ORDU CADDESİ DİBİNDE ASASNSÖRLÜ KAPALI OTOAPRKLI DOĞALGAZLI KAPALI MUTFAKLI SAHİBİNDEN SATILIK 3+1 DAİRE NOT: Belirttiğim fiyata daha uygun koşullarda, daha iyi bir daire bulabilirseniz ve böyle bir alternatif sunmanız hâlinde ekstra fiyat indirimi yapmaya da hazırım. Buyurun, karşılaştırmanızı bekliyorum. Daire Özellikleri - Kapalı mutfak - Doğalgazlı - Asansörlü bina - Kapalı otopark - 11–13 yıllık bina - Binanın extra bodrumu bulunmaktadır Daire Hakkında Eve girişte asansörle 1 kat yukarı çıkılmaktadır. Daire, arka sokağın kot 1 seviyesinde kalmaktadır. Binanın bodrum bölümü bulunmaktadır. Dairede 1 adet karanlık oda bulunmaktadır. Bina yokuşta degildir. Konum Avantajları - Ordu Caddesi'ne çok yakın konumda - Yeşilyurt Devlet Hastanesi'ne yaklaşık 9 dakika yürüme mesafesinde - Bozyaka Hastanesi'ne yaklaşık 10 dakika yürüme mesafesinde - Üzümcü Okulu'na yaklaşık 5 dakika yürüme mesafesinde - Toplu ulaşım, marketler ve günlük ihtiyaç noktalarına çok yakın",
+    "url": "https://www.emlakjet.com/ilan/sahibinden-firsat-daire-31-dogalgazli-kapali-otopakli-genc-daire-20150201",
+    "ofis_adi": "CappidiCuppidi",
+    "deprem_pga": 0.446,
+    "endeksa_1y_prim_yuzde": 30.0,
+    "mahalle_m2_ort_tl": 37308,
+    "ilce_m2_ort_tl": 44031,
+    "bolge_iskonto_yuzde": 45.0,
+    "ofis_kimligi": "ofis:cappidicuppidi"
+  }
+]
