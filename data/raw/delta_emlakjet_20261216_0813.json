@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20207897",
+    "baslik": "Şehitler Mahallesi'nde Satılık Müstakil Ev",
+    "fiyat_tl": 1800000,
+    "il": "Manisa",
+    "ilce": "Salihli",
+    "mahalle": "Şehitler",
+    "oda_sayisi": "2+1",
+    "brut_m2": 224,
+    "net_m2": 90,
+    "bulundugu_kat": "1.Kat",
+    "kat_sayisi": 1,
+    "bina_yasi": "26-30",
+    "isitma": "Sobalı",
+    "tapu_durumu": "Hisseli Tapu",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "16 Aralık 2026",
+    "aciklama": "EVİMİZ ŞEHİTLER MAHALLESİNDE ÇAKALLAR CAMİ KARŞISINDADIR. EVİMİZ 224 M2DİR. TOPLAM 675 M2 ARSANIN ÜÇTE BİRİDİR. EVİMİZ BAHÇE İÇERİSİNDEDİR. TURYAP SALİHLİ geniş portföy seçeneği ve doğru fiyat garantisi vererek profesyonel danışmanları ile 7 gün 24 saat güvenilir hızlı ve kurumsal hizmet sunmaktadır. TURYAP SALİHLİ MESUT KAHRAMAN Ara RAMAZAN ERDOĞAN Ara OFİS Ara",
+    "url": "https://www.emlakjet.com/ilan/sehitler-mahallesi-nde-satilik-mustakil-ev-20207897",
+    "ofis_adi": "TURYAP SALİHLİ",
+    "deprem_pga": 0.435,
+    "endeksa_1y_prim_yuzde": 23.0,
+    "mahalle_m2_ort_tl": 40711,
+    "ilce_m2_ort_tl": 40092,
+    "bolge_iskonto_yuzde": 80.0,
+    "ofis_kimligi": "ofis:turyap salihli"
+  }
+]
