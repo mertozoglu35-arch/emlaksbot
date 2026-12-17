@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20203928",
+    "baslik": "Tire Satılık Daire 2+1 Zemin Kat Doğalgazlı Masrafsız",
+    "fiyat_tl": 1500000,
+    "il": "İzmir",
+    "ilce": "Tire",
+    "mahalle": "Fatih",
+    "oda_sayisi": "3+1",
+    "brut_m2": 130,
+    "net_m2": 115,
+    "bulundugu_kat": "Kot 1 (-1).Kat",
+    "kat_sayisi": 5,
+    "bina_yasi": "26-30",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "17 Aralık 2026",
+    "aciklama": "TİRE FATİH MAHALLESİ’NDE SATILIK 2+1 DAİRE Tire Fatih Mahallesi’nde bulunan dairemiz; * 2+1 kullanışlı oda planı * Doğalgazlı * Zemin kat * Hazır kiracılı, düzenli kira getirili Satış Fiyatı: 1.650.000TL Hazır kiracısıyla birlikte, kira geliri elde etmek isteyen yatırımcılar için kaçırılmayacak fırsat! Detaylı bilgi ve yerinde görmek için iletişime geçebilirsiniz.",
+    "url": "https://www.emlakjet.com/ilan/tire-satilik-daire-21-zemin-kat-dogalgazli-masrafsiz-20203928",
+    "ofis_adi": "Dinçer Emlak",
+    "deprem_pga": 0.333,
+    "endeksa_1y_prim_yuzde": 32.0,
+    "mahalle_m2_ort_tl": 52027,
+    "ilce_m2_ort_tl": 36441,
+    "bolge_iskonto_yuzde": 78.0,
+    "ofis_kimligi": "ofis:dincer emlak"
+  }
+]

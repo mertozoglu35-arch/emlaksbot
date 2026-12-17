@@ -1,17 +1,17 @@
 {
-  "son_kontrol_zamani": "2026-12-17T21:14:12",
+  "son_kontrol_zamani": "2026-12-17T21:44:35",
   "son_portal_durumlari": {
     "sahibinden": {
       "durum": "cloud_skipped",
-      "tarih": "2026-12-17T21:14:12"
+      "tarih": "2026-12-17T21:44:35"
     },
     "emlakjet": {
       "durum": "ok",
-      "tarih": "2026-12-17T21:14:12"
+      "tarih": "2026-12-17T21:44:35"
     },
     "hepsiemlak": {
       "durum": "cloudflare_skipped",
-      "tarih": "2026-12-17T21:14:12"
+      "tarih": "2026-12-17T21:44:35"
     }
   },
   "loglar": [
@@ -2697,6 +2697,21 @@
       },
       "taranan_liste_sayisi": 180,
       "detay_acilan_sayisi": 0,
+      "yeni_ilan": 0,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 0,
+      "not": "Bağımsız Playwright tarayıcı (cloud modu)"
+    },
+    {
+      "tarih": "2026-12-17T21:44:35",
+      "mod": "30dk_delta",
+      "portal_durumlari": {
+        "sahibinden": "cloud_skipped",
+        "emlakjet": "ok",
+        "hepsiemlak": "cloudflare_skipped"
+      },
+      "taranan_liste_sayisi": 180,
+      "detay_acilan_sayisi": 1,
       "yeni_ilan": 0,
       "fiyat_dusen": 0,
       "alarm_sayisi": 0,
