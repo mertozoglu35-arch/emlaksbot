@@ -54,3 +54,16 @@
 ## [16.12.2026 10:44] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden]** ANADOLU'dan NAKLİYECİLER OKULU CİVARI YATIRIMLIK DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-anadolu-dan-nakliyeciler-okulu-civari-yatirimlik-daire-1356798456/detay)
+
+## [17.12.2026 10:44] — E-posta Bildirim Köprüsü (10 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** TURGUTLU ALBAYRAK MAHALLESİNDE ACİL SARILIK DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-turgutlu-albayrak-mahallesinde-acil-sarilik-daire-1357128819/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** MERKEZDE FUL TADİLATLI SATILIK 3+1DOĞALGAZLI DAİRE UYGUN FİYATLI — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-merkezde-ful-tadilatli-satilik-3-plus1dogalgazli-daire-uygun-fiyatli-1357066808/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ACARTÜRK'TEN 1+1 EXCLUSIVE RESIDENCE, DELUXE EŞYALI YAŞAM — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-acarturk-ten-1-plus1-exclusive-residence-deluxe-esyali-yasam-1357116770/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ECEM EMLAKTAN UCUZUNDA UCUZU DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ecem-emlaktan-ucuzunda-ucuzu-daire-1357081222/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** DYG DANIŞMANLIK HİZMETLERİNDEN SATILIK 2+1 EŞYALI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-dyg-danismanlik-hizmetlerinden-satilik-2-plus1-esyali-daire-1357006629/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** DYG DANIŞMANLIK HİZMETLERİNDEN SATILIK 2+1 EŞYALI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-dyg-danismanlik-hizmetlerinden-satilik-2-plus1-esyali-daire-1357005224/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** İsabeyli 2+1 eşyalı — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-isabeyli-2-plus1-esyali-1356991416/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** POYRACIK KONUTLAR 3+1 — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-poyracik-konutlar-3-plus1-1357126676/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ERSOY EMLAK'TAN SATILIK UYGUN FİYATA 2+1 DOĞALGAZLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ersoy-emlak-tan-satilik-uygun-fiyata-2-plus1-dogalgazli-daire-1357074586/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** İZBANA 2DK MESAFEDE 1+1 EŞYALI KİRA GARANTİLİ LÜKS DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-izbana-2dk-mesafede-1-plus1-esyali-kira-garantili-luks-daire-1357064541/detay)
