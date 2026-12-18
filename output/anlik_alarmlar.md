@@ -72,3 +72,11 @@
 
 - **[YENİ İLAN (Mail) · Sahibinden]** KİRA GARANTİLİ! 1+1 ARAKAT SIFIR EŞYALI ACİL SATILIK LÜKS DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-kira-garantili-1-plus1-arakat-sifir-esyali-acil-satilik-luks-daire-1357232513/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** YAYLACIK MAHALLESİ 35.000 KİRA GARANTİLİ YATIRIMLIK 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-yaylacik-mahallesi-35.000-kira-garantili-yatirimlik-2-plus1-daire-1357222328/detay)
+
+## [18.12.2026 11:18] — 1 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] İzmir/Buca (Göksu)** — **2,050,000 TL** | **Puan: 75.2/100** | 1+1, 76 m² net, Kat Mülkiyeti | Emsal Kira: ~18,500 TL (9.2 yıl) | [İlana Git](https://www.emlakjet.com/ilan/ege-yasamdan-goksu-mah-cadde-uzerinde-11terasli-daire-19962173)
+
+## [18.12.2026 11:18] — E-posta Bildirim Köprüsü (1 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden · İstanbul]** BEYLİKDÜZÜ'NDE METROBÜSE 3 DK, SİTE İÇERİSİNDE SIFIR EŞYALI 1+1 — Fiyat ilanda · 1+1 | [İlana Git](http://www.sahibinden.com/ilan/emlak-konut-satilik-beylikduzu-nde-metrobuse-3-dk-site-icerisinde-sifir-esyali-1-plus1-1345808674/detay)

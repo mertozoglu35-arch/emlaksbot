@@ -1,0 +1,86 @@
+[
+  {
+    "il": "Manisa",
+    "ilce": "Akhisar",
+    "mahalle": "Genel",
+    "oda_tipi": "3+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 22250,
+    "max_kira_tl": 33000,
+    "ornek_sayisi": 20,
+    "kaynak": "emlakjet",
+    "not": "Akhisar ilçe geneli 3+1 canlı kiralık taraması (20 örnek)"
+  },
+  {
+    "il": "Manisa",
+    "ilce": "Akhisar",
+    "mahalle": "Hürriyet",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 11000,
+    "medyan_kira_tl": 15500,
+    "max_kira_tl": 30000,
+    "ornek_sayisi": 11,
+    "kaynak": "emlakjet",
+    "not": "Akhisar Hürriyet 2+1 canlı kiralık taraması (11 örnek)"
+  },
+  {
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 20250,
+    "max_kira_tl": 33000,
+    "ornek_sayisi": 16,
+    "kaynak": "emlakjet",
+    "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (16 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Bayraklı",
+    "mahalle": "Emek",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 30000,
+    "max_kira_tl": 44000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Bayraklı Emek 2+1 canlı kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Buca",
+    "mahalle": "Göksu",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 11000,
+    "medyan_kira_tl": 18500,
+    "max_kira_tl": 22000,
+    "ornek_sayisi": 4,
+    "kaynak": "emlakjet",
+    "not": "Buca Göksu 1+1 canlı kiralık taraması (4 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Konak",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 18000,
+    "medyan_kira_tl": 29500,
+    "max_kira_tl": 82000,
+    "ornek_sayisi": 20,
+    "kaynak": "emlakjet",
+    "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Tire",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 12000,
+    "medyan_kira_tl": 22500,
+    "max_kira_tl": 30000,
+    "ornek_sayisi": 8,
+    "kaynak": "emlakjet",
+    "not": "Tire ilçe geneli 2+1 canlı kiralık taraması (8 örnek)"
+  }
+]
