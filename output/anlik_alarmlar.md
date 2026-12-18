@@ -67,3 +67,8 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** POYRACIK KONUTLAR 3+1 — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-poyracik-konutlar-3-plus1-1357126676/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** ERSOY EMLAK'TAN SATILIK UYGUN FİYATA 2+1 DOĞALGAZLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ersoy-emlak-tan-satilik-uygun-fiyata-2-plus1-dogalgazli-daire-1357074586/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** İZBANA 2DK MESAFEDE 1+1 EŞYALI KİRA GARANTİLİ LÜKS DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-izbana-2dk-mesafede-1-plus1-esyali-kira-garantili-luks-daire-1357064541/detay)
+
+## [18.12.2026 10:44] — E-posta Bildirim Köprüsü (2 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** KİRA GARANTİLİ! 1+1 ARAKAT SIFIR EŞYALI ACİL SATILIK LÜKS DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-kira-garantili-1-plus1-arakat-sifir-esyali-acil-satilik-luks-daire-1357232513/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** YAYLACIK MAHALLESİ 35.000 KİRA GARANTİLİ YATIRIMLIK 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-yaylacik-mahallesi-35.000-kira-garantili-yatirimlik-2-plus1-daire-1357222328/detay)
