@@ -1,11 +1,11 @@
 {
-  "son_guncelleme": "2026-12-18T11:18:42",
-  "son_kontrol_zamani": "2026-12-18T11:18:42",
+  "son_guncelleme": "2026-12-18T11:45:16",
+  "son_kontrol_zamani": "2026-12-18T11:45:16",
   "son_degisiklik_zamani": "2026-12-18T11:18:42",
-  "toplam_taranan_detay": 283,
-  "tekillestirilen_toplam": 257,
+  "toplam_taranan_detay": 284,
+  "tekillestirilen_toplam": 258,
   "uygun_ilan_sayisi": 83,
-  "elenen_ilan_sayisi": 174,
+  "elenen_ilan_sayisi": 175,
   "emsal_kiralar": [
     {
       "il": "İzmir",
@@ -669,6 +669,90 @@
     },
     {
       "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalle": "Genel",
+      "oda_tipi": "3+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 22250,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 20,
+      "kaynak": "emlakjet",
+      "not": "Akhisar ilçe geneli 3+1 canlı kiralık taraması (20 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Akhisar",
+      "mahalle": "Hürriyet",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 11000,
+      "medyan_kira_tl": 15500,
+      "max_kira_tl": 30000,
+      "ornek_sayisi": 11,
+      "kaynak": "emlakjet",
+      "not": "Akhisar Hürriyet 2+1 canlı kiralık taraması (11 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 20250,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 16,
+      "kaynak": "emlakjet",
+      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (16 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Bayraklı",
+      "mahalle": "Emek",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 30000,
+      "max_kira_tl": 44000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Bayraklı Emek 2+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Buca",
+      "mahalle": "Göksu",
+      "oda_tipi": "1+1",
+      "min_kira_tl": 11000,
+      "medyan_kira_tl": 18500,
+      "max_kira_tl": 22000,
+      "ornek_sayisi": 4,
+      "kaynak": "emlakjet",
+      "not": "Buca Göksu 1+1 canlı kiralık taraması (4 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Konak",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 18000,
+      "medyan_kira_tl": 29500,
+      "max_kira_tl": 82000,
+      "ornek_sayisi": 20,
+      "kaynak": "emlakjet",
+      "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Tire",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 12000,
+      "medyan_kira_tl": 22500,
+      "max_kira_tl": 30000,
+      "ornek_sayisi": 8,
+      "kaynak": "emlakjet",
+      "not": "Tire ilçe geneli 2+1 canlı kiralık taraması (8 örnek)"
+    },
+    {
+      "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
       "oda_tipi": "2+1",
@@ -1110,90 +1194,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Akhisar",
-      "mahalle": "Genel",
-      "oda_tipi": "3+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 22250,
-      "max_kira_tl": 33000,
-      "ornek_sayisi": 20,
-      "kaynak": "emlakjet",
-      "not": "Akhisar ilçe geneli 3+1 canlı kiralık taraması (20 örnek)"
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Akhisar",
-      "mahalle": "Hürriyet",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 11000,
-      "medyan_kira_tl": 15500,
-      "max_kira_tl": 30000,
-      "ornek_sayisi": 11,
-      "kaynak": "emlakjet",
-      "not": "Akhisar Hürriyet 2+1 canlı kiralık taraması (11 örnek)"
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Turgutlu",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 20250,
-      "max_kira_tl": 33000,
-      "ornek_sayisi": 16,
-      "kaynak": "emlakjet",
-      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (16 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Bayraklı",
-      "mahalle": "Emek",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 30000,
-      "max_kira_tl": 44000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Bayraklı Emek 2+1 canlı kiralık taraması (6 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Buca",
-      "mahalle": "Göksu",
-      "oda_tipi": "1+1",
-      "min_kira_tl": 11000,
-      "medyan_kira_tl": 18500,
-      "max_kira_tl": 22000,
-      "ornek_sayisi": 4,
-      "kaynak": "emlakjet",
-      "not": "Buca Göksu 1+1 canlı kiralık taraması (4 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Konak",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 18000,
-      "medyan_kira_tl": 29500,
-      "max_kira_tl": 82000,
-      "ornek_sayisi": 20,
-      "kaynak": "emlakjet",
-      "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Tire",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 12000,
-      "medyan_kira_tl": 22500,
-      "max_kira_tl": 30000,
-      "ornek_sayisi": 8,
-      "kaynak": "emlakjet",
-      "not": "Tire ilçe geneli 2+1 canlı kiralık taraması (8 örnek)"
     }
   ],
   "ilanlar": [
@@ -2591,11 +2591,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%2.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -2969,11 +2969,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%2.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -3225,7 +3225,7 @@
       "uyarilar": [],
       "ilk_gorulme": "2026-12-12T20:48:22",
       "fiyat_degisimi_tl": -150000,
-      "durum_degisimi": "FIYAT_DUSTU",
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 6.7,
       "onceki_fiyat_tl": 2250000,
       "son_fiyat_dususu_tarihi": "2026-12-18T11:18:42",
@@ -5745,11 +5745,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%10.0 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -6252,11 +6252,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%7.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -8046,11 +8046,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.409g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -9712,11 +9712,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.409g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -10226,11 +10226,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.459g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -11120,11 +11120,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.409g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -11766,11 +11766,11 @@
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.409g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan).",
         "Kredi uygunluğu ilanda 'Bilinmiyor' — bankadan ekspertiz/kredi uygunluğu teyit edilmeli"
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-18T11:18:42",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
