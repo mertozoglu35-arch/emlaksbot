@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20215903",
+    "baslik": "Çağan Emlak'tan Buca Atatürk'te Bucanın En Uygun Sorunsuz 1+1",
+    "fiyat_tl": 2200000,
+    "il": "İzmir",
+    "ilce": "Buca",
+    "mahalle": "Atatürk",
+    "oda_sayisi": "1+1",
+    "brut_m2": 45,
+    "net_m2": 30,
+    "bulundugu_kat": "Kot 1 (-1).Kat",
+    "kat_sayisi": 3,
+    "bina_yasi": "6-10",
+    "isitma": "Klimalı",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyalı",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": "500 TL",
+    "ilan_tarihi": "18 Aralık 2026",
+    "aciklama": "ÇAĞAN EMLAK BUCA 15.000TL KİRACISI MEVCUTTUR LED, spot ve dekoratif göz kamaştırıcı ışıklandırma ile şık ve kullanışlı. Konforlu ve kaliteli bir yaşam için tasarlanmış. Güvenli, dayanıklı, ferah ve sessiz. KAT MÜLKİYET TAPULU YAPI KAYIT BELGELİDİR Bütün odaları ferah ve cepheleri açıktır. Birinci kalite malzemelerin kullanıldığı mutfak ve banyo tasarımları. Özel gizli aydınlatmalı geniş kullanışlı tasarımlar ile hizmetinizdeyiz. - DAİRE ÖZELLİKLERİ - - AYDINLATMALI ŞIK DAİRE - - SON SİSTEM MUTFAK DOLAPLARI - - ISLAK ZEMİN ÇANAKKALE SERAMİK - - BÜTÜN ODALAR FERAH VE CEPHELERİ AÇIKTIR - - KONFOR VE KALİTELİ BİR YAŞAM İÇİN TASARLANMIŞ - - GENİŞ KULLANIM ALANI - - ISI YALITIM & SES YALITIM -",
+    "url": "https://www.emlakjet.com/ilan/cagan-emlak-tan-buca-ataturk-te-bucanin-en-uygun-sorunsuz-11-20215903",
+    "ofis_adi": "Çağan Emlak",
+    "deprem_pga": 0.446,
+    "endeksa_1y_prim_yuzde": 5.4,
+    "mahalle_m2_ort_tl": 44953,
+    "ilce_m2_ort_tl": 48132,
+    "bolge_iskonto_yuzde": null,
+    "ofis_kimligi": "ofis:cagan emlak"
+  }
+]
