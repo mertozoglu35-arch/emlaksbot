@@ -1,35 +1,20 @@
 {
-  "son_kontrol_zamani": "2026-12-18T15:44:57",
+  "son_kontrol_zamani": "2026-12-18T16:15:03",
   "son_portal_durumlari": {
     "sahibinden": {
       "durum": "cloud_skipped",
-      "tarih": "2026-12-18T15:44:57"
+      "tarih": "2026-12-18T16:15:03"
     },
     "emlakjet": {
       "durum": "ok",
-      "tarih": "2026-12-18T15:44:57"
+      "tarih": "2026-12-18T16:15:03"
     },
     "hepsiemlak": {
       "durum": "cloudflare_skipped",
-      "tarih": "2026-12-18T15:44:57"
+      "tarih": "2026-12-18T16:15:03"
     }
   },
   "loglar": [
-    {
-      "tarih": "2026-12-12T11:49:19",
-      "mod": "30dk_delta",
-      "portal_durumlari": {
-        "sahibinden": "cloudflare_skipped",
-        "emlakjet": "ok",
-        "hepsiemlak": "cloudflare_skipped"
-      },
-      "taranan_liste_sayisi": 142,
-      "detay_acilan_sayisi": 66,
-      "yeni_ilan": 12,
-      "fiyat_dusen": 0,
-      "alarm_sayisi": 3,
-      "not": "Yeni bölge odağı (Salihli/İzmir aksı) + yaş/yakınlık puanlama güncellemesi"
-    },
     {
       "tarih": "2026-12-12T12:31:16",
       "mod": "30dk_delta",
@@ -3004,6 +2989,21 @@
     },
     {
       "tarih": "2026-12-18T15:44:57",
+      "mod": "30dk_delta",
+      "portal_durumlari": {
+        "sahibinden": "cloud_skipped",
+        "emlakjet": "ok",
+        "hepsiemlak": "cloudflare_skipped"
+      },
+      "taranan_liste_sayisi": 360,
+      "detay_acilan_sayisi": 0,
+      "yeni_ilan": 0,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 0,
+      "not": "Playwright (cloud modu) · emlakjet:ok(kart=360,yeni=0,atlanan=157) | hepsiemlak:cloudflare_skipped(kart=0,yeni=0,atlanan=0)"
+    },
+    {
+      "tarih": "2026-12-18T16:15:03",
       "mod": "30dk_delta",
       "portal_durumlari": {
         "sahibinden": "cloud_skipped",
