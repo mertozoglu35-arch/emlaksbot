@@ -255,6 +255,7 @@ def _extract_nextf_text(page_html: str) -> str:
 def parse_emlakjet_list_html(page_html: str, il_name: str, default_ilce_slug: str = "") -> List[Dict[str, Any]]:
     tx = _extract_nextf_text(page_html)
     cards: List[Dict[str, Any]] = []
+    seen_ids: Set[str] = set()
     ir = tx.find('"rows":[[')
     if ir != -1:
         ish = tx.rfind('"shared":{', 0, ir)
@@ -263,26 +264,33 @@ def parse_emlakjet_list_html(page_html: str, il_name: str, default_ilce_slug: st
             try:
                 obj, _ = json.JSONDecoder().raw_decode(tx[st:])
                 shared = obj.get("shared", {}) or {}
+                shapes = obj.get("shapes", []) or []
                 for r in obj.get("rows", []):
                     if not r or (r[0] is not None and str(r[0]).startswith("listing-search-project")):
                         continue
                     ilan_id = str(r[2]) if len(r) > 2 else ""
-                    if not ilan_id.isdigit():
+                    if not ilan_id.isdigit() or ilan_id in seen_ids:
                         continue
-                    fiyat = int(r[4]) if len(r) > 4 and str(r[4]).isdigit() else 0
-                    slug = str(r[6]) if len(r) > 6 else ""
-                    if "item_category4" in shared:
-                        ilce_slug = str(shared["item_category4"])
-                        mah_slug = str(r[8]) if len(r) > 8 else ""
-                    else:
-                        ilce_slug = str(r[8]) if len(r) > 8 else default_ilce_slug
-                        mah_slug = str(r[9]) if len(r) > 9 else ""
+                    # Dinamik shapes + shared sütun eşleştirmesi (İstanbul / proje karışık listelerde kayma yapmaz)
+                    rec: Dict[str, Any] = dict(shared)
+                    shape_idx = r[3] if len(r) > 3 and isinstance(r[3], int) else 0
+                    if shapes and 0 <= shape_idx < len(shapes):
+                        non_shared_cols = [col for col in shapes[shape_idx] if col not in shared]
+                        for col_name, val in zip(non_shared_cols, r[4:]):
+                            rec[col_name] = val
+                    if str(rec.get("item_brand") or "ilan").lower() == "proje":
+                        continue
+                    fiyat = parse_price_int(rec.get("item_price") or (r[4] if len(r) > 4 else 0))
+                    slug = str(rec.get("item_name") or (r[6] if len(r) > 6 else ""))
+                    ilce_slug = str(rec.get("item_category4") or default_ilce_slug or "")
+                    mah_slug = str(rec.get("item_category5") or "")
                     um = re.search(rf'href="(/ilan/[^"]*-{ilan_id})"', page_html)
                     full_url = (
                         "https://www.emlakjet.com" + um.group(1)
                         if um
                         else f"https://www.emlakjet.com/ilan/{slug}-{ilan_id}"
                     )
+                    seen_ids.add(ilan_id)
                     cards.append(
                         {
                             "portal": "emlakjet",
@@ -298,6 +306,34 @@ def parse_emlakjet_list_html(page_html: str, il_name: str, default_ilce_slug: st
             except Exception:
                 pass
     return cards
+
+
+def get_city_max_budget(il_name: str, cfg: Dict[str, Any]) -> int:
+    butce = cfg.get("butce", {})
+    if ascii_key(il_name) == "istanbul":
+        return int(butce.get("istanbul_max_fiyat_tl", 2500000))
+    return int(butce.get("max_fiyat_tl", 2250000))
+
+
+def is_istanbul_raw_bait_slug(slug: str) -> bool:
+    s = ascii_key(slug)
+    bait_hints = [
+        "arsa tapu",
+        "hisseli",
+        "pesinat",
+        "senet",
+        "firma ici taksit",
+        "ofis tapu",
+        "home office",
+        "ticari tapu",
+        "ters dubleks",
+        "giris alti",
+        "kot 1",
+        "kot 2",
+        "bodrum",
+        "studyo",
+    ]
+    return any(b in s for b in bait_hints)
 
 
 def parse_emlakjet_detail_html(page_html: str, fallback_url: str) -> Optional[Dict[str, Any]]:
@@ -485,7 +521,7 @@ async def scan_emlakjet(
     targets: List[Tuple[str, str, List[str]]],
     allowed_pairs: Set[Tuple[str, str]],
     portal_idx: Dict[str, Dict[str, Any]],
-    max_fiyat: int,
+    cfg: Dict[str, Any],
     max_pages: int,
     max_details: int,
     base_delay: float,
@@ -494,10 +530,14 @@ async def scan_emlakjet(
     liste_taranan = 0
     detay_acilan = 0
     same_price_skipped = 0
+    esenyurt_skipped = 0
     seen_cards: Dict[str, Dict[str, Any]] = {}
     status = "ok"
+    zero_card_pages = 0
 
     for il_slug, il_name, ilce_list in targets:
+        city_max_fiyat = get_city_max_budget(il_name, cfg)
+        is_istanbul = ascii_key(il_name) == "istanbul"
         search_scopes = (
             [(f"{il_slug}-{slugify_tr(ilce_list[0])}", slugify_tr(ilce_list[0]))]
             if single_district_mode and len(ilce_list) == 1
@@ -505,10 +545,19 @@ async def scan_emlakjet(
         )
         for loc_path, default_ilce_slug in search_scopes:
             for p_num in range(1, max_pages + 1):
-                url = (
-                    f"https://www.emlakjet.com/satilik-daire/{loc_path}"
-                    f"?filtreler=max-fiyat={max_fiyat}&siralama=guncel-ilan"
-                )
+                if is_istanbul:
+                    # İstanbul: en yeni sıralama + krediye uygun + kat mülkiyeti + max 2.5M TL
+                    url = (
+                        f"https://www.emlakjet.com/satilik-daire/{loc_path}"
+                        f"?filtreler=max-fiyat={city_max_fiyat}&kredi-uygunluk=evet"
+                        f"&tapu-durumu=kat-mulkiyeti&siralama=guncel-ilan"
+                    )
+                else:
+                    # Emlakjet'te gerçek kronolojik "En Yeni Tarihli" sıralama parametresi: siralama=guncel-ilan
+                    url = (
+                        f"https://www.emlakjet.com/satilik-daire/{loc_path}"
+                        f"?filtreler=max-fiyat={city_max_fiyat}&siralama=guncel-ilan"
+                    )
                 if p_num > 1:
                     url += f"&sayfa={p_num}"
                 status_code, _, page_html, block = await safe_goto(page, url)
@@ -528,20 +577,35 @@ async def scan_emlakjet(
                         status = "network_error"
                     break
                 cards = parse_emlakjet_list_html(page_html, il_name, default_ilce_slug)
+                if not cards:
+                    zero_card_pages += 1
                 liste_taranan += len(cards)
                 for c in cards:
+                    c["city_max_fiyat"] = city_max_fiyat
                     seen_cards.setdefault(c["ilan_id"], c)
-                print(f"[emlakjet] {loc_path} s{p_num}: {len(cards)} ilan kartı kontrol edildi")
+                print(f"[emlakjet] {loc_path} s{p_num}: {len(cards)} ilan kartı kontrol edildi (tavan={city_max_fiyat:,} TL)")
                 has_next = f"sayfa={p_num + 1}" in page_html
                 await human_delay(base_delay)
-                if not has_next:
+                if not has_next or not cards:
                     break
+
+    if liste_taranan == 0 and status == "ok":
+        status = "parse_error_0_cards"
+        print("[emlakjet] UYARI: 0 ilan kartı ayrıştırıldı (seçici/şema değişimi olabilir) -> durum=parse_error_0_cards")
 
     candidates: List[Dict[str, Any]] = []
     for iid, c in seen_cards.items():
-        if c["fiyat_tl"] <= 0 or c["fiyat_tl"] > max_fiyat:
+        city_max_fiyat = int(c.get("city_max_fiyat") or get_city_max_budget(c["il"], cfg))
+        if c["fiyat_tl"] <= 0 or c["fiyat_tl"] > city_max_fiyat:
             continue
-        if (ascii_key(c["il"]), ascii_key(c["ilce_slug"])) not in allowed_pairs:
+        il_k = ascii_key(c["il"])
+        ilce_k = ascii_key(c["ilce_slug"])
+        if il_k == "istanbul" and ilce_k == "esenyurt":
+            esenyurt_skipped += 1
+            continue
+        if (il_k, ilce_k) not in allowed_pairs:
+            continue
+        if il_k == "istanbul" and is_istanbul_raw_bait_slug(c.get("slug", "")):
             continue
         key = f"emlakjet:{iid}"
         if key in portal_idx:
@@ -556,7 +620,8 @@ async def scan_emlakjet(
 
     print(
         f"[emlakjet] Liste özeti: taranan={liste_taranan} | tekil={len(seen_cards)} | "
-        f"ayni_fiyat_atlanan={same_price_skipped} | yeni_veya_indirimli_aday={len(candidates)}"
+        f"ayni_fiyat_atlanan={same_price_skipped} | esenyurt_atlanan={esenyurt_skipped} | "
+        f"yeni_veya_indirimli_aday={len(candidates)}"
     )
 
     listings: List[Dict[str, Any]] = []
@@ -648,7 +713,7 @@ async def collect_missing_rents_emlakjet(
     collected: List[Dict[str, Any]] = []
     seen_district_gen: Set[Tuple[str, str, str]] = set()
 
-    for il, ilce, mah, oda in sorted(missing)[:10]:
+    for il, ilce, mah, oda in sorted(missing)[:15]:
         oda_slug = oda.replace("+", "-")
         mah_slug = slugify_tr(mah)
         if not mah_slug.endswith("mahallesi"):
@@ -883,7 +948,7 @@ async def scan_hepsiemlak(
     targets: List[Tuple[str, str, List[str]]],
     allowed_pairs: Set[Tuple[str, str]],
     portal_idx: Dict[str, Dict[str, Any]],
-    max_fiyat: int,
+    cfg: Dict[str, Any],
     max_pages: int,
     max_details: int,
     base_delay: float,
@@ -896,6 +961,7 @@ async def scan_hepsiemlak(
     status = "ok"
 
     for il_slug, il_name, ilce_list in targets:
+        city_max_fiyat = get_city_max_budget(il_name, cfg)
         loc_slug = (
             slugify_tr(ilce_list[0])
             if single_district_mode and len(ilce_list) == 1
@@ -903,7 +969,7 @@ async def scan_hepsiemlak(
         )
         for p_num in range(1, max_pages + 1):
             # Hepsiemlak resmi parametreleri: p33=1 (En Yeni), p32=<max_fiyat>
-            url = f"https://www.hepsiemlak.com/{loc_slug}-satilik/daire?p33=1&p32={max_fiyat}"
+            url = f"https://www.hepsiemlak.com/{loc_slug}-satilik/daire?p33=1&p32={city_max_fiyat}"
             if p_num > 1:
                 url += f"&page={p_num}"
             status_code, _, page_html, block = await safe_goto(page, url)
@@ -925,17 +991,25 @@ async def scan_hepsiemlak(
             cards = await _extract_hepsiemlak_cards(page, il_name)
             liste_taranan += len(cards)
             for c in cards:
+                c["city_max_fiyat"] = city_max_fiyat
                 seen_cards.setdefault(c["ilan_id"], c)
             print(f"[hepsiemlak] {loc_slug} s{p_num}: {len(cards)} ilan kartı kontrol edildi")
             await human_delay(base_delay)
             if not cards:
                 break
 
+    if liste_taranan == 0 and status == "ok":
+        status = "parse_error_0_cards"
+        print("[hepsiemlak] UYARI: 0 ilan kartı ayrıştırıldı -> durum=parse_error_0_cards")
+
     candidates: List[Dict[str, Any]] = []
     for iid, c in seen_cards.items():
-        if c["fiyat_tl"] <= 0 or c["fiyat_tl"] > max_fiyat:
+        city_max_fiyat = int(c.get("city_max_fiyat") or get_city_max_budget(c["il"], cfg))
+        if c["fiyat_tl"] <= 0 or c["fiyat_tl"] > city_max_fiyat:
             continue
         if is_eliminated_room_hint(c.get("room_text", "") or c.get("title", "")):
+            continue
+        if ascii_key(c["il"]) == "istanbul" and ascii_key(c.get("ilce_guess", "")) == "esenyurt":
             continue
         if c.get("ilce_guess") and (ascii_key(c["il"]), ascii_key(c["ilce_guess"])) not in allowed_pairs:
             continue
@@ -1120,7 +1194,7 @@ async def scan_sahibinden(
     targets: List[Tuple[str, str, List[str]]],
     allowed_pairs: Set[Tuple[str, str]],
     portal_idx: Dict[str, Dict[str, Any]],
-    max_fiyat: int,
+    cfg: Dict[str, Any],
     max_pages: int,
     max_details: int,
     base_delay: float,
@@ -1135,13 +1209,14 @@ async def scan_sahibinden(
     sh_pages = max(1, min(max_pages, 1))
 
     for il_slug, il_name, ilce_list in targets:
+        city_max_fiyat = get_city_max_budget(il_name, cfg)
         loc_slug = (
             f"{il_slug}-{slugify_tr(ilce_list[0])}"
             if single_district_mode and len(ilce_list) == 1
             else il_slug
         )
         for p_num in range(1, sh_pages + 1):
-            url = f"https://www.sahibinden.com/satilik-daire/{loc_slug}?price_max={max_fiyat}&sorting=date_desc"
+            url = f"https://www.sahibinden.com/satilik-daire/{loc_slug}?price_max={city_max_fiyat}&sorting=date_desc"
             if p_num > 1:
                 url += f"&pagingOffset={(p_num - 1) * 20}"
             status_code, _, page_html, block = await safe_goto(page, url)
@@ -1164,17 +1239,25 @@ async def scan_sahibinden(
             cards = await _extract_sahibinden_cards(page, il_name)
             liste_taranan += len(cards)
             for c in cards:
+                c["city_max_fiyat"] = city_max_fiyat
                 seen_cards.setdefault(c["ilan_id"], c)
             print(f"[sahibinden] {loc_slug} s{p_num}: {len(cards)} ilan satırı kontrol edildi")
             await sahibinden_delay()
             if not cards:
                 break
 
+    if liste_taranan == 0 and status == "ok":
+        status = "parse_error_0_cards"
+        print("[sahibinden] UYARI: 0 ilan satırı ayrıştırıldı -> durum=parse_error_0_cards")
+
     candidates: List[Dict[str, Any]] = []
     for iid, c in seen_cards.items():
-        if c["fiyat_tl"] <= 0 or c["fiyat_tl"] > max_fiyat:
+        city_max_fiyat = int(c.get("city_max_fiyat") or get_city_max_budget(c["il"], cfg))
+        if c["fiyat_tl"] <= 0 or c["fiyat_tl"] > city_max_fiyat:
             continue
         if is_eliminated_room_hint(c.get("room_text", "") or c.get("title", "")):
+            continue
+        if ascii_key(c["il"]) == "istanbul" and ascii_key(c.get("ilce_guess", "")) == "esenyurt":
             continue
         if c.get("ilce_guess") and (ascii_key(c["il"]), ascii_key(c["ilce_guess"])) not in allowed_pairs:
             continue
@@ -1415,7 +1498,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
     if args.dry_run:
         base_delay = min(base_delay, 1.8)
 
-    default_max_pages = max(1, min(2, int(cfg.get("otomasyon", {}).get("max_liste_sayfa", 2))))
+    default_max_pages = max(3, int(cfg.get("otomasyon", {}).get("max_liste_sayfa", 3)))
     max_pages = args.max_pages if args.max_pages is not None else default_max_pages
     max_details = args.max_details
 
@@ -1441,16 +1524,18 @@ async def run_crawler(args: argparse.Namespace) -> int:
     total_liste = 0
     total_detay = 0
     collected_by_portal: Dict[str, List[Dict[str, Any]]] = {}
+    portal_telemetry: List[str] = []
     new_rents: List[Dict[str, Any]] = []
 
     ts_tag = now_tr().strftime("%Y%m%d_%H%M")
+    ist_max_fiyat = int(cfg["butce"].get("istanbul_max_fiyat_tl", 2500000))
     print(
         f"=== EMLAK AVCISI TARAYICI ({effective_mode.upper()}"
         f"{' | ONLY-SAHIBINDEN' if args.only_sahibinden else ''}"
         f"{' | DRY-RUN' if args.dry_run else ''}) | {now_tr().strftime('%d.%m.%Y %H:%M')} TSİ ==="
     )
     print(
-        f"Portallar: {', '.join(active_portals)} | Bütçe <= {max_fiyat:,} TL | "
+        f"Portallar: {', '.join(active_portals)} | Bütçe <= {max_fiyat:,} TL (İstanbul <= {ist_max_fiyat:,} TL) | "
         f"Sayfa Limiti: {max_pages} | İndeks Kaydı: {len(portal_idx)}"
     )
 
@@ -1469,7 +1554,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
                         targets,
                         allowed_pairs,
                         portal_idx,
-                        max_fiyat,
+                        cfg,
                         max_pages,
                         max_details,
                         base_delay,
@@ -1481,7 +1566,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
                         targets,
                         allowed_pairs,
                         portal_idx,
-                        max_fiyat,
+                        cfg,
                         max_pages,
                         max_details,
                         base_delay,
@@ -1493,7 +1578,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
                         targets,
                         allowed_pairs,
                         portal_idx,
-                        max_fiyat,
+                        cfg,
                         max_pages,
                         max_details,
                         base_delay,
@@ -1505,6 +1590,9 @@ async def run_crawler(args: argparse.Namespace) -> int:
                 portal_statuses[portal] = res["status"]
                 total_liste += res["liste_taranan"]
                 total_detay += res["detay_acilan"]
+                portal_telemetry.append(
+                    f"{portal}:{res['status']}(kart={res['liste_taranan']},yeni={len(res['listings'])},atlanan={res['same_price_skipped']})"
+                )
                 if res["listings"]:
                     collected_by_portal[portal] = res["listings"]
 
@@ -1572,6 +1660,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
     for p_name, p_st in portal_statuses.items():
         cmd.extend(["--log-portal", f"{p_name}={p_st}"])
     mode_note = "sahibinden yerel hibrit" if args.only_sahibinden else f"{effective_mode} modu"
+    telem_str = " | ".join(portal_telemetry)
     cmd.extend(
         [
             "--liste-taranan",
@@ -1579,7 +1668,7 @@ async def run_crawler(args: argparse.Namespace) -> int:
             "--detay-acilan",
             str(total_detay),
             "--not",
-            f"Bağımsız Playwright tarayıcı ({mode_note})",
+            f"Playwright ({mode_note}) · {telem_str}",
         ]
     )
     if effective_mode == "cloud":
@@ -1637,8 +1726,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--city", type=str, default=None, help="Tek il filtresi (örn. Manisa, İzmir)")
     parser.add_argument("--district", type=str, default=None, help="Tek ilçe filtresi (örn. Salihli)")
-    parser.add_argument("--max-pages", type=int, default=None, help="İl/ilçe başına en fazla liste sayfası (1-2)")
-    parser.add_argument("--max-details", type=int, default=35, help="Portal başına en fazla açılacak detay sayısı")
+    parser.add_argument("--max-pages", type=int, default=None, help="İl/ilçe başına en fazla liste sayfası (varsayılan: 3)")
+    parser.add_argument("--max-details", type=int, default=45, help="Portal başına en fazla açılacak detay sayısı")
     parser.add_argument(
         "--profile-dir",
         type=str,

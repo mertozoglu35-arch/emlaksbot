@@ -50,7 +50,7 @@ def now_tr_naive() -> datetime:
     """Türkiye saatini (UTC+3) naive datetime olarak döndürür (GitHub Actions UTC uyumlu)."""
     return datetime.now(TR_TZ).replace(tzinfo=None)
 
-# Bölgesel muhafazakar piyasa m² referansları (TL / brüt m² - 2026 sonu Ege piyasası).
+# Bölgesel muhafazakar piyasa m² referansları (TL / brüt m² - 2026 sonu Ege & İstanbul piyasası).
 # Aşırı düşük/olta ilan tespiti için kullanılır.
 BOLGE_M2_REFERANS = {
     ("izmir", "buca"): 36000,
@@ -78,6 +78,43 @@ BOLGE_M2_REFERANS = {
     ("aydin", "soke"): 26000,
     ("aydin", "kusadasi"): 40000,
     ("aydin", "nazilli"): 24000,
+    # İstanbul izinli 15 ilçe (Endeksa Kas 2026 bazlı; Esenyurt hariç)
+    ("istanbul", "gungoren"): 44000,
+    ("istanbul", "bahcelievler"): 48000,
+    ("istanbul", "kucukcekmece"): 46000,
+    ("istanbul", "bagcilar"): 42000,
+    ("istanbul", "avcilar"): 43000,
+    ("istanbul", "gaziosmanpasa"): 42000,
+    ("istanbul", "beylikduzu"): 44000,
+    ("istanbul", "basaksehir"): 50000,
+    ("istanbul", "esenler"): 40000,
+    ("istanbul", "sultangazi"): 38000,
+    ("istanbul", "pendik"): 46000,
+    ("istanbul", "tuzla"): 45000,
+    ("istanbul", "sancaktepe"): 44000,
+    ("istanbul", "kartal"): 52000,
+    ("istanbul", "cekmekoy"): 48000,
+}
+
+# İzmir'in içi heterojen ilçelerindeki alt-segment / eski dokulu mahalleler.
+# İlçe genel medyanı kullanıldığında ekstra 0.75 gerçekçilik düzeltmesi uygulanır.
+IZMIR_ALT_SEGMENT_MAHALLELER = {
+    ("izmir", "bayrakli"): {
+        "gumuspala", "emek", "nafiz gurman", "dogancay", "cicek",
+        "postacilar", "75 yil", "cengizhan", "fuat edip baksi",
+    },
+    ("izmir", "bornova"): {
+        "doganlar", "mevlana", "naldoken", "altindag", "camdibi",
+    },
+    ("izmir", "konak"): {
+        "gultepe", "kadifekale", "ballikuyu", "bogazici", "cimentepe", "gurcesme",
+    },
+    ("izmir", "buca"): {
+        "gediz", "kurucesme", "goksu", "caldiran",
+    },
+    ("izmir", "karabaglar"): {
+        "limontepe", "yurdoglu", "uzundere", "devrim",
+    },
 }
 
 
@@ -325,7 +362,7 @@ def deduplicate_listings(raw_listings: List[Dict[str, Any]]) -> List[Dict[str, A
 def build_allowed_districts(cfg: Dict[str, Any]) -> Tuple[Dict[str, set], Dict[str, int]]:
     allowed: Dict[str, set] = {}
     city_priority: Dict[str, int] = {}
-    for prio_key, prio_val in [("oncelik_1", 1), ("oncelik_2", 2), ("oncelik_3", 3)]:
+    for prio_key, prio_val in [("oncelik_1", 1), ("oncelik_2", 2), ("oncelik_3", 3), ("oncelik_4", 4)]:
         for city, districts in cfg["bolgeler"].get(prio_key, {}).items():
             ck = ascii_key(city)
             city_priority[ck] = prio_val
@@ -399,14 +436,24 @@ def check_elimination(
     office_bait_counts: Optional[Dict[str, int]] = None,
 ) -> List[str]:
     reasons: List[str] = []
+    il_k = ascii_key(item.get("il"))
+    ilce_k = ascii_key(item.get("ilce"))
+    is_istanbul = il_k == "istanbul"
+
     fiyat = int(item.get("fiyat_tl") or 0)
-    max_fiyat = int(cfg["butce"]["max_fiyat_tl"])
+    max_fiyat = int(
+        cfg["butce"].get("istanbul_max_fiyat_tl", 2500000)
+        if is_istanbul
+        else cfg["butce"]["max_fiyat_tl"]
+    )
     if fiyat <= 0 or fiyat > max_fiyat:
         reasons.append(f"Bütçe üstü ({fiyat:,} TL > {max_fiyat:,} TL)")
 
-    il_k = ascii_key(item.get("il"))
-    ilce_k = ascii_key(item.get("ilce"))
-    if il_k not in allowed_districts or ilce_k not in allowed_districts[il_k]:
+    ist_cfg = cfg.get("istanbul_kalkan_kurallari", {})
+    ist_yasak_ilceler = {ascii_key(x) for x in ist_cfg.get("yasakli_ilceler", ["Esenyurt"])}
+    if is_istanbul and ilce_k in ist_yasak_ilceler:
+        reasons.append(f"İstanbul kalkanı: Yasaklı ilçe elendi ({item.get('ilce')})")
+    elif il_k not in allowed_districts or ilce_k not in allowed_districts[il_k]:
         reasons.append(f"Hedef bölge dışı ({item.get('il')}/{item.get('ilce')})")
 
     oda = normalize_room(item.get("oda_sayisi"))
@@ -427,11 +474,19 @@ def check_elimination(
     tapu_raw = str(item.get("tapu_durumu") or "")
     tapu_k = ascii_key(tapu_raw)
     desc_all = f"{item.get('baslik', '')} {item.get('aciklama', '')}"
+    desc_l = tr_lower(desc_all)
     desc_k = ascii_key(desc_all)
 
-    izinli_tapu = any(k in tapu_k for k in ["kat mulkiyet", "kat irtifak"])
-    if not izinli_tapu:
-        reasons.append(f"Tapu uygun değil ({tapu_raw or 'Belirsiz'} — Kat Mülkiyeti/Kat İrtifakı şart)")
+    if is_istanbul:
+        # İstanbul kalkanı #1: Yalnızca Kat Mülkiyeti (iskanlı)
+        if "kat mulkiyet" not in tapu_k:
+            reasons.append(
+                f"İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir ({tapu_raw or 'Belirsiz'})"
+            )
+    else:
+        izinli_tapu = any(k in tapu_k for k in ["kat mulkiyet", "kat irtifak"])
+        if not izinli_tapu:
+            reasons.append(f"Tapu uygun değil ({tapu_raw or 'Belirsiz'} — Kat Mülkiyeti/Kat İrtifakı şart)")
 
     for kw in cfg["tapu_ve_eleme_kurallari"]["yasakli_tapu_kelimeleri"]:
         kw_k = ascii_key(kw)
@@ -471,7 +526,7 @@ def check_elimination(
     kat_cls, _ = parse_floor_info(item.get("bulundugu_kat"), item.get("kat_sayisi"))
     if kat_cls == "kot_bodrum":
         reasons.append(f"Bodrum / Giriş Altı Kot kat elendi ({item.get('bulundugu_kat')})")
-    if "-1 kat" in desc_k or "kot -2" in desc_k or "kot -3" in desc_k:
+    if "-1 kat" in desc_l or "kot -2" in desc_l or "kot -3" in desc_l:
         reasons.append("Açıklamada -1 / kot altı kat belirtiliyor")
 
     # 1+1'den bölme çok küçük tapu net m²
@@ -491,6 +546,47 @@ def check_elimination(
     ref_m2 = BOLGE_M2_REFERANS.get((il_k, ilce_k), 28000)
     iskonto_orani = 1.0 - (fiyat_m2 / max(ref_m2, 1))
     age_yr_check = parse_age_years(item.get("bina_yasi"))
+
+    # --- İSTANBUL SERT ANTİ-YEM & DEPREM KALKANI ---
+    if is_istanbul:
+        # 2) Marmara depremi: >25 yaş (1999 öncesi) binalar otomatik elenir
+        ist_max_age = int(ist_cfg.get("max_bina_yasi", 25))
+        if age_yr_check is not None and age_yr_check > ist_max_age:
+            reasons.append(
+                f"İstanbul deprem kalkanı: 1999 öncesi ({age_yr_check} yaş > {ist_max_age}) bina otomatik elendi"
+            )
+
+        # 3) İstanbul yasaklı yem / peşinat / ofis / bodrum kelimeleri
+        ist_banned_kws = ist_cfg.get(
+            "yasakli_kelimeler",
+            [
+                "peşinat", "senet", "firma içi taksit", "aynı gün kredi",
+                "ofis tapulu", "home office", "ticari tapu", "ters dubleks",
+                "giriş altı", "kot -1", "kot -2", "bodrum",
+            ],
+        )
+        for kw in ist_banned_kws:
+            kw_l = tr_lower(kw)
+            if "-" in kw_l:
+                kw_compact = kw_l.replace(" ", "")
+                if kw_l in desc_l or kw_compact in desc_l.replace(" ", ""):
+                    reasons.append(f"İstanbul anti-yem kalkanı: Yasaklı ifade ('{kw}')")
+                    break
+            else:
+                kw_k = ascii_key(kw)
+                if kw_k and kw_k in desc_k:
+                    reasons.append(f"İstanbul anti-yem kalkanı: Yasaklı ifade ('{kw}')")
+                    break
+
+        # 4) Sıfır/genç bina (0-5 yaş) ilçe/mahalle m² medyanının %45+ altında ise Yem / Peşinat Şüphesi
+        ist_young_max_age = int(ist_cfg.get("genc_bina_yem_max_yas", 5))
+        ist_young_disc_thr = float(ist_cfg.get("genc_bina_yem_iskonto_esigi", 0.45))
+        ist_ref_m2 = float(item.get("mahalle_m2_ort_tl") or item.get("ilce_m2_ort_tl") or ref_m2)
+        ist_iskonto = 1.0 - (fiyat_m2 / max(ist_ref_m2, 1.0))
+        if age_yr_check is not None and 0 <= age_yr_check <= ist_young_max_age and ist_iskonto >= ist_young_disc_thr:
+            reasons.append(
+                f"Yem / Peşinat Şüphesi (İstanbul {age_yr_check} yaş bina m² ortalamasının %{int(round(ist_iskonto * 100))} altında: {int(fiyat_m2):,} vs {int(ist_ref_m2):,} TL/m²)"
+            )
 
     # 1) Şablon/yem pazarlama ifadeleri
     for kw in sablon_kws:
@@ -533,7 +629,27 @@ def check_elimination(
     return dedup_reasons
 
 
-def find_comparable_rent(item: Dict[str, Any], rents: List[Dict[str, Any]]) -> Dict[str, Any]:
+def _is_izmir_alt_segment_mahalle(il_k: str, ilce_k: str, mah_k: str) -> bool:
+    sub_set = IZMIR_ALT_SEGMENT_MAHALLELER.get((il_k, ilce_k))
+    if not sub_set or not mah_k:
+        return False
+    mah_tokens = set(mah_k.split())
+    for sm in sub_set:
+        if mah_k == sm:
+            return True
+        if " " in sm:
+            if sm in mah_k:
+                return True
+        elif sm in mah_tokens:
+            return True
+    return False
+
+
+def find_comparable_rent(
+    item: Dict[str, Any],
+    rents: List[Dict[str, Any]],
+    cfg: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
     il_k = ascii_key(item.get("il"))
     ilce_k = ascii_key(item.get("ilce"))
     mah_k = ascii_key(item.get("mahalle"))
@@ -548,55 +664,129 @@ def find_comparable_rent(item: Dict[str, Any], rents: List[Dict[str, Any]]) -> D
     else:
         target_oda = "3+1"
 
-    # 1. Tam mahalle + oda eşleşmesi
+    # 1) Önce (ilçe + mahalle + oda_sayisi) grubunda >=2 kayıt varsa onu kullan
     best = None
     best_level = 99
+    best_ornek = -1
     for r in rents:
         if ascii_key(r.get("il")) != il_k or ascii_key(r.get("ilce")) != ilce_k:
             continue
         r_oda = normalize_room(r.get("oda_tipi"))
         r_mah = ascii_key(r.get("mahalle"))
+        r_ornek = int(r.get("ornek_sayisi") or 0)
         oda_exact = r_oda == target_oda
-        mah_exact = mah_k and (mah_k == r_mah or mah_k in r_mah.split() or r_mah == mah_k)
-        is_genel = "genel" in r_mah
+        is_genel = ("genel" in r_mah) or (not r_mah)
+        mah_exact = bool(mah_k) and (not is_genel) and (
+            mah_k == r_mah or mah_k in r_mah.split() or r_mah in mah_k.split()
+        )
 
-        if mah_exact and oda_exact and not is_genel:
+        if mah_exact and oda_exact and r_ornek >= 2:
             level = 1
-        elif mah_exact and oda_exact:
-            level = 2
         elif is_genel and oda_exact:
+            level = 2
+        elif oda_exact and not is_genel:
             level = 3
-        elif oda_exact:
+        elif is_genel:
             level = 4
-        elif mah_exact:
+        elif mah_exact and r_ornek >= 2:
             level = 5
         else:
             level = 6
 
-        if level < best_level:
+        if level < best_level or (level == best_level and r_ornek > best_ornek):
             best_level = level
+            best_ornek = r_ornek
             best = r
 
     if best:
+        min_k = float(best["min_kira_tl"])
+        med_k = float(best["medyan_kira_tl"])
+        max_k = float(best["max_kira_tl"])
+        not_txt = str(best.get("not", "") or "")
+        best_r_oda = normalize_room(best.get("oda_tipi"))
+        mahalle_eslesme = best_level == 1
+        mahalle_duzeltmeli = False
+        oda_duzeltmeli = False
+
+        if not mahalle_eslesme:
+            # Mahallede >=2 kayıt yok → ilçe medyanı kullanılıyor
+            # 1+1 ilanında ilçe medyanı tüm/farklı oda tiplerinden geliyorsa 0.78 katsayısı uygula
+            if target_oda == "1+1" and best_r_oda != "1+1":
+                min_k *= 0.78
+                med_k *= 0.78
+                max_k *= 0.78
+                oda_duzeltmeli = True
+                not_txt = (not_txt + " | 1+1 ilçe medyan katsayısı (x0.78)").strip(" |")
+
+            # İzmir'in heterojen ilçelerindeki alt-segment mahallelerde ilçe genel medyanı için 0.75 düzeltmesi
+            if _is_izmir_alt_segment_mahalle(il_k, ilce_k, mah_k):
+                min_k *= 0.75
+                med_k *= 0.75
+                max_k *= 0.75
+                mahalle_duzeltmeli = True
+                if "(mahalle düzeltmeli)" not in not_txt:
+                    not_txt = (not_txt + " (mahalle düzeltmeli)").strip()
+
         return {
-            "min_kira_tl": int(best["min_kira_tl"]),
-            "medyan_kira_tl": int(best["medyan_kira_tl"]),
-            "max_kira_tl": int(best["max_kira_tl"]),
+            "min_kira_tl": int(round(min_k)),
+            "medyan_kira_tl": int(round(med_k)),
+            "max_kira_tl": int(round(max_k)),
             "ornek_sayisi": int(best.get("ornek_sayisi") or 0),
             "kaynak": best.get("kaynak", "portal"),
             "eslesme_mahalle": best.get("mahalle", ""),
-            "not": best.get("not", ""),
-            "eslesme_seviyesi": "Mahalle" if best_level <= 2 else "İlçe",
+            "not": not_txt,
+            "eslesme_seviyesi": "Mahalle" if mahalle_eslesme else "İlçe",
+            "mahalle_duzeltmeli": mahalle_duzeltmeli,
+            "oda_duzeltmeli": oda_duzeltmeli,
         }
+
+    # Canlı emsal bulunamazsa config'deki ilçe Endeksa referans kirasını (örn. İstanbul 15 ilçe) kullan
+    ref_kira = None
+    if cfg:
+        for k, v in cfg.get("bolge_buyume_katalizorleri", {}).items():
+            if "/" not in k:
+                continue
+            ck, dk = k.split("/", 1)
+            if ascii_key(ck) == il_k and ascii_key(dk) == ilce_k and v.get("ref_kira_2_1_tl"):
+                ref_kira = float(v["ref_kira_2_1_tl"])
+                break
+
+    if ref_kira is not None:
+        oda_duzeltmeli = False
+        if target_oda == "1+1":
+            ref_kira *= 0.78
+            oda_duzeltmeli = True
+        elif target_oda == "3+1":
+            ref_kira *= 1.18
+        med_val = int(round(ref_kira / 250.0) * 250)
+        return {
+            "min_kira_tl": int(round(med_val * 0.85)),
+            "medyan_kira_tl": med_val,
+            "max_kira_tl": int(round(med_val * 1.20)),
+            "ornek_sayisi": 0,
+            "kaynak": "Endeksa Kas 2026",
+            "eslesme_mahalle": f"{item.get('ilce', '')} Geneli",
+            "not": "Endeksa Kasım 2026 ilçe referans kirası",
+            "eslesme_seviyesi": "İlçe",
+            "mahalle_duzeltmeli": False,
+            "oda_duzeltmeli": oda_duzeltmeli,
+        }
+
+    base_med = 18000.0 * (0.78 if target_oda == "1+1" else 1.0)
+    mah_adj = _is_izmir_alt_segment_mahalle(il_k, ilce_k, mah_k)
+    if mah_adj:
+        base_med *= 0.75
     return {
-        "min_kira_tl": 15000,
-        "medyan_kira_tl": 18000,
-        "max_kira_tl": 22000,
+        "min_kira_tl": int(round(base_med * 0.83)),
+        "medyan_kira_tl": int(round(base_med)),
+        "max_kira_tl": int(round(base_med * 1.22)),
         "ornek_sayisi": 0,
         "kaynak": "varsayilan",
         "eslesme_mahalle": "Bulunamadı",
-        "not": "Emsal bulunamadı",
+        "not": "Emsal bulunamadı" + (" (mahalle düzeltmeli)" if mah_adj else ""),
         "eslesme_seviyesi": "Yok",
+        "mahalle_duzeltmeli": mah_adj,
+        "oda_duzeltmeli": target_oda == "1+1",
     }
 
 
@@ -689,16 +879,17 @@ def score_listing(
     # --- 2) KONUM VE KİRAYA VERİLME HIZI (25 PUAN) ---
     w_konum = cfg["skor_agirliklari"]["konum_kiralama_hizi"]
     prio = city_priority.get(il_k, 3)
-    p_konum = 11.0 if prio == 1 else (9.0 if prio == 2 else 7.5)
+    is_istanbul = il_k == "istanbul"
+    p_konum = 11.0 if (prio == 1 or is_istanbul) else (9.0 if prio == 2 else 7.5)
     konum_etiketleri = []
 
     loc_signals = [
-        (["universite", "kampus", "hasanaga", "deu", "ege"], 5.0, "Üniversite/kampüs yakını"),
-        (["metro", "izban", "tren", "tramvay"], 4.0, "Raylı sistem/İZBAN/metro yakını"),
-        (["hastane", "saglik"], 3.0, "Hastane/sağlık kurumu yakını"),
-        (["osb", "sanayi"], 3.0, "OSB/sanayi aksı"),
-        (["ana cadde", "cadde uzeri", "caddeustu", "bulvar", "meydan"], 3.0, "Ana cadde/meydan lokasyonu"),
-        (["merkezi", "carsi", "merkez", "otobus", "dolmus", "eshot", "ulasim"], 2.5, "Merkezi / toplu ulaşım kolay"),
+        (["universite", "kampus", "hasanaga", "deu", "ege", "cerrahpasa", "ytu"], 5.0, "Üniversite/kampüs yakını"),
+        (["metro", "metrobus", "marmaray", "izban", "tren", "tramvay"], 4.0, "Raylı sistem/Metro/Metrobüs/İZBAN yakını"),
+        (["hastane", "saglik", "sehir hastanesi"], 3.0, "Hastane/sağlık kurumu yakını"),
+        (["osb", "sanayi", "teknopark", "basin ekspres"], 3.0, "OSB/sanayi/iş aksı"),
+        (["ana cadde", "cadde uzeri", "caddeustu", "bulvar", "meydan", "sabiha gokcen"], 3.0, "Ana cadde/meydan/ulaşım lokasyonu"),
+        (["merkezi", "carsi", "merkez", "otobus", "dolmus", "eshot", "iett", "ulasim"], 2.5, "Merkezi / toplu ulaşım kolay"),
     ]
     for kws, pts, label in loc_signals:
         if any(kw in desc_k for kw in kws):
@@ -845,8 +1036,14 @@ def score_listing(
             f"Tapu/İskan Teyit Gerekli: {fiyat_m2:,} TL/m² bölge ortalamasının (~{ref_m2:,} TL/m²) çok altında (%{int(m2_orani*100)}). Olta ilan, düşük kredi limiti, iskan/tapu şerhi veya eksik fiyat riski kontrol edilmeli!"
         )
 
-    hedef_max_fiyat = int(cfg["butce"].get("hedef_max_fiyat_tl", 2000000))
-    pazarlik_payli = fiyat > hedef_max_fiyat
+    if is_istanbul:
+        hedef_max_fiyat = int(cfg["butce"].get("istanbul_hedef_max_fiyat_tl", 2250000))
+        istanbul_pazarlik_payli = fiyat > hedef_max_fiyat
+        pazarlik_payli = istanbul_pazarlik_payli
+    else:
+        hedef_max_fiyat = int(cfg["butce"].get("hedef_max_fiyat_tl", 2000000))
+        istanbul_pazarlik_payli = False
+        pazarlik_payli = fiyat > hedef_max_fiyat
 
     if fiyat <= int(cfg["butce"]["oncelikli_max_fiyat_tl"]):
         p_fiyat = 8.5 if not supheli_dusuk else 7.0
@@ -854,8 +1051,9 @@ def score_listing(
     elif pazarlik_payli:
         pazarlik_pct = round(((fiyat - hedef_max_fiyat) / max(hedef_max_fiyat, 1)) * 100.0, 1)
         p_fiyat = 5.0 if m2_orani <= 0.85 else 4.0
+        bant_etiket = "İstanbul pazarlık paylı bant (2.25M–2.5M TL)" if is_istanbul else "Pazarlık paylı bant (2M–2.25M TL)"
         eksiler.append(
-            f"Pazarlık paylı bant (2M–2.25M TL): {hedef_max_fiyat:,} TL hedefi için ~%{pazarlik_pct} pazarlık gerekli"
+            f"{bant_etiket}: {hedef_max_fiyat:,} TL hedefi için ~%{pazarlik_pct} pazarlık gerekli"
         )
     elif m2_orani <= 0.80:
         p_fiyat = 8.5 if not supheli_dusuk else 7.0
@@ -1011,6 +1209,23 @@ def score_listing(
         "ceza_puan": deprem_risk_cezasi,
     }
 
+    # --- 9) KİRACILI İLAN UYARISI VE PUAN KIRIMI ---
+    kullanim_k = ascii_key(item.get("kullanim_durumu"))
+    kiracili = ("kiraci" in kullanim_k) or any(
+        k in desc_k for k in ("kiracili", "kiraci oturuyor", "icinde kiraci")
+    )
+    tahliye_guvencesi = any(
+        k in desc_k for k in ("tahliye taahhutnamesi", "tahliye taahhutname", "bos teslim", "cikacak")
+    )
+    kiracili_cezasi = -5.0 if (kiracili and not tahliye_guvencesi) else 0.0
+    if kiracili:
+        if kiracili_cezasi < 0:
+            eksiler.append(
+                "Kiracılı daire (-5 puan): Açıklamada tahliye taahhütnamesi / boş teslim ibaresi yok; mevcut kira ve tahliye şartları sorulmalı."
+            )
+        else:
+            artilar.append("Kiracılı daire — açıklamada tahliye taahhütnamesi / boş teslim güvencesi belirtilmiş")
+
     ham_toplam = (
         skor_kira
         + skor_konum
@@ -1020,6 +1235,7 @@ def score_listing(
         + bina_yasi_duzeltme
         + yakinlik_bonusu
         + deprem_risk_cezasi
+        + kiracili_cezasi
     )
     toplam_puan = round(max(0.0, min(100.0, ham_toplam)), 1)
 
@@ -1033,6 +1249,9 @@ def score_listing(
         "bolge_ref_m2": ref_m2,
         "supheli_dusuk_fiyat": supheli_dusuk,
         "pazarlik_payli": pazarlik_payli,
+        "istanbul_pazarlik_payli": istanbul_pazarlik_payli,
+        "kiracili": kiracili,
+        "tahliye_guvencesi": tahliye_guvencesi,
         "emsal_kira": rent_info,
         "gercekci_aylik_kira_tl": gercekci_kira_tl,
         "satici_kira_iddiasi_tl": satici_kira_iddiasi,
@@ -1062,6 +1281,7 @@ def score_listing(
             "bina_yasi_duzeltme": bina_yasi_duzeltme,
             "yakinlik_bonusu": yakinlik_bonusu,
             "deprem_risk_cezasi": deprem_risk_cezasi,
+            "kiracili_cezasi": kiracili_cezasi,
         },
         "toplam_puan": toplam_puan,
         "artilar": artilar,
@@ -1521,7 +1741,7 @@ def generate_5_questions(item: Dict[str, Any]) -> List[str]:
     takyidat_q = (
         "4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?"
     )
-    if "kiraci" in ascii_key(item.get("kullanim_durumu")):
+    if item.get("kiracili") or "kiraci" in ascii_key(item.get("kullanim_durumu")):
         kiraci_q = (
             "5. **Mevcut Kiracı, Sözleşme ve Tahliye Taahhütnamesi:** Mevcut kiracının kontrat başlangıç tarihi, net ödediği aylık kira bedeli, düzenli ödeme geçmişi ve noter/ıslak imzalı geçerli **tahliye taahhütnamesi** var mı?"
         )
@@ -1547,16 +1767,16 @@ def write_daily_summary_md(
     guvenli_piyasa = [x for x in scored if not x["supheli_dusuk_fiyat"]]
 
     lines: List[str] = []
-    lines.append("# İzmir ve Yakın Çevresi Yatırımlık Konut Günlük Fırsat Özeti")
+    lines.append("# İzmir, Ege & İstanbul Yatırımlık Konut Günlük Fırsat Özeti")
     lines.append("")
     lines.append(f"- **Tarama Tarihi:** {now_str}")
-    lines.append(f"- **Bütçe Limiti (`config.json`):** Maksimum **{cfg['butce']['max_fiyat_tl']:,} TL** (Öncelikli eşik: ≤ {cfg['butce']['oncelikli_max_fiyat_tl']:,} TL)")
+    lines.append(f"- **Bütçe Limiti (`config.json`):** Ege ≤ **{cfg['butce']['max_fiyat_tl']:,} TL** | İstanbul ≤ **{cfg['butce'].get('istanbul_max_fiyat_tl', 2500000):,} TL** (Öncelikli eşik: ≤ {cfg['butce']['oncelikli_max_fiyat_tl']:,} TL)")
     lines.append(f"- **Canlı Veri Özeti:** 3 portal taraması → **{raw_count} canlı detay sayfası** → **{dedup_count} tekilleştirilmiş ilan** → **{len(scored)} kriter içi fırsat** | **{len(eliminated)} elenen riskli/uygunsuz ilan**")
     lines.append(f"- **Öne Çıkanlar:** **{len(p75_list)} adet 75+ puanlı** ilan | **{len(yeni_list)} yeni düşen** | **{len(dusen_list)} fiyatı kırılan**")
     lines.append("")
     lines.append("## Portal Durumu ve Veri Doğrulama Notları")
-    lines.append("- **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü ile takip edilir.")
-    lines.append("- **Emlakjet (`emlakjet.com`):** 7/24 bulut Playwright motoru ile İzmir, Manisa ve yakın Aydın ilk 2 sayfa delta taraması yapılır.")
+    lines.append("- **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü (son 3 gün, tekilleştirmeli) ile takip edilir.")
+    lines.append("- **Emlakjet (`emlakjet.com`):** 7/24 bulut Playwright motoru ile İzmir, Manisa, yakın Aydın ve İstanbul (15 ilçe, Esenyurt hariç) En Yeni sıralamada ilk 3 sayfa delta taraması yapılır.")
     lines.append("- **Hepsiemlak (`hepsiemlak.com`):** Bulut Playwright taraması + resmi e-posta bildirim köprüsü ile takip edilir.")
     lines.append("- **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.")
     lines.append("")
@@ -1634,6 +1854,7 @@ def write_dashboard_html(
     now_str: str,
     last_change_str: str,
     portal_statuses: Dict[str, Any],
+    last_scan_summary: Optional[Dict[str, Any]] = None,
 ) -> None:
     slim_eliminated = [
         {
@@ -1653,14 +1874,22 @@ def write_dashboard_html(
         }
         for e in eliminated
     ]
+    ui_max_budget = max(
+        int(cfg["butce"]["max_fiyat_tl"]),
+        int(cfg["butce"].get("istanbul_max_fiyat_tl", 2500000)),
+    )
     data_blob = json.dumps(
         {
             "generated_at": now_str,
             "son_kontrol_zamani": now_str,
             "son_degisiklik_zamani": last_change_str,
             "portal_durumlari": portal_statuses,
+            "son_tarama_ozeti": last_scan_summary or {},
             "config_max_budget": cfg["butce"]["max_fiyat_tl"],
+            "config_istanbul_max_budget": cfg["butce"].get("istanbul_max_fiyat_tl", 2500000),
+            "config_ui_max_budget": ui_max_budget,
             "config_target_budget": cfg["butce"].get("hedef_max_fiyat_tl", 2000000),
+            "config_istanbul_target_budget": cfg["butce"].get("istanbul_hedef_max_fiyat_tl", 2250000),
             "config_priority_budget": cfg["butce"]["oncelikli_max_fiyat_tl"],
             "raw_count": raw_count,
             "dedup_count": dedup_count,
@@ -1680,7 +1909,7 @@ def write_dashboard_html(
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
-  <title>İzmir &amp; Ege Yatırımlık Konut Fırsat Panosu</title>
+  <title>İzmir, Ege &amp; İstanbul Yatırımlık Konut Fırsat Panosu</title>
   <style>
     :root {{
       --bg: #0b1120;
@@ -1890,7 +2119,7 @@ def write_dashboard_html(
   <div class="container">
     <header>
       <div>
-        <h1>İzmir &amp; Yakın Çevresi Yatırımlık Konut Fırsat Panosu</h1>
+        <h1>İzmir, Ege &amp; İstanbul Yatırımlık Konut Fırsat Panosu</h1>
         <div class="subtitle" id="metaSubtitle">Canlı portal taraması · Emsal kira çapraz doğrulamalı · BDDK 2. ev kredi analizi</div>
       </div>
       <div class="portal-pills" id="portalPills"></div>
@@ -1915,7 +2144,7 @@ def write_dashboard_html(
       </div>
       <div class="field">
         <label for="fMaxFiyat">Maksimum Fiyat (TL)</label>
-        <input id="fMaxFiyat" type="number" step="50000" value="{cfg['butce']['max_fiyat_tl']}" />
+        <input id="fMaxFiyat" type="number" step="50000" value="{ui_max_budget}" />
       </div>
       <div class="field">
         <label for="fMinPuan">Minimum Puan</label>
@@ -1939,6 +2168,7 @@ def write_dashboard_html(
       <div class="toggles">
         <label class="toggle-lbl"><input type="checkbox" id="tOnlyToday" /> Sadece Son Turda / Bugün Eklenenler</label>
         <label class="toggle-lbl"><input type="checkbox" id="tOnly24h" /> Sadece Son 24 Saat (Yeni / Fiyatı Düşen)</label>
+        <label class="toggle-lbl"><input type="checkbox" id="tOnlyVacant" /> Sadece Boş (Kiracısız)</label>
         <label class="toggle-lbl"><input type="checkbox" id="tHideHighQuake" /> Yüksek Deprem Risklileri (1999 Öncesi) Gizle</label>
         <label class="toggle-lbl"><input type="checkbox" id="tPrioBudget" /> Sadece ≤ 1.500.000 TL</label>
         <label class="toggle-lbl"><input type="checkbox" id="tHideSuspicious" /> Şüpheli Düşük Fiyatlıları Gizle</label>
@@ -2015,11 +2245,13 @@ def write_dashboard_html(
     const TODAY_ISO_PREFIX = getTodayIsoPrefix();
 
     document.getElementById('metaSubtitle').textContent =
-      `Son Kontrol: ${{DATA.son_kontrol_zamani}} · Son Veri Değişikliği: ${{DATA.son_degisiklik_zamani}} · Bütçe Limiti: ${{fmtTL(DATA.config_max_budget)}}`;
+      `Son Kontrol: ${{DATA.son_kontrol_zamani}} · Son Veri Değişikliği: ${{DATA.son_degisiklik_zamani}} · Bütçe: Ege ≤ ${{fmtTL(DATA.config_max_budget)}} / İstanbul ≤ ${{fmtTL(DATA.config_istanbul_max_budget || 2500000)}}`;
 
     // Portal durum rozetleri
     const portalLabels = {{
       ok: ['Canlı OK', 'ok'],
+      parse_error_0_cards: ['Seçici Hatası (0 Kart)', 'warn'],
+      network_error: ['Ağ Hatası', 'warn'],
       cloud_skipped: ['Bulut Modu (Yerel/Mail)', 'warn'],
       cloudflare_skipped: ['Cloudflare (Turda Atlandı)', 'warn'],
       blocked_429: ['HTTP 429 (Turda Atlandı)', 'warn'],
@@ -2027,11 +2259,18 @@ def write_dashboard_html(
     }};
     const pd = DATA.portal_durumlari || {{}};
     const portalOrder = [['sahibinden', 'Sahibinden'], ['emlakjet', 'Emlakjet'], ['hepsiemlak', 'Hepsiemlak']];
-    document.getElementById('portalPills').innerHTML = portalOrder.map(([k, name]) => {{
+    const pillsHtml = portalOrder.map(([k, name]) => {{
       const info = pd[k] || {{ durum: 'ok' }};
-      const [lbl, cls] = portalLabels[info.durum] || [info.durum || 'OK', ''];
+      const [lbl, cls] = portalLabels[info.durum] || [info.durum || 'OK', 'warn'];
       return `<span class="pill ${{cls}}">${{name}}: ${{lbl}}</span>`;
-    }}).join('');
+    }});
+    const scanSum = DATA.son_tarama_ozeti || {{}};
+    if (scanSum.taranan_liste_sayisi != null || scanSum.not) {{
+      const hasErr = String(scanSum.not || '').includes('parse_error') || Object.values(pd).some(v => v && v.durum === 'parse_error_0_cards');
+      const sumTxt = `Son Tur: ${{scanSum.taranan_liste_sayisi || 0}} kart · ${{scanSum.detay_acilan_sayisi || 0}} detay · ${{scanSum.yeni_ilan || 0}} yeni`;
+      pillsHtml.push(`<span class="pill ${{hasErr ? 'warn' : ''}}" title="${{String(scanSum.not || '').replace(/"/g, '&quot;')}}">${{sumTxt}}</span>`);
+    }}
+    document.getElementById('portalPills').innerHTML = pillsHtml.join('');
 
     const allListings = DATA.listings;
     const eliminated = DATA.eliminated;
@@ -2118,6 +2357,7 @@ def write_dashboard_html(
       const q = document.getElementById('fSearch').value.trim().toLocaleLowerCase('tr-TR');
       const onlyToday = document.getElementById('tOnlyToday').checked;
       const only24h = document.getElementById('tOnly24h').checked;
+      const onlyVacant = document.getElementById('tOnlyVacant').checked;
       const hideHighQuake = document.getElementById('tHideHighQuake').checked;
       const onlyPrio = document.getElementById('tPrioBudget').checked;
       const hideSusp = document.getElementById('tHideSuspicious').checked;
@@ -2136,6 +2376,7 @@ def write_dashboard_html(
           if (!(isThisRun || isTodayEntry)) return false;
         }}
         if (only24h && !(x.son_24_saatte_yeni || x.son_24_saatte_fiyat_dustu || x.durum_degisimi === 'YENI' || x.durum_degisimi === 'FIYAT_DUSTU')) return false;
+        if (onlyVacant && x.kiracili) return false;
         if (hideHighQuake && ((x.deprem_riski && x.deprem_riski.seviye === 'yuksek') || (x.bina_yasi_sayisal !== null && x.bina_yasi_sayisal >= 26))) return false;
         if (onlyPrio && x.fiyat_tl > DATA.config_priority_budget) return false;
         if (hideSusp && x.supheli_dusuk_fiyat) return false;
@@ -2192,7 +2433,9 @@ def write_dashboard_html(
           `<span class="badge ${{riskCls}}">${{riskDot}} Deprem: ${{dr.etiket}} (${{dr.pga_g}}g)</span>`,
         ];
         if (x.fiyat_tl <= DATA.config_priority_budget) badges.unshift('<span class="badge prio">≤ 1.5M Öncelikli</span>');
-        if (x.pazarlik_payli || x.fiyat_tl > (DATA.config_target_budget || 2000000)) badges.unshift('<span class="badge pazarlik">🤝 Pazarlık Paylı (≤ 2M Hedef)</span>');
+        if (x.istanbul_pazarlik_payli) badges.unshift('<span class="badge pazarlik">🤝 İstanbul Pazarlık Paylı</span>');
+        else if (x.pazarlik_payli || (x.il !== 'İstanbul' && x.fiyat_tl > (DATA.config_target_budget || 2000000))) badges.unshift('<span class="badge pazarlik">🤝 Pazarlık Paylı (≤ 2M Hedef)</span>');
+        if (x.kiracili) badges.push('<span class="badge pazarlik">🔑 Kiracılı (Mevcut Kirayı &amp; Tahliyeyi Sor)</span>');
         if ((sd.bina_yasi_duzeltme || 0) > 0) badges.push(`<span class="badge prio">+${{sd.bina_yasi_duzeltme}} Genç Bina</span>`);
         if ((sd.bina_yasi_duzeltme || 0) < 0) badges.push(`<span class="badge drop">${{sd.bina_yasi_duzeltme}} Eski Bina (31+)</span>`);
         if ((sd.deprem_risk_cezasi || 0) < 0) badges.push(`<span class="badge risk-high">${{sd.deprem_risk_cezasi}} Deprem/1999 Öncesi</span>`);
@@ -2246,7 +2489,7 @@ def write_dashboard_html(
               <div class="m-item">
                 <div class="m-lbl">Bölge Emsal Kirası</div>
                 <div class="m-val" style="color:#4ade80;">${{fmtTL(x.gercekci_aylik_kira_tl)}}</div>
-                <div class="m-sub">Medyan ${{fmtTL(em.medyan_kira_tl)}} (${{em.ornek_sayisi}} ilan, ${{em.kaynak}})</div>
+                <div class="m-sub">Medyan ${{fmtTL(em.medyan_kira_tl)}} (${{em.ornek_sayisi}} ilan, ${{em.kaynak}}${{em.mahalle_duzeltmeli ? ' · (mahalle düzeltmeli)' : ''}})</div>
               </div>
               <div class="m-item">
                 <div class="m-lbl">Amortisman / Getiri</div>
@@ -2287,6 +2530,7 @@ def write_dashboard_html(
               <div class="sb"><div class="sb-v" style="color:${{(sd.bina_yasi_duzeltme||0)>0?'#4ade80':((sd.bina_yasi_duzeltme||0)<0?'#fca5a5':'#94a3b8')}}">${{(sd.bina_yasi_duzeltme||0)>0?'+':''}}${{sd.bina_yasi_duzeltme||0}}</div><div class="sb-l">Yaş Etki</div></div>
               <div class="sb"><div class="sb-v" style="color:${{(sd.yakinlik_bonusu||0)>0?'#7dd3fc':'#94a3b8'}}">${{(sd.yakinlik_bonusu||0)>0?'+':''}}${{sd.yakinlik_bonusu||0}}</div><div class="sb-l">Yakınlık</div></div>
               <div class="sb"><div class="sb-v" style="color:${{(sd.deprem_risk_cezasi||0)<0?'#f87171':'#4ade80'}}">${{sd.deprem_risk_cezasi||0}}</div><div class="sb-l">Deprem</div></div>
+              ${{(sd.kiracili_cezasi||0)<0 ? `<div class="sb"><div class="sb-v" style="color:#fbbf24">${{sd.kiracili_cezasi}}</div><div class="sb-l">Kiracı</div></div>` : ''}}
             </div>
 
             ${{warnHtml}}
@@ -2318,15 +2562,15 @@ def write_dashboard_html(
     `).join('');
 
     fIl.addEventListener('change', () => {{ updateDistrictDropdown(); render(); }});
-    ['fIlce','fOda','fMaxFiyat','fMinPuan','fSort','fSearch','tOnlyToday','tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75']
+    ['fIlce','fOda','fMaxFiyat','fMinPuan','fSort','fSearch','tOnlyToday','tOnly24h','tOnlyVacant','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75']
       .forEach(id => document.getElementById(id).addEventListener('input', render));
     document.getElementById('btnReset').addEventListener('click', () => {{
       fIl.value = ''; updateDistrictDropdown(); fIlce.value = ''; fOda.value = '';
-      document.getElementById('fMaxFiyat').value = DATA.config_max_budget;
+      document.getElementById('fMaxFiyat').value = DATA.config_ui_max_budget || DATA.config_max_budget;
       document.getElementById('fMinPuan').value = 0;
       document.getElementById('fSort').value = 'puan_desc';
       document.getElementById('fSearch').value = '';
-      ['tOnlyToday','tOnly24h','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75'].forEach(id => document.getElementById(id).checked = false);
+      ['tOnlyToday','tOnly24h','tOnlyVacant','tHideHighQuake','tPrioBudget','tHideSuspicious','tOnlyKatMulkiyet','tOnly75'].forEach(id => document.getElementById(id).checked = false);
       render();
     }});
 
@@ -2394,7 +2638,7 @@ def main() -> None:
             item["eleme_nedenleri"] = reasons
             eliminated.append(item)
         else:
-            rent_info = find_comparable_rent(item, rents)
+            rent_info = find_comparable_rent(item, rents, cfg=cfg)
             scored_item = score_listing(item, rent_info, cfg, city_priority)
             survivors.append(scored_item)
 
@@ -2457,7 +2701,8 @@ def main() -> None:
         )
 
     has_changes = (yeni_sayisi > 0) or (fiyat_dusen_sayisi > 0)
-    # Panoyu her zaman temiz ve güncel son_kontrol_zamani + son 24s şeridiyle güncelle
+    last_log_entry = (log_data.get("loglar") or [{}])[-1]
+    # Panoyu ve elenenler.csv'yi her zaman güncel durumla yaz
     write_dashboard_html(
         survivors,
         eliminated,
@@ -2467,11 +2712,12 @@ def main() -> None:
         now_str,
         last_change_str,
         log_data.get("son_portal_durumlari", {}),
+        last_scan_summary=last_log_entry,
     )
+    write_eliminated_csv(eliminated)
 
     # Delta modunda değişiklik yoksa mevcut özet/CSV'yi bozmadan bırak (yoksa oluştur)
     if (not args.delta) or has_changes or (not MD_PATH.exists()) or (not CSV_PATH.exists()):
-        write_eliminated_csv(eliminated)
         write_opportunities_csv(survivors)
         write_daily_summary_md(survivors, eliminated, len(raw_listings), len(deduped), cfg, now_str)
 

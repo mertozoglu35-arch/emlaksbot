@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       max_pages:
-        description: 'İl başına taranacak en fazla liste sayfası (varsayılan: 2)'
+        description: 'İl başına taranacak en fazla liste sayfası (varsayılan: 3)'
         required: false
-        default: '2'
+        default: '3'
       dry_run:
         description: 'Sadece test çalıştırması yap (commit ve bildirim yapma)'
         required: false

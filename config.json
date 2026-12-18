@@ -3,6 +3,8 @@
     "max_fiyat_tl": 2250000,
     "hedef_max_fiyat_tl": 2000000,
     "oncelikli_max_fiyat_tl": 1500000,
+    "istanbul_hedef_max_fiyat_tl": 2250000,
+    "istanbul_max_fiyat_tl": 2500000,
     "supheli_dusuk_m2_orani": 0.65
   },
   "bolgeler": {
@@ -40,6 +42,25 @@
         "Germencik",
         "Söke",
         "Kuşadası"
+      ]
+    },
+    "oncelik_4": {
+      "İstanbul": [
+        "Güngören",
+        "Bahçelievler",
+        "Küçükçekmece",
+        "Bağcılar",
+        "Avcılar",
+        "Gaziosmanpaşa",
+        "Beylikdüzü",
+        "Başakşehir",
+        "Esenler",
+        "Sultangazi",
+        "Pendik",
+        "Tuzla",
+        "Sancaktepe",
+        "Kartal",
+        "Çekmeköy"
       ]
     }
   },
@@ -280,7 +301,148 @@
       "varsayilan_1y_prim_yuzde": 31.0,
       "potansiyel_seviye": "Yüksek Potansiyel",
       "katalizor": "Turizm, yıl boyu yerleşim göçü ve yüksek sermaye koruma gücü"
+    },
+    "İstanbul/Güngören": {
+      "varsayilan_1y_prim_yuzde": 34.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~10 yıl amortisman · Tramvay/Metrobüs aksı, tekstil/ticaret istihdamı",
+      "hedef_amortisman_yil": 10.0,
+      "ref_m2_tl": 44000,
+      "ref_kira_2_1_tl": 26000
+    },
+    "İstanbul/Bahçelievler": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~10 yıl amortisman · Metro/Metrobüs merkezi ulaşım ve yoğun kiralama hızı",
+      "hedef_amortisman_yil": 10.0,
+      "ref_m2_tl": 48000,
+      "ref_kira_2_1_tl": 28000
+    },
+    "İstanbul/Küçükçekmece": {
+      "varsayilan_1y_prim_yuzde": 35.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~10 yıl amortisman · Marmaray, Metrobüs, Basın Ekspres ve üniversite talebi",
+      "hedef_amortisman_yil": 10.0,
+      "ref_m2_tl": 46000,
+      "ref_kira_2_1_tl": 27000
+    },
+    "İstanbul/Bağcılar": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~11 yıl amortisman · M1/M3/M7 metro kesişimi ve Basın Ekspres iş aksı",
+      "hedef_amortisman_yil": 11.0,
+      "ref_m2_tl": 42000,
+      "ref_kira_2_1_tl": 24500
+    },
+    "İstanbul/Avcılar": {
+      "varsayilan_1y_prim_yuzde": 31.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~12 yıl amortisman · Metrobüs, İÜ-Cerrahpaşa kampüsü ve sahil aksı",
+      "hedef_amortisman_yil": 12.0,
+      "ref_m2_tl": 43000,
+      "ref_kira_2_1_tl": 24000
+    },
+    "İstanbul/Gaziosmanpaşa": {
+      "varsayilan_1y_prim_yuzde": 32.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~12 yıl amortisman · M7/T4 raylı sistem ve kentsel dönüşüm yenilemesi",
+      "hedef_amortisman_yil": 12.0,
+      "ref_m2_tl": 42000,
+      "ref_kira_2_1_tl": 24000
+    },
+    "İstanbul/Beylikdüzü": {
+      "varsayilan_1y_prim_yuzde": 32.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~12 yıl amortisman · Metrobüs, modern planlı siteler ve yüksek kiracı kalitesi",
+      "hedef_amortisman_yil": 12.0,
+      "ref_m2_tl": 44000,
+      "ref_kira_2_1_tl": 25000
+    },
+    "İstanbul/Başakşehir": {
+      "varsayilan_1y_prim_yuzde": 34.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~12.5 yıl amortisman · M3 metro, Çam ve Sakura Şehir Hastanesi ve İkitelli OSB",
+      "hedef_amortisman_yil": 12.5,
+      "ref_m2_tl": 50000,
+      "ref_kira_2_1_tl": 27000
+    },
+    "İstanbul/Esenler": {
+      "varsayilan_1y_prim_yuzde": 31.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Endeksa Kas 2026 ~11.5 yıl amortisman · M1 metro, YTÜ Davutpaşa yakını ve kentsel dönüşüm",
+      "hedef_amortisman_yil": 11.5,
+      "ref_m2_tl": 40000,
+      "ref_kira_2_1_tl": 23000
+    },
+    "İstanbul/Sultangazi": {
+      "varsayilan_1y_prim_yuzde": 30.0,
+      "potansiyel_seviye": "Dengeli",
+      "katalizor": "Endeksa Kas 2026 ~12 yıl amortisman · T4 tramvay, kuzey otoyol bağlantısı ve sağlam zemin",
+      "hedef_amortisman_yil": 12.0,
+      "ref_m2_tl": 38000,
+      "ref_kira_2_1_tl": 22000
+    },
+    "İstanbul/Pendik": {
+      "varsayilan_1y_prim_yuzde": 34.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~13 yıl amortisman · M4 metro, Sabiha Gökçen, Teknopark ve Marmaray aksı",
+      "hedef_amortisman_yil": 13.0,
+      "ref_m2_tl": 46000,
+      "ref_kira_2_1_tl": 25000
+    },
+    "İstanbul/Tuzla": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~13 yıl amortisman · İDOSB/TOSB sanayi istihdamı, Marmaray ve üniversiteler",
+      "hedef_amortisman_yil": 13.0,
+      "ref_m2_tl": 45000,
+      "ref_kira_2_1_tl": 24500
+    },
+    "İstanbul/Sancaktepe": {
+      "varsayilan_1y_prim_yuzde": 35.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~13.5 yıl amortisman · M5 metro uzatması, Şehir Hastanesi ve genç yapı stoğu",
+      "hedef_amortisman_yil": 13.5,
+      "ref_m2_tl": 44000,
+      "ref_kira_2_1_tl": 24000
+    },
+    "İstanbul/Kartal": {
+      "varsayilan_1y_prim_yuzde": 33.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~13.5 yıl amortisman · M4 metro, Marmaray, Adliye ve kentsel dönüşüm aksı",
+      "hedef_amortisman_yil": 13.5,
+      "ref_m2_tl": 52000,
+      "ref_kira_2_1_tl": 27000
+    },
+    "İstanbul/Çekmeköy": {
+      "varsayilan_1y_prim_yuzde": 34.0,
+      "potansiyel_seviye": "Yüksek Potansiyel",
+      "katalizor": "Endeksa Kas 2026 ~14 yıl amortisman · M5 metro, sağlam zemin, temiz aile kiracı profili",
+      "hedef_amortisman_yil": 14.0,
+      "ref_m2_tl": 48000,
+      "ref_kira_2_1_tl": 25500
     }
+  },
+  "istanbul_kalkan_kurallari": {
+    "yasakli_ilceler": ["Esenyurt"],
+    "izinli_tapu_durumlari": ["Kat Mülkiyeti", "Kat Mülkiyetli"],
+    "max_bina_yasi": 25,
+    "yasakli_kelimeler": [
+      "peşinat",
+      "senet",
+      "firma içi taksit",
+      "aynı gün kredi",
+      "ofis tapulu",
+      "home office",
+      "ticari tapu",
+      "ters dubleks",
+      "giriş altı",
+      "kot -1",
+      "kot -2",
+      "bodrum"
+    ],
+    "genc_bina_yem_max_yas": 5,
+    "genc_bina_yem_iskonto_esigi": 0.45
   },
   "deprem_risk_ayarlari": {
     "dusuk_risk_max_yas": 10,
@@ -312,17 +474,32 @@
       "Aydın/İncirliova": 0.530,
       "Aydın/Germencik": 0.543,
       "Aydın/Söke": 0.510,
-      "Aydın/Kuşadası": 0.490
+      "Aydın/Kuşadası": 0.490,
+      "İstanbul/Güngören": 0.440,
+      "İstanbul/Bahçelievler": 0.460,
+      "İstanbul/Küçükçekmece": 0.480,
+      "İstanbul/Bağcılar": 0.420,
+      "İstanbul/Avcılar": 0.520,
+      "İstanbul/Gaziosmanpaşa": 0.350,
+      "İstanbul/Beylikdüzü": 0.490,
+      "İstanbul/Başakşehir": 0.360,
+      "İstanbul/Esenler": 0.390,
+      "İstanbul/Sultangazi": 0.320,
+      "İstanbul/Pendik": 0.430,
+      "İstanbul/Tuzla": 0.460,
+      "İstanbul/Sancaktepe": 0.340,
+      "İstanbul/Kartal": 0.440,
+      "İstanbul/Çekmeköy": 0.310
     }
   },
   "otomasyon": {
-    "ad": "İzmir-Manisa Fırsat Avcısı (30 Dk | 08:00-23:00)",
+    "ad": "İzmir-Ege-İstanbul Fırsat Avcısı (30 Dk | 08:00-23:00)",
     "min_bildirim_puani": 75,
     "mod": "30dk_delta",
     "cron": "13,43 5-20 * * *",
     "calisma_saatleri": "08:00-23:00",
     "siralama": "en_yeni",
-    "max_liste_sayfa": 2,
+    "max_liste_sayfa": 3,
     "istek_arasi_bekleme_sn": 3,
     "windows_bildirim_aktif": true,
     "portallar": ["sahibinden", "emlakjet", "hepsiemlak"],
