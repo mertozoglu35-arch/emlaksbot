@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20221858",
+    "baslik": "İnönü Mah Maslak Çeşme Cad Yakını 2+1 Kupon Daire",
+    "fiyat_tl": 1999999,
+    "il": "İstanbul",
+    "ilce": "Küçükçekmece",
+    "mahalle": "İnönü",
+    "oda_sayisi": "2+1",
+    "brut_m2": 95,
+    "net_m2": 85,
+    "bulundugu_kat": "6.Kat",
+    "kat_sayisi": 6,
+    "bina_yasi": "26-30",
+    "isitma": "Doğalgaz Sobalı",
+    "tapu_durumu": "Hisseli Tapu",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "19 Aralık 2026",
+    "aciklama": "ROYAL GAYRIMENKUL DAİREMİZ 85m2 KULLANIŞLI BİR DAİREDİR KENTSEL KESİNLİKLE YOKTUR ZİRA BİNANIN DIŞ CEPHESİ TADİLAT YAPTIRILIYOR ÇATI KATINDA KENDİNE AİT KULLANIM ALANI VARDIR METROBÜSE,OKULLAR, AVM'LER, MARKETLER VE HASTANELER ÇOK YAKINDIR. DAİRE 2+1 MUHTEŞEM LOKASYON DAİRE FERAH VE AYDINLIKTIR BANKA VE KREDİ İŞLEMLERİNİZ İÇİN UYGUN FAİZ ORANLARIYLA VE HIZLI BİR ŞEKİLDE SONUÇLANDIRILIP UZMAN EKİBİMİZ TARAFINDAN TAKİBİ SAĞLANMAKTADIR. TAPU KADASTRO VE BELEDİYE İŞLEMLERİNİZ DAİRE TESLİM EDİLENE KADAR İŞLEM VE TAKİBİ TARAFIMIZCA SAĞLANACAKTIR. SORUMLU GAYRIMENKUL DANIŞMANI EMRE BARIŞ Ara DİĞER İLANLARIMIZ VE FİRMAMIZ HAKKINDA BİLGİ İÇİN:",
+    "url": "https://www.emlakjet.com/ilan/inonu-mah-maslak-cesme-cad-yakini-21-kupon-daire-20221858",
+    "ofis_adi": "Royal Emlak Gayrimenkul",
+    "deprem_pga": 0.375,
+    "endeksa_1y_prim_yuzde": 34.0,
+    "mahalle_m2_ort_tl": 62550,
+    "ilce_m2_ort_tl": 66699,
+    "bolge_iskonto_yuzde": 66.0,
+    "ofis_kimligi": "ofis:royal emlak gayrimenkul"
+  }
+]
