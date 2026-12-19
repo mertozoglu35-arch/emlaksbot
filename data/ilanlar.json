@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-19T21:14:57",
-  "son_kontrol_zamani": "2026-12-19T21:14:57",
+  "son_guncelleme": "2026-12-19T21:45:52",
+  "son_kontrol_zamani": "2026-12-19T21:45:52",
   "son_degisiklik_zamani": "2026-12-19T21:14:57",
   "toplam_taranan_detay": 302,
   "tekillestirilen_toplam": 272,
@@ -5998,11 +5998,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%12.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-19T21:14:57",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-19T21:14:57",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
