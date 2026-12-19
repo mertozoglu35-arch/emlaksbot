@@ -1,35 +1,20 @@
 {
-  "son_kontrol_zamani": "2026-12-19T22:44:48",
+  "son_kontrol_zamani": "2026-12-19T22:51:45",
   "son_portal_durumlari": {
     "sahibinden": {
       "durum": "cloud_skipped",
-      "tarih": "2026-12-19T22:44:48"
+      "tarih": "2026-12-19T22:51:45"
     },
     "emlakjet": {
       "durum": "ok",
-      "tarih": "2026-12-19T22:44:48"
+      "tarih": "2026-12-19T22:51:45"
     },
     "hepsiemlak": {
       "durum": "cloudflare_skipped",
-      "tarih": "2026-12-19T22:44:48"
+      "tarih": "2026-12-19T22:51:45"
     }
   },
   "loglar": [
-    {
-      "tarih": "2026-12-14T09:14:33",
-      "mod": "30dk_delta",
-      "portal_durumlari": {
-        "sahibinden": "cloud_skipped",
-        "emlakjet": "ok",
-        "hepsiemlak": "cloudflare_skipped"
-      },
-      "taranan_liste_sayisi": 180,
-      "detay_acilan_sayisi": 0,
-      "yeni_ilan": 0,
-      "fiyat_dusen": 0,
-      "alarm_sayisi": 0,
-      "not": "Bağımsız Playwright tarayıcı (cloud modu)"
-    },
     {
       "tarih": "2026-12-14T09:44:46",
       "mod": "30dk_delta",
@@ -3002,6 +2987,21 @@
     },
     {
       "tarih": "2026-12-19T22:44:48",
+      "mod": "30dk_delta",
+      "portal_durumlari": {
+        "sahibinden": "cloud_skipped",
+        "emlakjet": "ok",
+        "hepsiemlak": "cloudflare_skipped"
+      },
+      "taranan_liste_sayisi": 360,
+      "detay_acilan_sayisi": 0,
+      "yeni_ilan": 0,
+      "fiyat_dusen": 0,
+      "alarm_sayisi": 0,
+      "not": "Playwright (cloud modu) · emlakjet:ok(kart=360,yeni=0,atlanan=163) | hepsiemlak:cloudflare_skipped(kart=0,yeni=0,atlanan=0)"
+    },
+    {
+      "tarih": "2026-12-19T22:51:45",
       "mod": "30dk_delta",
       "portal_durumlari": {
         "sahibinden": "cloud_skipped",
