@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20222030",
+    "baslik": "Şehitler Mah Satılık D.gazlı Daire",
+    "fiyat_tl": 2250000,
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Şehitler",
+    "oda_sayisi": "2+1",
+    "brut_m2": 85,
+    "net_m2": 80,
+    "bulundugu_kat": "4.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "21-25",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "19 Aralık 2026",
+    "aciklama": "SATILIK DAİRE Turgutlu Şehitler Mahallesi Merkezi Konumda Fırsat Daire 80 Metrekare oturma alanı 2+1 / 4.Kat Son Kat Doğalgazlı Ev içi kiler mevcut 2 balkonlu, balkonun bir tanesi pimapen ile kapalı Teknoloji Fakültesi yakını DÜNDARLAR EMLAK GAYRİMENKUL TC YETKİ NO: 4501173 EİDS ONAYLI:97523454 TURGUTLU/MANİSA İLETİŞİM: Ara Ara",
+    "url": "https://www.emlakjet.com/ilan/sehitler-mah-satilik-d-gazli-daire-20222030",
+    "ofis_adi": "Dündarlar Emlak",
+    "deprem_pga": 0.441,
+    "endeksa_1y_prim_yuzde": 31.0,
+    "mahalle_m2_ort_tl": 31793,
+    "ilce_m2_ort_tl": 33569,
+    "bolge_iskonto_yuzde": 17.0,
+    "ofis_kimligi": "ofis:dundarlar emlak"
+  }
+]
