@@ -1,11 +1,11 @@
 {
-  "son_guncelleme": "2026-12-19T11:15:05",
-  "son_kontrol_zamani": "2026-12-19T11:15:05",
+  "son_guncelleme": "2026-12-19T11:45:09",
+  "son_kontrol_zamani": "2026-12-19T11:45:09",
   "son_degisiklik_zamani": "2026-12-18T11:18:42",
-  "toplam_taranan_detay": 293,
-  "tekillestirilen_toplam": 263,
+  "toplam_taranan_detay": 294,
+  "tekillestirilen_toplam": 264,
   "uygun_ilan_sayisi": 83,
-  "elenen_ilan_sayisi": 180,
+  "elenen_ilan_sayisi": 181,
   "emsal_kiralar": [
     {
       "il": "İzmir",
@@ -2597,7 +2597,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -2975,7 +2975,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -3224,13 +3224,13 @@
       ],
       "uyarilar": [],
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "fiyat_degisimi_tl": -150000,
+      "fiyat_degisimi_tl": 0,
       "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 6.7,
-      "onceki_fiyat_tl": 2250000,
+      "fiyat_degisimi_yuzde": 0.0,
+      "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": "2026-12-18T11:18:42",
       "son_24_saatte_yeni": false,
-      "son_24_saatte_fiyat_dustu": true
+      "son_24_saatte_fiyat_dustu": false
     },
     {
       "portal": "emlakjet",
@@ -5751,7 +5751,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -6258,7 +6258,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -8052,7 +8052,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -9718,7 +9718,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -10232,7 +10232,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -11126,7 +11126,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
@@ -11772,7 +11772,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     }
   ]
