@@ -80,3 +80,7 @@
 ## [18.12.2026 11:18] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden · İstanbul]** BEYLİKDÜZÜ'NDE METROBÜSE 3 DK, SİTE İÇERİSİNDE SIFIR EŞYALI 1+1 — Fiyat ilanda · 1+1 | [İlana Git](http://www.sahibinden.com/ilan/emlak-konut-satilik-beylikduzu-nde-metrobuse-3-dk-site-icerisinde-sifir-esyali-1-plus1-1345808674/detay)
+
+## [19.12.2026 09:45] — E-posta Bildirim Köprüsü (1 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** YIL SONU FIRSATI! 2+1 DUBLEKS LÜKS EŞYALI UYGUN FİYATLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](http://www.sahibinden.com/ilan/emlak-konut-satilik-yil-sonu-firsati-2-plus1-dubleks-luks-esyali-uygun-fiyatli-daire-1355881031/detay)
