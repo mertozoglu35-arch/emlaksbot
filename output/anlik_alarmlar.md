@@ -84,3 +84,7 @@
 ## [19.12.2026 09:45] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden]** YIL SONU FIRSATI! 2+1 DUBLEKS LÜKS EŞYALI UYGUN FİYATLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](http://www.sahibinden.com/ilan/emlak-konut-satilik-yil-sonu-firsati-2-plus1-dubleks-luks-esyali-uygun-fiyatli-daire-1355881031/detay)
+
+## [19.12.2026 10:45] — E-posta Bildirim Köprüsü (1 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** İSABEYLİ 2+1 SATILIK TERASLI DUBLEKS DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-isabeyli-2-plus1-satilik-terasli-dubleks-daire-1357393050/detay)
