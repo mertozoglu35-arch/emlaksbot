@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "19748315",
+    "baslik": "Buca Adatepedekı 2+1 Geniş Dublex Fırsat Satılık !!!",
+    "fiyat_tl": 2210000,
+    "il": "İzmir",
+    "ilce": "Buca",
+    "mahalle": "Adatepe",
+    "oda_sayisi": "2+1",
+    "brut_m2": 95,
+    "net_m2": 90,
+    "bulundugu_kat": "1.Kat",
+    "kat_sayisi": 2,
+    "bina_yasi": "2",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "17 Ekim 2026",
+    "aciklama": "İlan hakkında detaylı bilgi için lütfen arayın.",
+    "url": "https://www.emlakjet.com/ilan/buca-adatepedeki-21-genis-dublex-firsat-satilik-19748315",
+    "ofis_adi": "Çağan Emlak",
+    "deprem_pga": 0.446,
+    "endeksa_1y_prim_yuzde": 18.0,
+    "mahalle_m2_ort_tl": 52238,
+    "ilce_m2_ort_tl": 48132,
+    "bolge_iskonto_yuzde": 55.0,
+    "ofis_kimligi": "ofis:cagan emlak"
+  }
+]
