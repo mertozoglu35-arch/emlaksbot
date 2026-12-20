@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20224453",
+    "baslik": "Mevlana Mah Veyselkarani Cd Komşu 3+1 Bahçe Katı",
+    "fiyat_tl": 2250000,
+    "il": "İstanbul",
+    "ilce": "Sancaktepe",
+    "mahalle": "Mevlana",
+    "oda_sayisi": "3+1",
+    "brut_m2": 95,
+    "net_m2": 85,
+    "bulundugu_kat": "Düz Giriş (Zemin)",
+    "kat_sayisi": 4,
+    "bina_yasi": "21-25",
+    "isitma": "Sobalı",
+    "tapu_durumu": "Hisseli Tapu",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "20 Aralık 2026",
+    "aciklama": "Sancaktepe Mevlana mah Veyselkarani CD 2 bina 1 dakka yürüme 3+1 Bahçekatı Geniş daire Toplamda 370m2 Hise payı 50m2 Pazarlık payı var Daire içinde kiracı duruyor satıldığı taktirde çıkacak",
+    "url": "https://www.emlakjet.com/ilan/mevlana-mah-veyselkarani-cd-komsu-31-bahce-kati-20224453",
+    "ofis_adi": "Doğan yapı gayrimenkul",
+    "deprem_pga": 0.302,
+    "endeksa_1y_prim_yuzde": 27.0,
+    "mahalle_m2_ort_tl": 53512,
+    "ilce_m2_ort_tl": 62415,
+    "bolge_iskonto_yuzde": 56.0,
+    "ofis_kimligi": "ofis:dogan yapi gayrimenkul"
+  }
+]
