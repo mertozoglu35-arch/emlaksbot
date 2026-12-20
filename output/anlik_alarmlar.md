@@ -100,3 +100,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** manisa salihlide 100 m2 2+1 satılık daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-manisa-salihlide-100-m2-2-plus1-satilik-daire-1357542893/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** CUMA MAHALLESİNDE SAHİBİNDEN EŞYALI 2+1 AYRI MUTFAKLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-cuma-mahallesinde-sahibinden-esyali-2-plus1-ayri-mutfakli-daire-1357073197/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** Halk Bankası'ndan Aydın Efeler Satılık Konut — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-halk-bankasi-ndan-aydin-efeler-satilik-konut-1357476358/detay)
+
+## [20.12.2026 21:15] — 1 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] Manisa/Turgutlu (İstasyonaltı)** — **1,530,000 TL** | **Puan: 76.8/100** | 2+1, 80 m² net, Kat İrtifakı | Emsal Kira: ~21,000 TL (6.1 yıl) | [İlana Git](https://www.emlakjet.com/ilan/istasyonalti-mah-toki-evlerinde-satilik-zemin-daire-20224956)

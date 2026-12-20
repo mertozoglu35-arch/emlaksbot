@@ -1,0 +1,14 @@
+[
+  {
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 20750,
+    "max_kira_tl": 35000,
+    "ornek_sayisi": 20,
+    "kaynak": "emlakjet",
+    "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
+  }
+]
