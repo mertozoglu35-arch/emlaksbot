@@ -88,3 +88,7 @@
 ## [19.12.2026 10:45] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden]** İSABEYLİ 2+1 SATILIK TERASLI DUBLEKS DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-isabeyli-2-plus1-satilik-terasli-dubleks-daire-1357393050/detay)
+
+## [20.12.2026 09:44] — E-posta Bildirim Köprüsü (1 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** 2020 BMW 118i F40 M SPORT SUNROOF YETKİLİ SERVİS BAKIMLI — Fiyat ilanda | [İlana Git](http://www.sahibinden.com/ilan/vasita-otomobil-bmw-2020-bmw-118i-f40-m-sport-sunroof-yetkili-servis-bakimli-1352887820/detay)
