@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20197259",
+    "baslik": "Sahibinden Acil Satılık",
+    "fiyat_tl": 2000000,
+    "il": "İzmir",
+    "ilce": "Menemen",
+    "mahalle": "Gazi Mustafa Kemal",
+    "oda_sayisi": "1+1",
+    "brut_m2": 65,
+    "net_m2": 50,
+    "bulundugu_kat": "3.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "6-10",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyalı",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "20 Aralık 2026",
+    "aciklama": "Acil satılık 1+1 satılık daire Menemen seyrek konum temsili",
+    "url": "https://www.emlakjet.com/ilan/acil-satilik-20197259",
+    "ofis_adi": "Deniz mine",
+    "deprem_pga": 0.397,
+    "endeksa_1y_prim_yuzde": 15.0,
+    "mahalle_m2_ort_tl": 51336,
+    "ilce_m2_ort_tl": 50044,
+    "bolge_iskonto_yuzde": 40.0,
+    "ofis_kimligi": "ofis:deniz mine"
+  }
+]
