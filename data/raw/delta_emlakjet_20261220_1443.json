@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20224132",
+    "baslik": "Satılık Daire Pendik Esenyalı Fatih Mahallesi",
+    "fiyat_tl": 1750000,
+    "il": "İstanbul",
+    "ilce": "Pendik",
+    "mahalle": "Esenyalı",
+    "oda_sayisi": "2+1",
+    "brut_m2": 100,
+    "net_m2": 85,
+    "bulundugu_kat": "Düz Giriş (Zemin)",
+    "kat_sayisi": 4,
+    "bina_yasi": "21-25",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Arsa Tapulu",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "20 Aralık 2026",
+    "aciklama": "PENDİK ESENYALI FATİH YESEVİ MAH SATILIK DAİRE DAİREMİZ ESENYALI FATİH MAHALLESİNDE HÜRİYET CADDESİNE 500 MT MESAFEDEDİR. DAİREMİZ DÜZ GİRİŞ 2+1 BALKONLU ve KİLERİ DOĞALGAZ KOMBİLİ VAR RESİMLERDE GÖRÜLDÜGÜ GİBİ OLDUKÇA FERAH ve KULLANIŞLIDIR MEVLANA CAMİSİ ve AİLE HEKİMLİGİNE 650 MT MESAFEDEDİR BİNAMIZ DEPREM SONRASI 2001 YILINDA YAPILMIŞTIR 4 DAİRE ÜZERİ 6 KATLI ( DAİREMİZ ARSA TAPULU ve ARSA PAYI 8 TM DİR KREDİYE UYGUN DEGİLDİR ) KONUM OLARAK ÇOK GÜZEL SEMT PAZARI POLİS KARAKOLU MİLLİ EYTİM OKULU YÜRÜME MESAFEDEDİR. ULAŞIM SORUNU YOKTUR. TEK ARAÇLA MARMAY ve METROYA ARAÇLA ORTALAMA BEŞ İLE ON DAKİKA MESAFEDEDİR. KARTAL PENDİK ve TUZLAYA AYDINLI, ORHANLI, ORGANİZE DERİ SANAYI ARASI ÇALIŞAN İETT, ve MÜNİBÜS, TOPLU TAŞIMALARIN KULANDIĞI HÜRİYET CADDESİNE ORTALAMA 500 MT MESAFEDEDİR. ESENYALI POLİS KARAKOLU AİLE HEKİMLİGİNE ORTALAMA 1 KM MESAFEDEDİR. E 5 e TERSANELERE 5. KM, MESAFEDEDİR. OFİSİMİZİN,DIR ESENYALI DÖRTYOL, DOMİNOS PİZZANIN YANINDADIR",
+    "url": "https://www.emlakjet.com/ilan/satilik-daire-pendik-esenyali-fatih-mahallesi-20224132",
+    "ofis_adi": "Meis İnşaat Emlak",
+    "deprem_pga": 0.472,
+    "endeksa_1y_prim_yuzde": 46.0,
+    "mahalle_m2_ort_tl": 44228,
+    "ilce_m2_ort_tl": 73797,
+    "bolge_iskonto_yuzde": 60.0,
+    "ofis_kimligi": "ofis:meis insaat emlak"
+  }
+]
