@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-20T21:15:23",
-  "son_kontrol_zamani": "2026-12-20T21:15:23",
+  "son_guncelleme": "2026-12-20T21:45:10",
+  "son_kontrol_zamani": "2026-12-20T21:45:10",
   "son_degisiklik_zamani": "2026-12-20T21:15:23",
   "toplam_taranan_detay": 311,
   "tekillestirilen_toplam": 279,
@@ -754,6 +754,18 @@
     {
       "il": "Manisa",
       "ilce": "Turgutlu",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 20750,
+      "max_kira_tl": 35000,
+      "ornek_sayisi": 20,
+      "kaynak": "emlakjet",
+      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
       "oda_tipi": "2+1",
       "min_kira_tl": 13000,
@@ -1194,18 +1206,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Turgutlu",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 20750,
-      "max_kira_tl": 35000,
-      "ornek_sayisi": 20,
-      "kaynak": "emlakjet",
-      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
     }
   ],
   "ilanlar": [
@@ -2356,11 +2356,11 @@
         "Kiracılı daire (-5 puan): Açıklamada tahliye taahhütnamesi / boş teslim ibaresi yok; mevcut kira ve tahliye şartları sorulmalı."
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-20T21:15:23",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-20T21:15:23",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
