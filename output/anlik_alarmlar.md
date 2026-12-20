@@ -92,3 +92,11 @@
 ## [20.12.2026 09:44] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden]** 2020 BMW 118i F40 M SPORT SUNROOF YETKİLİ SERVİS BAKIMLI — Fiyat ilanda | [İlana Git](http://www.sahibinden.com/ilan/vasita-otomobil-bmw-2020-bmw-118i-f40-m-sport-sunroof-yetkili-servis-bakimli-1352887820/detay)
+
+## [20.12.2026 10:45] — E-posta Bildirim Köprüsü (5 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** SÜLEYMAN DEMİREL MAHALLESİNDE 1+1 SATILIK DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-suleyman-demirel-mahallesinde-1-plus1-satilik-daire-1357533336/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ŞEHİTLER MAH SATILIK D.GAZLI DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sehitler-mah-satilik-d.gazli-daire-1357561565/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** manisa salihlide 100 m2 2+1 satılık daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-manisa-salihlide-100-m2-2-plus1-satilik-daire-1357542893/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** CUMA MAHALLESİNDE SAHİBİNDEN EŞYALI 2+1 AYRI MUTFAKLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-cuma-mahallesinde-sahibinden-esyali-2-plus1-ayri-mutfakli-daire-1357073197/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Halk Bankası'ndan Aydın Efeler Satılık Konut — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-halk-bankasi-ndan-aydin-efeler-satilik-konut-1357476358/detay)
