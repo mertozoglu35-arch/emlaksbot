@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20026809",
+    "baslik": "Acil Satılık 2+1 Geniş Daire | Karabağlar İhsan Alyanak Mahallesi",
+    "fiyat_tl": 2100000,
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "İhsan Alyanak",
+    "oda_sayisi": "2+1",
+    "brut_m2": 110,
+    "net_m2": 100,
+    "bulundugu_kat": "2.Kat",
+    "kat_sayisi": 3,
+    "bina_yasi": "21-25",
+    "isitma": "Klimalı",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyalı",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "21 Aralık 2026",
+    "aciklama": "KARABAĞLAR İHSAN ALYANAK MAHALLESİ’NDE SATILIK GENİŞ 2+1 DAİRE Karabağlar Peker Mahallesi’nde bulunan geniş ve kullanışlı 2+1 dairemiz yeni sahibini bekliyor! Pazarlığa açıktır. Ciddi alıcıların ileteceği makul teklifler değerlendirilecektir. Daire özellikleri: Geniş ve ferah yaşam alanı Klimalı Çift balkonlu Çift tuvaletli Kendine ait kömürlük Kullanışlı oda planı İster kendiniz ve aileniz için oturum amaçlı, ister yatırım için değerlendirebileceğiniz güzel bir fırsat! Daireyi yerinde görmek ve detaylı bilgi almak için bizimle iletişime geçebilirsiniz. Dağtekin Emlak & Yapı Gayrimenkul",
+    "url": "https://www.emlakjet.com/ilan/acil-satilik-21-genis-daire-karabaglar-ihsan-alyanak-mahallesi-20026809",
+    "ofis_adi": "DAĞTEKİN EMLAK YAPI GAYRİMNEKUL",
+    "deprem_pga": 0.446,
+    "endeksa_1y_prim_yuzde": null,
+    "mahalle_m2_ort_tl": null,
+    "ilce_m2_ort_tl": null,
+    "bolge_iskonto_yuzde": null,
+    "ofis_kimligi": "ofis:dagtekin emlak yapi gayrimnekul"
+  }
+]
