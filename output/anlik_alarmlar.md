@@ -104,3 +104,7 @@
 ## [20.12.2026 21:15] — 1 Yeni Alarm Yakalandı
 
 - **[YENİ İLAN] Manisa/Turgutlu (İstasyonaltı)** — **1,530,000 TL** | **Puan: 76.8/100** | 2+1, 80 m² net, Kat İrtifakı | Emsal Kira: ~21,000 TL (6.1 yıl) | [İlana Git](https://www.emlakjet.com/ilan/istasyonalti-mah-toki-evlerinde-satilik-zemin-daire-20224956)
+
+## [21.12.2026 10:45] — E-posta Bildirim Köprüsü (1 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** İSTASYONALTI MAH TOKİ EVLERİNDE SATILIK ZEMİN DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-istasyonalti-mah-toki-evlerinde-satilik-zemin-daire-1357695078/detay)
