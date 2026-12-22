@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20231950",
+    "baslik": "Türkmen Emlak'tan Gazi Mah.satılık 1+1 Düz Giriş Daire",
+    "fiyat_tl": 1850000,
+    "il": "İstanbul",
+    "ilce": "Sultangazi",
+    "mahalle": "Gazi",
+    "oda_sayisi": "1+1",
+    "brut_m2": 65,
+    "net_m2": 60,
+    "bulundugu_kat": "Düz Giriş (Zemin)",
+    "kat_sayisi": 5,
+    "bina_yasi": "26-30",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Arsa Tapulu",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "22 Aralık 2026",
+    "aciklama": "TÜRKMEN EMLAK' TAN SATILIK GAZİ MAHALLESİN'DE MERKEZİ KONUMDA BULUNAN DAİREMİZ KREDİYE UYGUN DEĞİLDİR 1+1 • LAMİNAT PARKE • • PVC DOĞRAMA • • TEMİZ KULLANIŞLI • ANA CADDE,TOPLU TAŞIMAYA, MARKET,OKUL,HASTANE, SOSYAL ALANLARA YAKINDIR OFİS : GAZİ MAH.1414 SK NO:4 SULTANGAZI / iSTANBUL DİĞER İLANLARIMIZ",
+    "url": "https://www.emlakjet.com/ilan/turkmen-emlak-tan-gazi-mah-satilik-11-duz-giris-daire-20231950",
+    "ofis_adi": "TÜRKMEN İNŞAAT EMLAK",
+    "deprem_pga": 0.287,
+    "endeksa_1y_prim_yuzde": 47.0,
+    "mahalle_m2_ort_tl": 50199,
+    "ilce_m2_ort_tl": 51564,
+    "bolge_iskonto_yuzde": 43.0,
+    "ofis_kimligi": "ofis:turkmen insaat emlak"
+  }
+]
