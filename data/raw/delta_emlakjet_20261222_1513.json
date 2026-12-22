@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20024202",
+    "baslik": "Konak Mersinpınarda Satılık 2+1 Teras Kat Daire",
+    "fiyat_tl": 1100000,
+    "il": "İzmir",
+    "ilce": "Konak",
+    "mahalle": "Murat",
+    "oda_sayisi": "2+1",
+    "brut_m2": 90,
+    "net_m2": 85,
+    "bulundugu_kat": "4.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Sobalı",
+    "tapu_durumu": "Arsa Tapulu",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "22 Aralık 2026",
+    "aciklama": "Detaylı bilgilendirme ve randevu almak için lütfen iletişime geçiniz",
+    "url": "https://www.emlakjet.com/ilan/konak-mersinpinarda-satilik-21-teras-kat-daire-20024202",
+    "ofis_adi": "TURPA CUMA İNCE",
+    "deprem_pga": 0.459,
+    "endeksa_1y_prim_yuzde": null,
+    "mahalle_m2_ort_tl": null,
+    "ilce_m2_ort_tl": null,
+    "bolge_iskonto_yuzde": null,
+    "ofis_kimligi": "ofis:turpa cuma ince"
+  }
+]
