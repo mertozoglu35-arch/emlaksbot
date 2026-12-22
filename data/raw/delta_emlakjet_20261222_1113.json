@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20230239",
+    "baslik": "Ağabey Den Mustafa Kemal Mahallesinde Kaçırılmayacak Fırsat Daire",
+    "fiyat_tl": 2049000,
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Yıldırım",
+    "oda_sayisi": "3+1",
+    "brut_m2": 115,
+    "net_m2": 110,
+    "bulundugu_kat": "2.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "26-30",
+    "isitma": "Klimalı",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "22 Aralık 2026",
+    "aciklama": "115 M2 3+1 2.KAT ÇİFT BALKONLU GENİŞ CADDE ÜZERİ OKULA,PAZARA,KURUMSAL MARKETLERE YAKIN BÜYÜK YATIRIM FIRSATI FİYAT : 2.049.000 TL FİYATTA AZ PAZARLIK PAYI MEVCUTTUR...",
+    "url": "https://www.emlakjet.com/ilan/agabey-den-mustafa-kemal-mahallesinde-kacirilmayacak-firsat-daire-20230239",
+    "ofis_adi": "AĞABEY GAYRİMENKUL",
+    "deprem_pga": 0.481,
+    "endeksa_1y_prim_yuzde": 22.0,
+    "mahalle_m2_ort_tl": 28430,
+    "ilce_m2_ort_tl": 33569,
+    "bolge_iskonto_yuzde": 37.0,
+    "ofis_kimligi": "ofis:agabey gayrimenkul"
+  }
+]
