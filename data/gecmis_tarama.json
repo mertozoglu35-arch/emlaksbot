@@ -1,13 +1,6 @@
 {
   "taramalar": [
     {
-      "tarih": "2026-12-13T12:44:14",
-      "uygun_ilan_sayisi": 72,
-      "yeni_ilan_sayisi": 0,
-      "fiyat_dusen_sayisi": 0,
-      "puan_75_ustu_sayisi": 10
-    },
-    {
       "tarih": "2026-12-13T13:14:25",
       "uygun_ilan_sayisi": 72,
       "yeni_ilan_sayisi": 0,
@@ -2099,6 +2092,13 @@
       "yeni_ilan_sayisi": 0,
       "fiyat_dusen_sayisi": 0,
       "puan_75_ustu_sayisi": 12
+    },
+    {
+      "tarih": "2026-12-22T08:15:36",
+      "uygun_ilan_sayisi": 86,
+      "yeni_ilan_sayisi": 0,
+      "fiyat_dusen_sayisi": 0,
+      "puan_75_ustu_sayisi": 12
     }
   ],
   "ilan_fiyat_gecmisi": {
@@ -2106,7 +2106,7 @@
       "baslik": "Yönter Emlaktan Satılık 3+1 Takasa Açık Satılık Daire",
       "ilce": "İzmir/Tire",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2118,7 +2118,7 @@
       "baslik": "Acill Konak Ulubatlı Mahallaesinde Toros Meydan Civarı 2+1 100m2 Ayrı Mutfak Satılık Daire",
       "ilce": "İzmir/Konak",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2130,7 +2130,7 @@
       "baslik": "Efeler Zafer Mahallesi | Yüksek Kira Getirili Eşyalı 2+1 Satılık",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2142,7 +2142,7 @@
       "baslik": "BENİM EMLAK'TAN PAZAR PAZARI MEVKİİ CADDE ÜZERİ FIRSAT DAİRE",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2166,7 +2166,7 @@
       "baslik": "AYDIN EFELER KÖPRÜLÜ MAH ÇANKAYA CADDESİ ÜZERİ SATILIK 3+1 DOĞAL GAZLI DAİRE",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2178,7 +2178,7 @@
       "baslik": "HÜRPA EMLAK KAT MÜLKİYETLİ BOZYAKA DALGIÇLAR 2DK CADDEÜSTÜ ACİL",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2190,7 +2190,7 @@
       "baslik": "Sahibinden İzmir Menemen Dekazımpaşa Mah.seydinasrullah Ta Kaçınılmaz 1+1 Kapalı Mutfak Kaçınılmıyacak Daire",
       "ilce": "İzmir/Menemen",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2202,7 +2202,7 @@
       "baslik": "ERBAŞ CLASS'TAN HASANEFENDİ MAH. 3+1 SATILIK DAİRE",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2226,7 +2226,7 @@
       "baslik": "Aydin Söke savuca mahallesin de satılık 2+1 daire",
       "ilce": "Aydın/Söke",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2238,7 +2238,7 @@
       "baslik": "ÜÇ EYLÜL MAHALLESİ'NDE DOĞU-GÜNEY CEPHELİ 2+1 SATILIK DAİRE",
       "ilce": "İzmir/Ödemiş",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2262,7 +2262,7 @@
       "baslik": "Antika Gayrimenkul'den Çarşı Merkezde 3+1 Yatırımlık Daire",
       "ilce": "İzmir/Ödemiş",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2274,7 +2274,7 @@
       "baslik": "Akhisar Tahirün Cd. Satılık Doğalgazlı Krediye Uygun 3+1 Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2298,7 +2298,7 @@
       "baslik": "CUMHURİYET MAH. 2+1 KÖŞE ZEMİN KAT UYGUN FİYAT SATILIK DARE",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2310,7 +2310,7 @@
       "baslik": "CUMHURİYET MAH SATILIK 2+1 AYRI MUTFAK",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2322,7 +2322,7 @@
       "baslik": "Aydın Söke Çeltikçi Mah Son Kat Satılık 3+1 Daire",
       "ilce": "Aydın/Söke",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2334,7 +2334,7 @@
       "baslik": "KONAK GÜLTEPE SAYGI MAHALLESİNDE KAT MÜLKİYETLİ SATILIK DAİRE",
       "ilce": "İzmir/Konak",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2346,7 +2346,7 @@
       "baslik": "Karaköy Kırmızı Köprü Cvr 2+1 Uygun Fiyata Önü Açık Satılık",
       "ilce": "Manisa/Şehzadeler",
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "gecmis": [
         {
           "tarih": "2026-12-11T22:34:06",
@@ -2358,7 +2358,7 @@
       "baslik": "Satılık 3+0 Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2390,7 +2390,7 @@
       "baslik": "Akhisar Atatürk Mahallesi 3+1 Merkezi Satılık Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2422,7 +2422,7 @@
       "baslik": "Teolıfe'dan Karabağlar Çitlembik'te 2+1 80m² Fırsat Klasik Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2470,7 +2470,7 @@
       "baslik": "Nova'dan Albayrak Mh, Toki'de Satılık 2+1",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2502,7 +2502,7 @@
       "baslik": "Turan Da 2 Oda 1 Mutfak Acıl",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2534,7 +2534,7 @@
       "baslik": "Ragıpbey Sevgi Yolunda 95 M2 2+1 Bakımlı Doğalgazlı Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2566,7 +2566,7 @@
       "baslik": "Nova'dan Altay Mh'de Satılık Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:11:01",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2598,7 +2598,7 @@
       "baslik": "M/ş Gayrumenkulden 1+1 Dairemiz Satılıktır",
       "ilce": "Manisa/Salihli",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2614,7 +2614,7 @@
       "baslik": "Şehitler Mahallesi",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2630,7 +2630,7 @@
       "baslik": "Yıldırım Mah Satılık 2+1 D.gazlı Zemin Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2646,7 +2646,7 @@
       "baslik": "Toki Evlerinde Satılık Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2662,7 +2662,7 @@
       "baslik": "Bayram Yerine Yakın Merkezi Lokasyonda Hesaplı Daire 3+1",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2678,7 +2678,7 @@
       "baslik": "Satılık Yatırımlık Eşyalı Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2694,7 +2694,7 @@
       "baslik": "Manisa Saruhan Mah.múze Arkası Önü Açık 2+1 110 M2 Çatı 2.000.00",
       "ilce": "Manisa/Şehzadeler",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2710,7 +2710,7 @@
       "baslik": "Mustafa Kemal Mah Kervan Yolu Üzeri Satılık Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2726,7 +2726,7 @@
       "baslik": "Esel Emlak’tan Turgutlu Yılmazlar Mahallesinde Acil Satılık 3+1 Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2742,7 +2742,7 @@
       "baslik": "Zafer Mahallesi Tek Tapu 2 Adet 1+1 Zemin Kat Daire",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2758,7 +2758,7 @@
       "baslik": "Aydın İncirliova Kurtuluş Mah. Satılık 2+1 Daire",
       "ilce": "Aydın/İncirliova",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2774,7 +2774,7 @@
       "baslik": "Sahibinden Satılık 2+0 Geniş Eşyalı Ev",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-12T11:49:19",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2790,7 +2790,7 @@
       "baslik": "Bozyakada Yatırımlık Kentsel Dönüşüm Alanında 1+1 Teraslı Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2806,7 +2806,7 @@
       "baslik": "TURGUTLU ALBAYRAK TOKİ’DE SATILIK 2 + 1 ACIL938112",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2822,7 +2822,7 @@
       "baslik": "Şehir İçinde Bahçeli 1+1 Satılık Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2838,7 +2838,7 @@
       "baslik": "AKGÜL İŞ MERKEZİ 1+1 FULL EŞYALI SATILIK DAİRE FIRSAT!!!",
       "ilce": "Manisa/Salihli",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2854,7 +2854,7 @@
       "baslik": "ERBAŞ CLASS'TAN ORTA MAH.'NDE SATILIK 1+1 DAİRE",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2870,7 +2870,7 @@
       "baslik": "Erz'den Akhisarın Kalbinde Ulaşımı Kolay 3+1 Satılık Daireler",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2886,7 +2886,7 @@
       "baslik": "Paşa Mahallesinde Eminev Fuzulev Uygun 3+1 Satılık Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2902,7 +2902,7 @@
       "baslik": "Reşatbey Mahallesi Eşyalı 2+1 Pazar Pazarı Yakını",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2918,7 +2918,7 @@
       "baslik": "C/S EMLAKTAN ŞEHİTLER MAHALLESİNDE SATILIK 2+1 DAİRE",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2934,7 +2934,7 @@
       "baslik": "RW ALYANSTAN 2+1 AYRI MUTFAKLI HAZIR KİRACILI ARAKAT ÖN CEPHE !",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2950,7 +2950,7 @@
       "baslik": "Paşa Mahallesinde 20.000tl Kira Getirisi Yatırımlık Eşyalı 1.kat",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2966,7 +2966,7 @@
       "baslik": "Manisa Akhisarda Satılık 2+1 Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2982,7 +2982,7 @@
       "baslik": "Satılık Ayrı Girişli Zemin Kat Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -2998,7 +2998,7 @@
       "baslik": "Sahibinden Satılık Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3014,7 +3014,7 @@
       "baslik": "Nurfen'den Giriş Kat Cadde Yakını Bakımlı 2+1 Satılık Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-12T12:31:16",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3030,7 +3030,7 @@
       "baslik": "Alankuyu Cıvarı 2+1 Daıre",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3046,7 +3046,7 @@
       "baslik": "Cumhurıyet Caddesınde Satılık Daıre",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3062,7 +3062,7 @@
       "baslik": "Eymen Emlaktan Mustafa Kemal Mh. Satılık 2+1 Sıfır Fırsat Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3078,7 +3078,7 @@
       "baslik": "Turpadan Kibar Mahallesi 2+1 Doğalgazlı Masrafsız 115 M2 Satılık",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3094,7 +3094,7 @@
       "baslik": "Yoruk Emlaktan Çarsı Da Satılık 2+1 Daıre",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3110,7 +3110,7 @@
       "baslik": "Bayraklı Gümüşpala Mahallesinde Krediye Uygun 1+1 Daire",
       "ilce": "İzmir/Bayraklı",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3126,7 +3126,7 @@
       "baslik": "Karakaş Tan Çarşı Merkezde Pazar Pazarı Ve Tahir Ün Yaknı Arakat",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3142,7 +3142,7 @@
       "baslik": "Gök Oryap'tan Satılık Süper Konumda Dönüşüm Fırsatlı 2+1 Daire !",
       "ilce": "Aydın/Efeler",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3158,7 +3158,7 @@
       "baslik": "H-s Gayrimenkul'den Cadde Üstünde 2+1 Kat Mülkiyetli Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": "2026-12-14T22:14:21",
       "son_fiyat_dususu_tl": -50000,
       "son_fiyat_dususu_yuzde": 3.2,
@@ -3178,7 +3178,7 @@
       "baslik": "Dilşikar'da 2+1 Satılık Daire",
       "ilce": "Manisa/Şehzadeler",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3194,7 +3194,7 @@
       "baslik": "Sahibinden Acil Satılık Fiyat Düştü",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3210,7 +3210,7 @@
       "baslik": "Manisa Topçuasım Mahallesi İzmir Caddesinde 2+1 Standart Daire",
       "ilce": "Manisa/Yunusemre",
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3226,7 +3226,7 @@
       "baslik": "Söke Emlak Ofisinden Yenicami Mahallesinde",
       "ilce": "Aydın/Söke",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3242,7 +3242,7 @@
       "baslik": "Acil Satılık Daire Fiyatı Düşürdük. Doğalgazlı 2+1=100m2",
       "ilce": "İzmir/Torbalı",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": "2026-12-18T11:18:42",
       "son_fiyat_dususu_tl": -150000,
       "son_fiyat_dususu_yuzde": 6.7,
@@ -3262,7 +3262,7 @@
       "baslik": "Çiğli Egekent'de Eşyalı 1+1 Satılık Daire",
       "ilce": "İzmir/Çiğli",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3278,7 +3278,7 @@
       "baslik": "Manisa Akhisar Efem Gayrimenkulden Arakat Fırsat Satılık Daire!!",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3294,7 +3294,7 @@
       "baslik": "Koç Gayrimenkul’den Satılık 2+1 Daire! İzmir / Kemalpaşa / Atatürk Mahallesi",
       "ilce": "İzmir/Kemalpaşa",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3310,7 +3310,7 @@
       "baslik": "Konak Güney Mahallesi'nde Satılık 2+1 Aydınlık Daire",
       "ilce": "İzmir/Konak",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3326,7 +3326,7 @@
       "baslik": "Reşatbey'de Eminevime Uygun 3+1 - 1.kat - Doğalgazlı",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3342,7 +3342,7 @@
       "baslik": "Nova'dan Yedieylül Mahallesi'nde Satılık 2+1 Zemin Kat Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3358,7 +3358,7 @@
       "baslik": "Akıncılar Mahallesi’nde 2+1 Satılık Dairemiz",
       "ilce": "Manisa/Şehzadeler",
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3374,7 +3374,7 @@
       "baslik": "Barış Mahallesi'nde Krediye Uygun Doğalgazlı Satılık 2+1 Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-14T08:15:29",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3390,7 +3390,7 @@
       "baslik": "Karabağlar'da Satılık 2+1 Düz Giriş Bakımlı Daire",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-14T08:15:29",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3406,7 +3406,7 @@
       "baslik": "Ege Yaşamdan Göksu Mah.cadde Üzerinde 1+1teraslı Daire",
       "ilce": "İzmir/Buca",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3422,7 +3422,7 @@
       "baslik": "Konak Kemer İzban Yakını 2+1 Satılık Daire",
       "ilce": "İzmir/Konak",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3438,7 +3438,7 @@
       "baslik": "Eymen Emlaktan Yıldırım Mh Satılık 2+1 Doğalgazlı Uygun Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3454,7 +3454,7 @@
       "baslik": "Tire Doğuş Emlak'tan İnkilap Okulu Yakını Arakat Satılık Daire",
       "ilce": "İzmir/Tire",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3470,7 +3470,7 @@
       "baslik": "Ragıpbey Mh. Merkeze Yürüme Mesafesinde 3+1 120 M² Yüksek Zemin",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3486,7 +3486,7 @@
       "baslik": "Manisa Akhisar Efemden Hürriyet Mh 2+1 2.kat Satılık Daire!!!",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3502,7 +3502,7 @@
       "baslik": "Bayraklı Emek Mahallesinde Müstakil Girişli 2+1 Daire",
       "ilce": "İzmir/Bayraklı",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3518,7 +3518,7 @@
       "baslik": "Geniş,ferah Kullanışlı 2+1 Satılık Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3534,7 +3534,7 @@
       "baslik": "Hilaliye Caddesinde Satılık 2+1 Daire",
       "ilce": "Manisa/Akhisar",
       "ilk_gorulme": "2026-12-18T11:18:42",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3550,7 +3550,7 @@
       "baslik": "Şehitler Mah Satılık D.gazlı Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-19T21:14:57",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3566,7 +3566,7 @@
       "baslik": "İstasyonaltı Mah Toki Evlerinde Satılık Zemin Daire",
       "ilce": "Manisa/Turgutlu",
       "ilk_gorulme": "2026-12-20T21:15:23",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3582,7 +3582,7 @@
       "baslik": "Acil Satılık 2+1 Geniş Daire | Karabağlar İhsan Alyanak Mahallesi",
       "ilce": "İzmir/Karabağlar",
       "ilk_gorulme": "2026-12-21T18:16:10",
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "son_fiyat_dususu_tarihi": null,
       "son_fiyat_dususu_tl": 0,
       "son_fiyat_dususu_yuzde": 0.0,
@@ -3598,1891 +3598,1891 @@
   "portal_ilan_indeksi": {
     "emlakjet:19895986": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "4755080ab9"
     },
     "emlakjet:19761575": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "bd27c20b98"
     },
     "emlakjet:20190899": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "98e563ceeb"
     },
     "hepsiemlak:78993-2296": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "98e563ceeb"
     },
     "hepsiemlak:168888-55": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "978ea346ac"
     },
     "hepsiemlak:160026-382": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7e4ec60937"
     },
     "hepsiemlak:95910-2449": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c1338043bd"
     },
     "sahibinden:1353683872": {
       "fiyat_tl": 1595000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "dbe4fe9149"
     },
     "emlakjet:17959181": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "fbe6e9beb7"
     },
     "hepsiemlak:163274-141": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "616c2098a7"
     },
     "emlakjet:20126164": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6b11c00fea"
     },
     "hepsiemlak:156725-147": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "1a6593907c"
     },
     "sahibinden:1323456387": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5e7452dad6"
     },
     "hepsiemlak:162023-16": {
       "fiyat_tl": 1650000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5c5948c87c"
     },
     "emlakjet:19508153": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "4654ec5de5"
     },
     "hepsiemlak:72047-1603": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "10d0226159"
     },
     "emlakjet:20168525": {
       "fiyat_tl": 1785000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c28f612b7c"
     },
     "hepsiemlak:166913-51": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "4c76d224b9"
     },
     "sahibinden:1333872847": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "80e4d7e13d"
     },
     "emlakjet:19941406": {
       "fiyat_tl": 1820000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "4099e9b85e"
     },
     "sahibinden:1333483766": {
       "fiyat_tl": 1600000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "3d096e7936"
     },
     "emlakjet:20158781": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "9b4ffc2b89"
     },
     "sahibinden:1356226196": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c6f398b4c5"
     },
     "emlakjet:20193953": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c6f398b4c5"
     },
     "emlakjet:20191515": {
       "fiyat_tl": 1175000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "fa7a63fe8c"
     },
     "emlakjet:20021671": {
       "fiyat_tl": 1295000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "184624064d"
     },
     "emlakjet:20092772": {
       "fiyat_tl": 1120000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "8691417885"
     },
     "emlakjet:19847309": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "301a71d3b9"
     },
     "sahibinden:1287855888": {
       "fiyat_tl": 1550000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "55fe457471"
     },
     "emlakjet:18709854": {
       "fiyat_tl": 1550000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "55fe457471"
     },
     "sahibinden:1325293630": {
       "fiyat_tl": 1325000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "439bcd9331"
     },
     "sahibinden:1324967146": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d360e8b38c"
     },
     "sahibinden:1356045106": {
       "fiyat_tl": 1600000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "52d805c0ea"
     },
     "sahibinden:1339588399": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b121951b1a"
     },
     "sahibinden:1293910746": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "2ac251fbeb"
     },
     "sahibinden:1355401085": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "f56860999f"
     },
     "sahibinden:1334789115": {
       "fiyat_tl": 1450000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "87cffaed3a"
     },
     "sahibinden:1349943823": {
       "fiyat_tl": 1200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3fa539b194"
     },
     "emlakjet:20138210": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "237f39ec2d"
     },
     "emlakjet:19161279": {
       "fiyat_tl": 1650000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d3f83c462e"
     },
     "emlakjet:19161278": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "dc769f5306"
     },
     "emlakjet:19501644": {
       "fiyat_tl": 750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0cb60a2fcc"
     },
     "emlakjet:19558391": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "a2c2c557bb"
     },
     "sahibinden:1324617979": {
       "fiyat_tl": 1020000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "955e641768"
     },
     "sahibinden:1346315345": {
       "fiyat_tl": 1080000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "900c3015c2"
     },
     "sahibinden:1340248136": {
       "fiyat_tl": 1095000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "159f4cbbac"
     },
     "emlakjet:20048867": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "d26d9ec5ef"
     },
     "emlakjet:20190692": {
       "fiyat_tl": 1390000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "980267f32e"
     },
     "emlakjet:20027819": {
       "fiyat_tl": 1770000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "1b415b02ca"
     },
     "emlakjet:20194918": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "dd3149959b"
     },
     "emlakjet:20164807": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c9c4f11aed"
     },
     "emlakjet:20182700": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d2d04ce74d"
     },
     "emlakjet:20171856": {
       "fiyat_tl": 1400000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ad8c2b1dc5"
     },
     "emlakjet:20194907": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ad8c2b1dc5"
     },
     "emlakjet:20068903": {
       "fiyat_tl": 1890000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2393f7ffba"
     },
     "emlakjet:20138769": {
       "fiyat_tl": 1930000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2393f7ffba"
     },
     "emlakjet:20192588": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "09d116b6b9"
     },
     "emlakjet:20138767": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "589329587d"
     },
     "emlakjet:20160361": {
       "fiyat_tl": 1600000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "bd1b52e1a7"
     },
     "emlakjet:20184101": {
       "fiyat_tl": 1675000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5e2ba990b7"
     },
     "emlakjet:20185559": {
       "fiyat_tl": 1150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "79fc3fdd16"
     },
     "emlakjet:20119644": {
       "fiyat_tl": 1775000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "842a4211c7"
     },
     "emlakjet:20160417": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "af32a63b6b"
     },
     "emlakjet:20069126": {
       "fiyat_tl": 1200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3fa539b194"
     },
     "emlakjet:20191511": {
       "fiyat_tl": 1990000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "91bd118ece"
     },
     "emlakjet:20191505": {
       "fiyat_tl": 1395000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ca1d4510a6"
     },
     "emlakjet:20167319": {
       "fiyat_tl": 1290000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e095ee0022"
     },
     "emlakjet:20167309": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "fbe61359ec"
     },
     "emlakjet:20114245": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ea657b2e32"
     },
     "emlakjet:20055149": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ea657b2e32"
     },
     "emlakjet:20108328": {
       "fiyat_tl": 1090000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "daadfd56b2"
     },
     "emlakjet:20092926": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4e7c47b758"
     },
     "emlakjet:20082139": {
       "fiyat_tl": 1045000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6d9b726d3f"
     },
     "emlakjet:20052228": {
       "fiyat_tl": 1015000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "91ca507a78"
     },
     "emlakjet:20024202": {
       "fiyat_tl": 1200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "80804fda7b"
     },
     "emlakjet:20190713": {
       "fiyat_tl": 1400000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "756ffcd630"
     },
     "emlakjet:20165623": {
       "fiyat_tl": 1550000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "cc2f939364"
     },
     "emlakjet:20162709": {
       "fiyat_tl": 1450000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9840b4c879"
     },
     "emlakjet:19574848": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "a02cb47a0d"
     },
     "emlakjet:18682846": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c4291fcbc7"
     },
     "emlakjet:19402979": {
       "fiyat_tl": 1990000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "1049923f56"
     },
     "emlakjet:19541681": {
       "fiyat_tl": 1890000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "315343729b"
     },
     "emlakjet:19124647": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "1b5deecf4b"
     },
     "emlakjet:19957713": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "895632f5ca"
     },
     "emlakjet:19503311": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "562fa06dae"
     },
     "emlakjet:19649935": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "efa263b042"
     },
     "emlakjet:19991976": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "386d6b46b4"
     },
     "emlakjet:19650560": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5aa0cb9a94"
     },
     "emlakjet:20182781": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "377ed81d56"
     },
     "emlakjet:17708266": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "dbfbd00145"
     },
     "emlakjet:19074546": {
       "fiyat_tl": 1350000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6b11c00fea"
     },
     "emlakjet:20129667": {
       "fiyat_tl": 1350000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7e63a3eee0"
     },
     "emlakjet:19427022": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6afb2f122c"
     },
     "emlakjet:19249596": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c7282396a5"
     },
     "emlakjet:18841360": {
       "fiyat_tl": 1980000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "5b899afeec"
     },
     "emlakjet:20055747": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "85844d846a"
     },
     "emlakjet:19733831": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "038a011575"
     },
     "emlakjet:20139049": {
       "fiyat_tl": 1600000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "f64fcdbd22"
     },
     "emlakjet:19783813": {
       "fiyat_tl": 1650000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "35a70e322c"
     },
     "emlakjet:20186514": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "011aace083"
     },
     "emlakjet:20155261": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "35648a82cf"
     },
     "emlakjet:20154838": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b586d50af9"
     },
     "emlakjet:20129346": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3b5b5fb8d9"
     },
     "emlakjet:20142178": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3b5b5fb8d9"
     },
     "emlakjet:20137542": {
       "fiyat_tl": 1490000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "def0e08aab"
     },
     "emlakjet:20119305": {
       "fiyat_tl": 1940000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c28f33d904"
     },
     "emlakjet:20049338": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "947b9c38b5"
     },
     "emlakjet:20038768": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "39a7866a13"
     },
     "emlakjet:20035716": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e07475319b"
     },
     "emlakjet:20034077": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3c88470b0c"
     },
     "emlakjet:20031637": {
       "fiyat_tl": 1350000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "5a3be7270c"
     },
     "emlakjet:20023524": {
       "fiyat_tl": 1990000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d7a17c6dd4"
     },
     "emlakjet:20020751": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9e4636784a"
     },
     "emlakjet:20183637": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d3057162f4"
     },
     "emlakjet:20175882": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "12502320df"
     },
     "emlakjet:20143122": {
       "fiyat_tl": 1620000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c5f42dff36"
     },
     "emlakjet:20026715": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "daf188702f"
     },
     "emlakjet:20005096": {
       "fiyat_tl": 1860000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c3869fff0d"
     },
     "emlakjet:20187838": {
       "fiyat_tl": 1350000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7a6a4d32b5"
     },
     "emlakjet:20176077": {
       "fiyat_tl": 1400000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9b076181c0"
     },
     "emlakjet:20175784": {
       "fiyat_tl": 1450000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9b076181c0"
     },
     "emlakjet:20175798": {
       "fiyat_tl": 1470000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9b076181c0"
     },
     "emlakjet:20174189": {
       "fiyat_tl": 1925000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "cb7b5f87d3"
     },
     "emlakjet:20167778": {
       "fiyat_tl": 1250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4958ff2435"
     },
     "emlakjet:20162264": {
       "fiyat_tl": 1400000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "09af437b79"
     },
     "emlakjet:19945937": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e63db1d008"
     },
     "emlakjet:19866021": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7b88bca886"
     },
     "emlakjet:19803889": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b9784d8793"
     },
     "emlakjet:19665767": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "07a9d91a18"
     },
     "emlakjet:20154074": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3b22034460"
     },
     "emlakjet:20114324": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d68b6ea30a"
     },
     "emlakjet:20091289": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "5cd06e0c76"
     },
     "emlakjet:20027616": {
       "fiyat_tl": 1650000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d6debceb1f"
     },
     "emlakjet:19893488": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4a679d4aa2"
     },
     "emlakjet:19880038": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "40700817d4"
     },
     "emlakjet:19746745": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d1cbcce360"
     },
     "emlakjet:19568097": {
       "fiyat_tl": 1550000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d18b5b32be"
     },
     "emlakjet:19536434": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3e588b2863"
     },
     "emlakjet:19108107": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3502acbb76"
     },
     "emlakjet:19722867": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "03dd215897"
     },
     "emlakjet:19136214": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "1f05b6627f"
     },
     "emlakjet:16708376": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3f4fba7e32"
     },
     "emlakjet:19003551": {
       "fiyat_tl": 107000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "64d9d9f766"
     },
     "emlakjet:19003202": {
       "fiyat_tl": 110000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3ad8e69187"
     },
     "emlakjet:19831953": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "659747c440"
     },
     "hepsiemlak:165789-134": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c42840f1f6"
     },
     "emlakjet:20004981": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "4e64762fea"
     },
     "sahibinden:1344847970": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "41686399f8"
     },
     "hepsiemlak:163274-147": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2a861122b7"
     },
     "emlakjet:19878290": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "1232b160ab"
     },
     "emlakjet:19910370": {
       "fiyat_tl": 1980000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "e39acc0b42"
     },
     "emlakjet:19934504": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "18771521de"
     },
     "sahibinden:1350562306": {
       "fiyat_tl": 1650000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5c5948c87c"
     },
     "sahibinden:1339156931": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "323fad80da"
     },
     "emlakjet:19929714": {
       "fiyat_tl": 1650000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "f834d50d9d"
     },
     "emlakjet:19691905": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "e3f25cea42"
     },
     "hepsiemlak:139321-919": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "9b4ffc2b89"
     },
     "emlakjet:19915273": {
       "fiyat_tl": 1990000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "0429005c8f"
     },
     "emlakjet:19767664": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "d0616a4ff6"
     },
     "emlakjet:19815420": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "3f85da4ca9"
     },
     "emlakjet:19996683": {
       "fiyat_tl": 1100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6d9b726d3f"
     },
     "emlakjet:20133571": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20133570": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20133569": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20133568": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20133567": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20133566": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20015456": {
       "fiyat_tl": 1090000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3b7df93eb8"
     },
     "emlakjet:19989636": {
       "fiyat_tl": 1075000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "acddddee13"
     },
     "emlakjet:19955965": {
       "fiyat_tl": 1010000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ba61cd4785"
     },
     "emlakjet:19982042": {
       "fiyat_tl": 1015000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ba61cd4785"
     },
     "emlakjet:19563038": {
       "fiyat_tl": 1065000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ba61cd4785"
     },
     "emlakjet:19968124": {
       "fiyat_tl": 1375000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "55707bacaf"
     },
     "emlakjet:19953976": {
       "fiyat_tl": 1000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "fec9c8f2d2"
     },
     "emlakjet:19951813": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ddc6e3d9b2"
     },
     "emlakjet:19929135": {
       "fiyat_tl": 1725000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "5e05173fd2"
     },
     "emlakjet:19926750": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7a4c06f4de"
     },
     "emlakjet:19926716": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "dc911d584b"
     },
     "emlakjet:19903709": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "be62f04a1a"
     },
     "emlakjet:19896758": {
       "fiyat_tl": 1250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b53746a0eb"
     },
     "emlakjet:19878701": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "575eeeed8e"
     },
     "emlakjet:19875578": {
       "fiyat_tl": 1090000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "04b8057826"
     },
     "emlakjet:19791388": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6a481575c6"
     },
     "emlakjet:19748316": {
       "fiyat_tl": 1450000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "146a662432"
     },
     "emlakjet:19695672": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "992bd18b94"
     },
     "emlakjet:19669653": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0070cddac9"
     },
     "emlakjet:19622788": {
       "fiyat_tl": 1035000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d76575ab4f"
     },
     "emlakjet:19553905": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4f70cbb29f"
     },
     "emlakjet:19886453": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "abe2fcd9ff"
     },
     "emlakjet:19672913": {
       "fiyat_tl": 1775000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "471b904f74"
     },
     "emlakjet:19650114": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "68a5bf7bad"
     },
     "sahibinden:1356187845": {
       "fiyat_tl": 1560000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "bb3f7c0235"
     },
     "sahibinden:1304467874": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "88df299393"
     },
     "sahibinden:1353781704": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e8f8cebad8"
     },
     "sahibinden:1201750899": {
       "fiyat_tl": 1510000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "02ff7c03ce"
     },
     "sahibinden:1356295516": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "bb4ddc082d"
     },
     "hepsiemlak:0-47597843": {
       "fiyat_tl": 1450000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e07ec7f3ca"
     },
     "hepsiemlak:170210-26": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "993c5cb22f"
     },
     "hepsiemlak:144360-555": {
       "fiyat_tl": 1510000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0d025e6656"
     },
     "hepsiemlak:158213-115": {
       "fiyat_tl": 1420000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "817b4dc469"
     },
     "hepsiemlak:144360-411": {
       "fiyat_tl": 1545000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e06e0a99b2"
     },
     "emlakjet:20138743": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5152f32bf0"
     },
     "emlakjet:20138761": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2cddf060c8"
     },
     "emlakjet:20091618": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "9898aaee40"
     },
     "emlakjet:20123799": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2812494da0"
     },
     "emlakjet:20138736": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "a34604b5f7"
     },
     "emlakjet:20188657": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "548303d79e"
     },
     "emlakjet:20124700": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "1670bacfc4"
     },
     "emlakjet:20192839": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "8f6e221896"
     },
     "emlakjet:20197697": {
       "fiyat_tl": 1495000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c10e98a628"
     },
     "emlakjet:20125465": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "e7c949bf6a"
     },
     "emlakjet:20077545": {
       "fiyat_tl": 2050000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "8e8605a76d"
     },
     "emlakjet:20184444": {
       "fiyat_tl": 2090000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "903c384bd7"
     },
     "emlakjet:20187048": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c0e6a114f4"
     },
     "emlakjet:20178166": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "722068df8b"
     },
     "emlakjet:20170115": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e98ff3a7a6"
     },
     "emlakjet:20164899": {
       "fiyat_tl": 2050000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "f7c8ff2192"
     },
     "emlakjet:20154278": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0025b55a93"
     },
     "emlakjet:20153895": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "29d87b915d"
     },
     "emlakjet:20115998": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7444e57488"
     },
     "emlakjet:20162103": {
       "fiyat_tl": 2125000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4f3f9a66fd"
     },
     "emlakjet:20119057": {
       "fiyat_tl": 2050000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "17c7b23543"
     },
     "emlakjet:20096174": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "8e8a44c236"
     },
     "emlakjet:20075488": {
       "fiyat_tl": 2095000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "49d8e92d15"
     },
     "emlakjet:19958435": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2393f7ffba"
     },
     "emlakjet:20162695": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "6e738fefe9"
     },
     "emlakjet:19984731": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "340326e819"
     },
     "emlakjet:20029655": {
       "fiyat_tl": 2195000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "8471528252"
     },
     "emlakjet:19972200": {
       "fiyat_tl": 2185000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c157f430f4"
     },
     "emlakjet:20017380": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "6ff4dbe2a9"
     },
     "emlakjet:20039367": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "ed9feb1836"
     },
     "emlakjet:20010131": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "819fec610e"
     },
     "emlakjet:20059731": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "9eb4ff83ff"
     },
     "emlakjet:19970572": {
       "fiyat_tl": 2175000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "baed00aa66"
     },
     "emlakjet:20084361": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6dbcd6ac5b"
     },
     "emlakjet:20075395": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "70e7a14b23"
     },
     "emlakjet:20049629": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9453389eec"
     },
     "emlakjet:20034955": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "30afc249a1"
     },
     "emlakjet:20019672": {
       "fiyat_tl": 2125000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "9874ab6ee7"
     },
     "emlakjet:20000950": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "f4d113eb30"
     },
     "emlakjet:19997859": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "861be05a3e"
     },
     "emlakjet:20047500": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "58865328be"
     },
     "emlakjet:20012995": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "fc1de7e6de"
     },
     "emlakjet:20011166": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "2718da8f6a"
     },
     "emlakjet:19996823": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "190cbd9c05"
     },
     "emlakjet:20150680": {
       "fiyat_tl": 2230000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "269b67df14"
     },
     "emlakjet:20198453": {
       "fiyat_tl": 1250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "18fad3367f"
     },
     "emlakjet:20200082": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "3981103a8f"
     },
     "emlakjet:20179542": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5c7cb9ecc9"
     },
     "emlakjet:20200291": {
-      "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "fiyat_tl": 1800000,
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83c52e7bc1"
     },
     "emlakjet:20199895": {
       "fiyat_tl": 1890000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b7252f3073"
     },
     "emlakjet:20167481": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "122cdb6204"
     },
     "emlakjet:20203928": {
       "fiyat_tl": 1500000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "af3a6248bc"
     },
     "emlakjet:20203954": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "83f4beff82"
     },
     "emlakjet:20205634": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "5c7cb9ecc9"
     },
     "emlakjet:20005170": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "8a67ed7045"
     },
     "emlakjet:20207897": {
       "fiyat_tl": 1800000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4957a9877b"
     },
     "emlakjet:20208809": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4445b13f0b"
     },
     "emlakjet:20150201": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3796c0c65b"
     },
     "emlakjet:20215903": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "a23ecb3639"
     },
     "emlakjet:20216127": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "35211e9e7c"
     },
     "emlakjet:19885839": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "2cddf060c8"
     },
     "emlakjet:19962173": {
       "fiyat_tl": 2050000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "aded2989c9"
     },
     "emlakjet:19751442": {
       "fiyat_tl": 2050000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "4f06de727e"
     },
     "emlakjet:19888869": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "c3e860c1d9"
     },
     "emlakjet:19758164": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "9f1596dd3a"
     },
     "emlakjet:19820578": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "98a801cf79"
     },
     "emlakjet:19854994": {
       "fiyat_tl": 2220000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "0525f7e63a"
     },
     "emlakjet:19872939": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "eb3b2d05ab"
     },
     "emlakjet:19915294": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "3448526f2c"
     },
     "emlakjet:19915262": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "a462dd0f8b"
     },
     "emlakjet:19912656": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6681e884c3"
     },
     "emlakjet:19874783": {
       "fiyat_tl": 2150000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d87bd00b1d"
     },
     "emlakjet:19756462": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "4e5b049c40"
     },
     "emlakjet:20135811": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6b540b3a42"
     },
     "emlakjet:20213982": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d2782f4397"
     },
     "emlakjet:20213123": {
       "fiyat_tl": 2450000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "992cece863"
     },
     "emlakjet:20211501": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c5ed0b3db4"
     },
     "emlakjet:20211379": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c5ed0b3db4"
     },
     "emlakjet:20208850": {
       "fiyat_tl": 2400000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c7831e8478"
     },
     "emlakjet:20202935": {
       "fiyat_tl": 1890000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "2594f93c40"
     },
     "emlakjet:20202866": {
       "fiyat_tl": 1890000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b69e54fd79"
     },
     "emlakjet:20200904": {
       "fiyat_tl": 1700000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "5cd5d703bc"
     },
     "emlakjet:20216708": {
       "fiyat_tl": 2400000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "2d37081497"
     },
     "emlakjet:20217100": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "dcb88a4183"
     },
     "emlakjet:20216925": {
       "fiyat_tl": 2010000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "c932139a1a"
     },
     "emlakjet:20218049": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0025b55a93"
     },
     "emlakjet:20217785": {
       "fiyat_tl": 2025000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "3ed174fd79"
     },
     "emlakjet:20218618": {
       "fiyat_tl": 1950000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0070cddac9"
     },
     "emlakjet:20218653": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0025b55a93"
     },
     "emlakjet:20218736": {
       "fiyat_tl": 2275000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d1e3fb43df"
     },
     "emlakjet:20219660": {
       "fiyat_tl": 1230000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ec7f58c21c"
     },
     "emlakjet:20219766": {
       "fiyat_tl": 1230000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ec7f58c21c"
     },
     "emlakjet:20219875": {
       "fiyat_tl": 1350000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7f5ab4fd6a"
     },
     "emlakjet:19748315": {
       "fiyat_tl": 2210000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "7079708301"
     },
     "emlakjet:19747036": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "675537bccb"
     },
     "emlakjet:20221431": {
       "fiyat_tl": 1600000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "1b90d774da"
     },
     "emlakjet:20221594": {
       "fiyat_tl": 1850000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "e99264b654"
     },
     "emlakjet:20221663": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d1cdc9c4a8"
     },
     "emlakjet:20221858": {
       "fiyat_tl": 1999999,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "a10804f8ed"
     },
     "emlakjet:20221896": {
       "fiyat_tl": 2050000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d649e515d0"
     },
     "emlakjet:20222030": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "7a269e406a"
     },
     "emlakjet:20222675": {
       "fiyat_tl": 1900000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "d2782f4397"
     },
     "emlakjet:20222577": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "de03e09338"
     },
     "emlakjet:20223605": {
       "fiyat_tl": 1720000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "a725450ed4"
     },
     "emlakjet:20224048": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0cd85aaf3d"
     },
     "emlakjet:20224132": {
       "fiyat_tl": 1750000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "0cd85aaf3d"
     },
     "emlakjet:20224453": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "874066a48e"
     },
     "emlakjet:20197259": {
       "fiyat_tl": 2000000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "04cc12efc8"
     },
     "emlakjet:20224831": {
       "fiyat_tl": 2149000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "b250e295da"
     },
     "emlakjet:20224956": {
       "fiyat_tl": 1530000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "72f0ee719e"
     },
     "emlakjet:20225563": {
       "fiyat_tl": 2250000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "133f861f83"
     },
     "emlakjet:20227033": {
       "fiyat_tl": 2200000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "6838930476"
     },
     "emlakjet:20226762": {
       "fiyat_tl": 2140000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "elendi",
       "tekil_anahtar": "ee9e0a1ddb"
     },
     "emlakjet:20026809": {
       "fiyat_tl": 2100000,
-      "son_gorulme": "2026-12-22T00:41:29",
+      "son_gorulme": "2026-12-22T08:15:36",
       "durum": "uygun",
       "tekil_anahtar": "940c69a248"
     }
@@ -5504,6 +5504,6 @@
     "c4291fcbc7|YENI|1900000",
     "d26d9ec5ef|YENI|1750000"
   ],
-  "son_kontrol_zamani": "2026-12-22T00:41:29",
+  "son_kontrol_zamani": "2026-12-22T08:15:36",
   "son_degisiklik_zamani": "2026-12-21T18:16:10"
 }
