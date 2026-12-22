@@ -1,0 +1,26 @@
+[
+  {
+    "il": "Manisa",
+    "ilce": "Turgutlu",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 20750,
+    "max_kira_tl": 33000,
+    "ornek_sayisi": 18,
+    "kaynak": "emlakjet",
+    "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (18 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Buca",
+    "mahalle": "Göksu",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 17000,
+    "medyan_kira_tl": 23000,
+    "max_kira_tl": 32000,
+    "ornek_sayisi": 5,
+    "kaynak": "emlakjet",
+    "not": "Buca Göksu 2+1 canlı kiralık taraması (5 örnek)"
+  }
+]

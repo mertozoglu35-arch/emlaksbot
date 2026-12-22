@@ -1,10 +1,10 @@
 {
-  "son_guncelleme": "2026-12-22T13:15:19",
-  "son_kontrol_zamani": "2026-12-22T13:15:19",
-  "son_degisiklik_zamani": "2026-12-22T11:15:17",
-  "toplam_taranan_detay": 318,
-  "tekillestirilen_toplam": 285,
-  "uygun_ilan_sayisi": 87,
+  "son_guncelleme": "2026-12-22T13:45:32",
+  "son_kontrol_zamani": "2026-12-22T13:45:32",
+  "son_degisiklik_zamani": "2026-12-22T13:45:32",
+  "toplam_taranan_detay": 320,
+  "tekillestirilen_toplam": 286,
+  "uygun_ilan_sayisi": 88,
   "elenen_ilan_sayisi": 198,
   "emsal_kiralar": [
     {
@@ -1230,6 +1230,30 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Turgutlu",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 20750,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 18,
+      "kaynak": "emlakjet",
+      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (18 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Buca",
+      "mahalle": "Göksu",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 17000,
+      "medyan_kira_tl": 23000,
+      "max_kira_tl": 32000,
+      "ornek_sayisi": 5,
+      "kaynak": "emlakjet",
+      "not": "Buca Göksu 2+1 canlı kiralık taraması (5 örnek)"
     }
   ],
   "ilanlar": [
@@ -2260,6 +2284,136 @@
     },
     {
       "portal": "emlakjet",
+      "ilan_id": "19879751",
+      "baslik": "Gerçek İlan Buca Göksu Mahallesi Yüksek Giriş 2+1 Satılık Daire",
+      "fiyat_tl": 2250000,
+      "il": "İzmir",
+      "ilce": "Buca",
+      "mahalle": "Göksu",
+      "oda_sayisi": "2+1",
+      "brut_m2": 91,
+      "net_m2": 85,
+      "bulundugu_kat": "Yüksek Giriş",
+      "kat_sayisi": 4,
+      "bina_yasi": "26-30",
+      "isitma": "Klimalı",
+      "tapu_durumu": "Kat Mülkiyeti",
+      "krediye_uygun": "Evet",
+      "esyali": "Eşyasız",
+      "kullanim_durumu": "Boş",
+      "aidat": null,
+      "ilan_tarihi": "22 Aralık 2026",
+      "aciklama": "AKIN EMLAKTAN BUCA GÖKSI MAHALLESİNDE YÜKSEK GİRİŞ 2+1 SATILIK DAiRE Net 85 m² | Brüt 91 m² Buca'nin en merkezi ve ulașımı kolay bölgelerinden inönü Mahallesi 'nde yer alan bu dairemiz, konforlu yaşam alanı ve güçlü yatırım potansiyeliyle dikkat çekiyor. Genel Özellikler 2+1 kullanışlı daire plant Yüksek giriş konumda ferah daire • Net 85 m² | Brüt 91 m² ‣ Kat mülkiyetli tapu Kapalı mutfak, laminat zemin, çelik kapı, duşakabin, gömme dolap, kiler Klima ile 1s1tma sistemi Açık otopark alanı Balkon mevcut Batı cephe, gün boyu günes alan aydınlık daire Bina Bilgileri: • 2 katl binada yüksek giriş daire • 26-30 yaș aralığında bina Asansör bulunmamaktadır Konum ve Muhit: Buca İnönü'nün merkezi noktasında; • Alışveriş merkezi, pazar, eczane, market, sağlık ocağı, İlkokul, lise, üniversite, Belediye cami, spor salonu, Otobüs, minibüs ve cadde ulaşımına birkaç adım mesafede ​",
+      "url": "https://www.emlakjet.com/ilan/gercek-ilan-buca-goksu-mahallesi-yuksek-giris-21-satilik-daire-19879751",
+      "ofis_adi": "Akın Arga Emlak Gayrimenkul Danışmanlığı",
+      "deprem_pga": 0.446,
+      "endeksa_1y_prim_yuzde": 15.0,
+      "mahalle_m2_ort_tl": 36545,
+      "ilce_m2_ort_tl": 48132,
+      "bolge_iskonto_yuzde": 32.0,
+      "ofis_kimligi": "ofis:akin arga emlak gayrimenkul danismanligi",
+      "portallar": [
+        "emlakjet"
+      ],
+      "alternatif_linkler": [],
+      "tekil_anahtar": "f9def80704",
+      "bolge_oncelik": 1,
+      "kat_sinifi": "yuksek_giris",
+      "kat_etiketi": "Yüksek Giriş",
+      "bina_yasi_sayisal": 28,
+      "fiyat_m2_brut": 24725,
+      "bolge_ref_m2": 36000,
+      "supheli_dusuk_fiyat": false,
+      "pazarlik_payli": true,
+      "istanbul_pazarlik_payli": false,
+      "kiracili": false,
+      "tahliye_guvencesi": false,
+      "emsal_kira": {
+        "min_kira_tl": 17000,
+        "medyan_kira_tl": 23000,
+        "max_kira_tl": 32000,
+        "ornek_sayisi": 5,
+        "kaynak": "emlakjet",
+        "eslesme_mahalle": "Göksu",
+        "not": "Buca Göksu 2+1 canlı kiralık taraması (5 örnek)",
+        "eslesme_seviyesi": "Mahalle",
+        "mahalle_duzeltmeli": false,
+        "oda_duzeltmeli": false
+      },
+      "gercekci_aylik_kira_tl": 23000,
+      "satici_kira_iddiasi_tl": null,
+      "amortisman_yil": 8.2,
+      "yillik_brut_getiri_pct": 12.3,
+      "bolge_potansiyel": {
+        "yillik_prim_yuzde": 15.0,
+        "prim_kaynagi": "Endeksa Canlı",
+        "potansiyel_rozeti": "Yüksek Potansiyel",
+        "katalizor": "Üçyol–Buca Metro hattı, DEÜ Tınaztepe kampüsü ve yoğun öğrenci/kiracı talebi",
+        "mahalle_m2_ort_tl": 36545,
+        "bolge_iskonto_yuzde": 32.0,
+        "iskonto_kaynagi": "Endeksa Canlı",
+        "toplam_yatirim_gucu_pct": 27.3
+      },
+      "deprem_riski": {
+        "seviye": "yuksek",
+        "etiket": "Yüksek Risk",
+        "renk": "red",
+        "pga_g": 0.446,
+        "pga_kaynagi": "Emlakjet AFAD/PGA",
+        "aciklama": "1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g)",
+        "ceza_puan": -6.0
+      },
+      "kredi_ozeti": {
+        "ltv_band": "%65–%70",
+        "azami_kredi_min_tl": 1460000,
+        "azami_kredi_max_tl": 1575000,
+        "gereken_pesinat_min_tl": 675000,
+        "gereken_pesinat_max_tl": 790000,
+        "tahmini_aylik_taksit_tl": 47059,
+        "kredi_aylik_faiz_orani": 0.0289,
+        "kredi_vade_ay": 120,
+        "kira_karsilama_orani_pct": 48.9,
+        "aylik_net_cepten_cikis_tl": 24059,
+        "enerji_notu": "Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski)"
+      },
+      "skor_detay": {
+        "kira_amortisman": 28.4,
+        "konum_kiralama_hizi": 21.5,
+        "tapu_kredi_enerji": 14.0,
+        "fiziksel_durum_kat": 9.5,
+        "fiyat_piyasa_avantaji": 5.0,
+        "bina_yasi_duzeltme": 0.0,
+        "yakinlik_bonusu": 5.0,
+        "deprem_risk_cezasi": -6.0,
+        "kiracili_cezasi": 0.0
+      },
+      "toplam_puan": 77.4,
+      "artilar": [
+        "Hedef bandında emsal kira (~23,000 TL/ay)",
+        "Çok hızlı brüt amortisman (8.2 yıl / %12.3 getiri)",
+        "Konum avantajı: Üniversite/kampüs yakını, Hastane/sağlık kurumu yakını, Merkezi / toplu ulaşım kolay",
+        "Kat Mülkiyeti tapulu (iskanlı/güvenli)",
+        "Yüksek giriş (rahat erişim, bodrum riski yok)",
+        "İzmir / Salihli–Turgutlu–Manisa Merkez yakınlık bonusu (+5 puan)"
+      ],
+      "eksiler": [
+        "Bina yaşı yüksek (26-30) — banka ekspertiz ve enerji sınıfı sınırı kontrol edilmeli",
+        "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%12.5 pazarlık gerekli"
+      ],
+      "uyarilar": [
+        "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
+      ],
+      "durum_degisimi": "YENI",
+      "fiyat_degisimi_tl": 0,
+      "fiyat_degisimi_yuzde": 0.0,
+      "onceki_fiyat_tl": null,
+      "ilk_gorulme": "2026-12-22T13:45:32",
+      "son_fiyat_dususu_tarihi": null,
+      "son_24_saatte_yeni": true,
+      "son_24_saatte_fiyat_dustu": false
+    },
+    {
+      "portal": "emlakjet",
       "ilan_id": "20224956",
       "baslik": "İstasyonaltı Mah Toki Evlerinde Satılık Zemin Daire",
       "fiyat_tl": 1530000,
@@ -2291,7 +2445,14 @@
       "portallar": [
         "emlakjet"
       ],
-      "alternatif_linkler": [],
+      "alternatif_linkler": [
+        {
+          "portal": "emlakjet",
+          "ilan_id": "20230852",
+          "fiyat_tl": 1530000,
+          "url": "https://www.emlakjet.com/ilan/eymen-emlaktan-istasyonalti-mh-toki-binalarinda-satilik-firsat-daire-20230852"
+        }
+      ],
       "tekil_anahtar": "72f0ee719e",
       "bolge_oncelik": 2,
       "kat_sinifi": "yuksek_giris",

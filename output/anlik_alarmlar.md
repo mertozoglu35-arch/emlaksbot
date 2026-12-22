@@ -114,3 +114,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** NAZİLLİ AHMET ŞENSAN PARKINDAKİ 3+1 EVİMİZ SATILIKTIR — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-nazilli-ahmet-sensan-parkindaki-3-plus1-evimiz-satiliktir-1357820253/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** NAZİLLİ ÇARŞI İÇİ SATILIK 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-nazilli-carsi-ici-satilik-2-plus1-daire-1357804858/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** Ersü'den 2+1 70m2 Halil Rıfat Paşa Caddesi Üzerinde Arakat Daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ersu-den-2-plus1-70m2-halil-rifat-pasa-caddesi-uzerinde-arakat-daire-1357871948/detay)
+
+## [22.12.2026 13:45] — 1 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] İzmir/Buca (Göksu)** — **2,250,000 TL** | **Puan: 77.4/100** | 2+1, 85 m² net, Kat Mülkiyeti | Emsal Kira: ~23,000 TL (8.2 yıl) | [İlana Git](https://www.emlakjet.com/ilan/gercek-ilan-buca-goksu-mahallesi-yuksek-giris-21-satilik-daire-19879751)
