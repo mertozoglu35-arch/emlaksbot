@@ -108,3 +108,9 @@
 ## [21.12.2026 10:45] — E-posta Bildirim Köprüsü (1 Yeni İlan)
 
 - **[YENİ İLAN (Mail) · Sahibinden]** İSTASYONALTI MAH TOKİ EVLERİNDE SATILIK ZEMİN DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-istasyonalti-mah-toki-evlerinde-satilik-zemin-daire-1357695078/detay)
+
+## [22.12.2026 10:45] — E-posta Bildirim Köprüsü (3 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** NAZİLLİ AHMET ŞENSAN PARKINDAKİ 3+1 EVİMİZ SATILIKTIR — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-nazilli-ahmet-sensan-parkindaki-3-plus1-evimiz-satiliktir-1357820253/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** NAZİLLİ ÇARŞI İÇİ SATILIK 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-nazilli-carsi-ici-satilik-2-plus1-daire-1357804858/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Ersü'den 2+1 70m2 Halil Rıfat Paşa Caddesi Üzerinde Arakat Daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ersu-den-2-plus1-70m2-halil-rifat-pasa-caddesi-uzerinde-arakat-daire-1357871948/detay)
