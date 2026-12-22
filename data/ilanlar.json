@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-22T11:15:17",
-  "son_kontrol_zamani": "2026-12-22T11:15:17",
+  "son_guncelleme": "2026-12-22T11:45:03",
+  "son_kontrol_zamani": "2026-12-22T11:45:03",
   "son_degisiklik_zamani": "2026-12-22T11:15:17",
   "toplam_taranan_detay": 317,
   "tekillestirilen_toplam": 285,
@@ -778,6 +778,18 @@
     {
       "il": "Manisa",
       "ilce": "Turgutlu",
+      "mahalle": "Genel",
+      "oda_tipi": "3+1",
+      "min_kira_tl": 16500,
+      "medyan_kira_tl": 26500,
+      "max_kira_tl": 40000,
+      "ornek_sayisi": 16,
+      "kaynak": "emlakjet",
+      "not": "Turgutlu ilçe geneli 3+1 canlı kiralık taraması (16 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
       "oda_tipi": "2+1",
       "min_kira_tl": 13000,
@@ -1218,18 +1230,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Turgutlu",
-      "mahalle": "Genel",
-      "oda_tipi": "3+1",
-      "min_kira_tl": 16500,
-      "medyan_kira_tl": 26500,
-      "max_kira_tl": 40000,
-      "ornek_sayisi": 16,
-      "kaynak": "emlakjet",
-      "not": "Turgutlu ilçe geneli 3+1 canlı kiralık taraması (16 örnek)"
     }
   ],
   "ilanlar": [
@@ -5779,11 +5779,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.481g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-22T11:15:17",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-22T11:15:17",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
