@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-22T13:45:32",
-  "son_kontrol_zamani": "2026-12-22T13:45:32",
+  "son_guncelleme": "2026-12-22T14:15:00",
+  "son_kontrol_zamani": "2026-12-22T14:15:00",
   "son_degisiklik_zamani": "2026-12-22T13:45:32",
   "toplam_taranan_detay": 320,
   "tekillestirilen_toplam": 286,
@@ -790,6 +790,30 @@
     {
       "il": "Manisa",
       "ilce": "Turgutlu",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 20750,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 18,
+      "kaynak": "emlakjet",
+      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (18 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Buca",
+      "mahalle": "Göksu",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 17000,
+      "medyan_kira_tl": 23000,
+      "max_kira_tl": 32000,
+      "ornek_sayisi": 5,
+      "kaynak": "emlakjet",
+      "not": "Buca Göksu 2+1 canlı kiralık taraması (5 örnek)"
+    },
+    {
+      "il": "Manisa",
+      "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
       "oda_tipi": "2+1",
       "min_kira_tl": 13000,
@@ -1230,30 +1254,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Turgutlu",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 20750,
-      "max_kira_tl": 33000,
-      "ornek_sayisi": 18,
-      "kaynak": "emlakjet",
-      "not": "Turgutlu ilçe geneli 2+1 canlı kiralık taraması (18 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Buca",
-      "mahalle": "Göksu",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 17000,
-      "medyan_kira_tl": 23000,
-      "max_kira_tl": 32000,
-      "ornek_sayisi": 5,
-      "kaynak": "emlakjet",
-      "not": "Buca Göksu 2+1 canlı kiralık taraması (5 örnek)"
     }
   ],
   "ilanlar": [
@@ -2403,11 +2403,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-22T13:45:32",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-22T13:45:32",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
