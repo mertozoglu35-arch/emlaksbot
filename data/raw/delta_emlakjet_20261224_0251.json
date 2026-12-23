@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20226762",
+    "baslik": "Acil Satılık! Bahçelievler Fevzi Çakmakta 2+1 Bahçe Katı",
+    "fiyat_tl": 2100000,
+    "il": "İstanbul",
+    "ilce": "Bahçelievler",
+    "mahalle": "Fevzi Çakmak",
+    "oda_sayisi": "2+1",
+    "brut_m2": 85,
+    "net_m2": 80,
+    "bulundugu_kat": "Bahçe Katı",
+    "kat_sayisi": 4,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Hisseli Tapu",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "23 Aralık 2026",
+    "aciklama": "ACİL SATILIK | BAHÇELİEVLER FEVZİ ÇAKMAK’TA 2+1 BAHÇE KATI Fevzi Çakmak Mahallesi 2+1 | Bahçe Katı Kullanışlı ve ferah daire Ulaşım noktalarına yakın Market, okul ve günlük ihtiyaçlara yakın Yatırım ve oturum için değerlendirilebilecek fırsat Konumu ve kullanışlı yapısıyla dikkat çeken 2+1 bahçe katı dairemiz acil olarak satıştadır. Detaylı bilgi ve daireyi yerinde görmek için iletişime geçebilirsiniz.",
+    "url": "https://www.emlakjet.com/ilan/acil-satilik-bahcelievler-fevzi-cakmakta-21-bahce-kati-20226762",
+    "ofis_adi": "ALTIN EMLAK YENİBOSNA",
+    "deprem_pga": 0.367,
+    "endeksa_1y_prim_yuzde": 72.0,
+    "mahalle_m2_ort_tl": 58841,
+    "ilce_m2_ort_tl": 70737,
+    "bolge_iskonto_yuzde": 58.0,
+    "ofis_kimligi": "ofis:altin emlak yenibosna"
+  }
+]
