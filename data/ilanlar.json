@@ -1,11 +1,11 @@
 {
-  "son_guncelleme": "2026-12-23T09:15:45",
-  "son_kontrol_zamani": "2026-12-23T09:15:45",
+  "son_guncelleme": "2026-12-23T09:45:25",
+  "son_kontrol_zamani": "2026-12-23T09:45:25",
   "son_degisiklik_zamani": "2026-12-22T13:45:32",
-  "toplam_taranan_detay": 321,
-  "tekillestirilen_toplam": 286,
+  "toplam_taranan_detay": 326,
+  "tekillestirilen_toplam": 289,
   "uygun_ilan_sayisi": 88,
-  "elenen_ilan_sayisi": 198,
+  "elenen_ilan_sayisi": 201,
   "emsal_kiralar": [
     {
       "il": "İzmir",
