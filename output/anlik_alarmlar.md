@@ -118,3 +118,13 @@
 ## [22.12.2026 13:45] — 1 Yeni Alarm Yakalandı
 
 - **[YENİ İLAN] İzmir/Buca (Göksu)** — **2,250,000 TL** | **Puan: 77.4/100** | 2+1, 85 m² net, Kat Mülkiyeti | Emsal Kira: ~23,000 TL (8.2 yıl) | [İlana Git](https://www.emlakjet.com/ilan/gercek-ilan-buca-goksu-mahallesi-yuksek-giris-21-satilik-daire-19879751)
+
+## [23.12.2026 10:45] — E-posta Bildirim Köprüsü (7 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** çarşı merkesinde 2+1 doğalgazlı — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-carsi-merkesinde-2-plus1-dogalgazli-1358099106/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** AĞABEY DEN MUSTAFA KEMAL MAHALLESİNDE SATILIK FIRSAT DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-agabey-den-mustafa-kemal-mahallesinde-satilik-firsat-daire-1357957102/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ATATÜRK MAHALLESİNDE YATIRIMA UYGUN 30.000 KİRA GARANTİLİ 2+1 — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ataturk-mahallesinde-yatirima-uygun-30.000-kira-garantili-2-plus1-1358030208/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** EŞREFPAŞA ATİLLA MAH.ACİL SATILIK ARA KAT DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-esrefpasa-atilla-mah.acil-satilik-ara-kat-daire-1358029620/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Site İçerisinde 2+1 Açık Mutfak Satılıı Daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-site-icerisinde-2-plus1-acik-mutfak-satilii-daire-1358065257/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** AYDIN NAZİLLİ İSABEYLİDE EŞYALI 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-aydin-nazilli-isabeylide-esyali-2-plus1-daire-1358054828/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** SAHİBİNDEN GENİŞ TEMİZ 1+1 — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sahibinden-genis-temiz-1-plus1-1358021211/detay)
