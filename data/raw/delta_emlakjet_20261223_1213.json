@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20234307",
+    "baslik": "Mertcan'dan Soğanlık Yeni Mah. Metroya 10dk Yürüme 1+1 Daire",
+    "fiyat_tl": 2149000,
+    "il": "İstanbul",
+    "ilce": "Kartal",
+    "mahalle": "Soğanlık Yeni",
+    "oda_sayisi": "1+1",
+    "brut_m2": 54,
+    "net_m2": 39,
+    "bulundugu_kat": "Yüksek Giriş",
+    "kat_sayisi": 6,
+    "bina_yasi": "26-30",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Tapu Kaydı Yok",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "23 Aralık 2026",
+    "aciklama": "MERTCAN EMLAK'TAN - SOĞANLIK YENİ MAHALLE - - YÜKSEK GİRİŞ KAT 1+1 DAİRE - TOPLAM ARSA 278 M2 8 M2 ARSA PAYI BULUNMAKTADIR -KİRACI 21.000 ÖDEMEKTE OLUP RANDEVU İLE GÖSTERİLMEKTEDİR- DAİREMİZİN ÖZELLİKLERİ : ISICAM ,KARTONPİYERLİ ,SATEN ALÇI , SATEN BOYALI , PVC DOĞRAMALIDIR. İÇ KAPILARI AMERİKAN PANEL , DIŞ KAPI ÇELİKTİR. ODALARIN ZEMİNİ LAMİNANT , ISLAK ZEMİNLER SERAMİKTİR. AÇIK OTOPARK MEVCUTTUR. KONUM ÖZELLİKLERİ : - İETT, MİNİBÜS VE TOPLU TAŞIMA ARAÇLARINA : YÜRÜME 7 DK - - MARKET , FIRIN VE KASAP GİBİ GÜNLÜK İHTİYAÇLARINIZA : YÜRÜME 5 DK - - AİLE SAĞLIĞI MERKEZİ - ECZANE : YÜRÜME 5 DK - - İBB EK HİZMET BİNASI İETT DURAĞINA : YÜRÜME 7 DK - - SOĞANLIK METRO DURAĞINA : YÜRÜME 11 DK - ID: 11651",
+    "url": "https://www.emlakjet.com/ilan/mertcan-dan-soganlik-yeni-mah-metroya-10dk-yurume-11-daire-20234307",
+    "ofis_adi": "Mertcan Emlak",
+    "deprem_pga": 0.406,
+    "endeksa_1y_prim_yuzde": 20.0,
+    "mahalle_m2_ort_tl": 85980,
+    "ilce_m2_ort_tl": 87294,
+    "bolge_iskonto_yuzde": 54.0,
+    "ofis_kimligi": "ofis:mertcan emlak"
+  }
+]
