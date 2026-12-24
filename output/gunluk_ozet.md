@@ -1,8 +1,8 @@
 # İzmir, Ege & İstanbul Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 24.12.2026 12:15
+- **Tarama Tarihi:** 24.12.2026 16:15
 - **Bütçe Limiti (`config.json`):** Ege ≤ **2,250,000 TL** | İstanbul ≤ **2,500,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
-- **Canlı Veri Özeti:** 3 portal taraması → **334 canlı detay sayfası** → **292 tekilleştirilmiş ilan** → **88 kriter içi fırsat** | **204 elenen riskli/uygunsuz ilan**
+- **Canlı Veri Özeti:** 3 portal taraması → **337 canlı detay sayfası** → **293 tekilleştirilmiş ilan** → **88 kriter içi fırsat** | **205 elenen riskli/uygunsuz ilan**
 - **Öne Çıkanlar:** **13 adet 75+ puanlı** ilan | **0 yeni düşen** | **1 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
@@ -12,7 +12,7 @@
 - **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.
 
 ## Fiyatı Kırılan İlanlar
-- **İzmir/Karabağlar Çalıkuşu** — 1,480,000 TL (-15,000 TL düşüş) | Puan: **63.0** | [İlan Linki](https://www.emlakjet.com/ilan/h-s-gayrimenkul-den-cadde-ustunde-21-kat-mulkiyetli-daire-20197697)
+- **Manisa/Akhisar Atatürk** — 2,050,000 TL (-135,000 TL düşüş) | Puan: **71.0** | [İlan Linki](https://www.emlakjet.com/ilan/manisa-akhisar-efem-gayrimenkulden-arakat-firsat-satilik-daire-19972200)
 
 ## En Yüksek Puanlı İlk 10 Fırsat Karşılaştırma Tablosu
 
@@ -302,9 +302,9 @@
 | Emlakjet | İzmir/Aliağa (Yeni) | 2,200,000 | Stüdyo(1+0) / 33 m² | Kat Mülkiyeti / 1.Kat | Stüdyo / 1+0 daire elendi |
 | Emlakjet | İzmir/Buca (Kozağaç) | 2,100,000 | 1+1 / 40 m² | Kat Mülkiyeti / 3.Kat | 1+1 net alan yetersiz (40 m² < 55 m²) |
 | Emlakjet | İzmir/Buca (Adatepe) | 1,400,000 | 1+1 / 45 m² | Kat İrtifakı / Düz Giriş (Zemin) | 1+1 net alan yetersiz (45 m² < 55 m²) |
-| Emlakjet | İzmir/Menemen (İnönü) | 2,250,000 | 1+1 / 40 m² | Kat İrtifakı / 3.Kat | 1+1 net alan yetersiz (40 m² < 55 m²) |
+| Emlakjet | İzmir/Menemen (İnönü) | 2,070,000 | 1+1 / 40 m² | Kat İrtifakı / 2.Kat | 1+1 net alan yetersiz (40 m² < 55 m²) ; Bina yapım aşamasında (oturuma hazır değil) |
 | Emlakjet | İzmir/Menemen (85.yıl Cumhuriyet) | 2,250,000 | 1+1 / 40 m² | Kat Mülkiyeti / 2.Kat | 1+1 net alan yetersiz (40 m² < 55 m²) |
-| Emlakjet | İzmir/Menemen (İnönü) | 2,200,000 | 1+1 / 30 m² | Kat İrtifakı / 3.Kat | 1+1 net alan yetersiz (30 m² < 55 m²) ; Bina yapım aşamasında (oturuma hazır değil) |
+| Emlakjet | İzmir/Menemen (İnönü) | 2,000,000 | 1+1 / 33 m² | Kat İrtifakı / Düz Giriş (Zemin) | 1+1 net alan yetersiz (33 m² < 55 m²) |
 | Emlakjet | Manisa/Salihli (Gaziler) | 2,125,000 | 1+1 / 50 m² | Kat Mülkiyeti / 2.Kat | 1+1 net alan yetersiz (50 m² < 55 m²) |
 | Emlakjet | Manisa/Salihli (Gaziler) | 2,050,000 | 1+1 / 45 m² | Kat Mülkiyeti / 2.Kat | 1+1 net alan yetersiz (45 m² < 55 m²) |
 | Emlakjet | Manisa/Saruhanlı (Cengiz Topel) | 2,100,000 | 1+1 / 50 m² | Kat İrtifakı / Çatı Katı | 1+1 net alan yetersiz (50 m² < 55 m²) ; Konut kredisine uygun değil |
@@ -383,3 +383,4 @@
 | Sahibinden | Manisa/Ahmetli (Altıeylül) | 1,700,000 | 3+1 / 149 m² | Kat İrtifakı / 2. Kat | Kaba inşaat / yapım aşamasında (oturuma hazır değil) ; Bina yapım aşamasında (oturuma hazır değil) |
 | Sahibinden | İzmir/Buca (Adatepe) | 1,510,000 | 2+1 / 90 m² | Kat İrtifakı / 2. Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili') ; Anti-yem: Genç bina (0 yaş) piyasa ort. %61 altında ve somut daire bilgisi yetersiz/çelişkili |
 | Sahibinden | İzmir/Buca (Atatürk) | 1,750,000 | 2+1 / 70 m² | Kat Mülkiyeti / 2. Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili') |
+| Emlakjet | İzmir/Buca (Şirinkapı) | 3,600,000 | 1+1 / 48 m² | Kat İrtifakı / Yüksek Giriş | Bütçe üstü (3,600,000 TL > 2,250,000 TL) ; 1+1 net alan yetersiz (48 m² < 55 m²) |

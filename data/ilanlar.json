@@ -1,11 +1,11 @@
 {
-  "son_guncelleme": "2026-12-24T15:45:47",
-  "son_kontrol_zamani": "2026-12-24T15:45:47",
-  "son_degisiklik_zamani": "2026-12-24T12:15:45",
-  "toplam_taranan_detay": 334,
-  "tekillestirilen_toplam": 292,
+  "son_guncelleme": "2026-12-24T16:15:27",
+  "son_kontrol_zamani": "2026-12-24T16:15:27",
+  "son_degisiklik_zamani": "2026-12-24T16:15:27",
+  "toplam_taranan_detay": 337,
+  "tekillestirilen_toplam": 293,
   "uygun_ilan_sayisi": 88,
-  "elenen_ilan_sayisi": 204,
+  "elenen_ilan_sayisi": 205,
   "emsal_kiralar": [
     {
       "il": "İzmir",
@@ -4070,7 +4070,7 @@
       "portal": "emlakjet",
       "ilan_id": "19972200",
       "baslik": "Manisa Akhisar Efem Gayrimenkulden Arakat Fırsat Satılık Daire!!",
-      "fiyat_tl": 2185000,
+      "fiyat_tl": 2050000,
       "il": "Manisa",
       "ilce": "Akhisar",
       "mahalle": "Atatürk",
@@ -4086,7 +4086,7 @@
       "esyali": "Eşyasız",
       "kullanim_durumu": "Boş",
       "aidat": null,
-      "ilan_tarihi": "30 Kasım 2026",
+      "ilan_tarihi": "24 Aralık 2026",
       "aciklama": "◄3+1► ◄115 M2 ► ◄DAİREMİZ PRESTİJ CADDESİ VE GÖLETE YAKINDIR► ◄DAİREMİZ 14 YILLIKTIR► ◄ ISI&SES YALITIMI ► ◄ İZMİR-İSTANBUL ANAYOLUNA YAKIN ► KİRA GELİRİ YÜKSEK BÖLGEDE , SOSYAL AKTİVİTELERE YAKIN KONUMDADIR. ■TAPU ve KREDİ İŞLEMLERİNİZ PROFESYONEL FİNANSÖR EKİBİMİZ TARAFINDAN TAKİP EDİLMEKTEDİR. ■OFİS ADRESİ: HİLALİYE CAD NO:108/E AKHİSAR/MANİSA ■ RANDEVU ALINMASI DURUMUNDA PAZAR GÜNLERİ DE HİZMET VERMEKTEYİZ ■ İLETİŞİM ORHUN ÇİMEN Ara EİDS ONAYLI İLAN Taşınmaz Ticareti Yetki Belgesi: 3402065 GÜNGÖREN/İSTANBUL Taşınmaz Ticareti Yetki Belgesi:4500876 AKHİSAR/MANİSA EFEM GAYRİMENKUL Ailesi Olarak Sizlere Daha İyi Hizmet Sunabilmek İçin Çok Çalışıyoruz ... SİZE DAHA İYİ HİZMET VEREBİLMEMİZ İÇİN EKRANIN SAĞ ÜST KÖŞESİNDEKİ İLAN NO'SUNU SÖYLEMENİZ YETERLİ...",
       "url": "https://www.emlakjet.com/ilan/manisa-akhisar-efem-gayrimenkulden-arakat-firsat-satilik-daire-19972200",
       "ofis_adi": "Efem Gayrimenkul",
@@ -4094,7 +4094,7 @@
       "endeksa_1y_prim_yuzde": 24.0,
       "mahalle_m2_ort_tl": 36885,
       "ilce_m2_ort_tl": 29663,
-      "bolge_iskonto_yuzde": 51.0,
+      "bolge_iskonto_yuzde": 54.0,
       "ofis_kimligi": "ofis:efem gayrimenkul",
       "portallar": [
         "emlakjet"
@@ -4105,7 +4105,7 @@
       "kat_sinifi": "ara_kat",
       "kat_etiketi": "2. Kat (Ara Kat)",
       "bina_yasi_sayisal": 13,
-      "fiyat_m2_brut": 18208,
+      "fiyat_m2_brut": 17083,
       "bolge_ref_m2": 23000,
       "supheli_dusuk_fiyat": false,
       "pazarlik_payli": true,
@@ -4126,17 +4126,17 @@
       },
       "gercekci_aylik_kira_tl": 22500,
       "satici_kira_iddiasi_tl": null,
-      "amortisman_yil": 8.1,
-      "yillik_brut_getiri_pct": 12.4,
+      "amortisman_yil": 7.6,
+      "yillik_brut_getiri_pct": 13.2,
       "bolge_potansiyel": {
         "yillik_prim_yuzde": 24.0,
         "prim_kaynagi": "Endeksa Canlı",
         "potansiyel_rozeti": "Dengeli",
         "katalizor": "Akhisar OSB ve İzmir–İstanbul otoyol bağlantısı",
         "mahalle_m2_ort_tl": 36885,
-        "bolge_iskonto_yuzde": 51.0,
+        "bolge_iskonto_yuzde": 54.0,
         "iskonto_kaynagi": "Endeksa Canlı",
-        "toplam_yatirim_gucu_pct": 36.4
+        "toplam_yatirim_gucu_pct": 37.2
       },
       "deprem_riski": {
         "seviye": "orta",
@@ -4149,15 +4149,15 @@
       },
       "kredi_ozeti": {
         "ltv_band": "%75–%80",
-        "azami_kredi_min_tl": 1640000,
-        "azami_kredi_max_tl": 1750000,
-        "gereken_pesinat_min_tl": 435000,
-        "gereken_pesinat_max_tl": 545000,
-        "tahmini_aylik_taksit_tl": 52287,
+        "azami_kredi_min_tl": 1540000,
+        "azami_kredi_max_tl": 1640000,
+        "gereken_pesinat_min_tl": 410000,
+        "gereken_pesinat_max_tl": 510000,
+        "tahmini_aylik_taksit_tl": 49001,
         "kredi_aylik_faiz_orani": 0.0289,
         "kredi_vade_ay": 120,
-        "kira_karsilama_orani_pct": 43.0,
-        "aylik_net_cepten_cikis_tl": 29787,
+        "kira_karsilama_orani_pct": 45.9,
+        "aylik_net_cepten_cikis_tl": 26501,
         "enerji_notu": "2010+ Bina / C Enerji Sınıfı Potansiyeli (%75–%80 Kredi Bandı)"
       },
       "skor_detay": {
@@ -4175,24 +4175,24 @@
       "artilar": [
         "Genç bina bonusu (+8 puan · 0–15 yaş: yüksek kredi, C+ enerji sınıfı ve düşük masraf)",
         "Hedef bandında emsal kira (~22,500 TL/ay)",
-        "Çok hızlı brüt amortisman (8.1 yıl / %12.4 getiri)",
+        "Çok hızlı brüt amortisman (7.6 yıl / %13.2 getiri)",
         "2010 sonrası bina (11-15) — yüksek kredi oranı potansiyeli",
         "Tercih edilen kat (2. Kat (Ara Kat))"
       ],
       "eksiler": [
         "Kat İrtifakı tapulu — iskan ve mesken niteliği mutlaka teyit edilmeli",
         "Doğalgaz/kombi aktif değil (Isıtma Yok)",
-        "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%9.2 pazarlık gerekli"
+        "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%2.5 pazarlık gerekli"
       ],
       "uyarilar": [],
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "fiyat_degisimi_tl": 0,
-      "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 0.0,
-      "onceki_fiyat_tl": null,
-      "son_fiyat_dususu_tarihi": null,
+      "fiyat_degisimi_tl": -135000,
+      "durum_degisimi": "FIYAT_DUSTU",
+      "fiyat_degisimi_yuzde": 6.2,
+      "onceki_fiyat_tl": 2185000,
+      "son_fiyat_dususu_tarihi": "2026-12-24T16:15:27",
       "son_24_saatte_yeni": false,
-      "son_24_saatte_fiyat_dustu": false
+      "son_24_saatte_fiyat_dustu": true
     },
     {
       "portal": "emlakjet",
