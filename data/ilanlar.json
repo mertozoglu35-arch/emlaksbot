@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-24T12:15:45",
-  "son_kontrol_zamani": "2026-12-24T12:15:45",
+  "son_guncelleme": "2026-12-24T12:45:41",
+  "son_kontrol_zamani": "2026-12-24T12:45:41",
   "son_degisiklik_zamani": "2026-12-24T12:15:45",
   "toplam_taranan_detay": 334,
   "tekillestirilen_toplam": 292,
@@ -7097,7 +7097,7 @@
       ],
       "ilk_gorulme": "2026-12-12T20:27:12",
       "fiyat_degisimi_tl": -15000,
-      "durum_degisimi": "FIYAT_DUSTU",
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 1.0,
       "onceki_fiyat_tl": 1495000,
       "son_fiyat_dususu_tarihi": "2026-12-24T12:15:45",
