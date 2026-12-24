@@ -128,3 +128,14 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** Site İçerisinde 2+1 Açık Mutfak Satılıı Daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-site-icerisinde-2-plus1-acik-mutfak-satilii-daire-1358065257/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** AYDIN NAZİLLİ İSABEYLİDE EŞYALI 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-aydin-nazilli-isabeylide-esyali-2-plus1-daire-1358054828/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** SAHİBİNDEN GENİŞ TEMİZ 1+1 — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sahibinden-genis-temiz-1-plus1-1358021211/detay)
+
+## [24.12.2026 10:45] — E-posta Bildirim Köprüsü (8 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** Migrosun altında 2+1 hesaplı daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-migrosun-altinda-2-plus1-hesapli-daire-1358315569/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** "PALMİYE" GAYRIMENKÜL'DEN SATILIK SIFIR 1+1 DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-palmiye-gayrimenkul-den-satilik-sifir-1-plus1-daire-1358231211/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** RESA GAYRİMENKUL'DEN TURGUTALP PAZARYERİ KARŞISI 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-resa-gayrimenkul-den-turgutalp-pazaryeri-karsisi-2-plus1-daire-1358221795/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ŞEHİTLER MAH 2+1 FULL STANDART ZEMİN KAT — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sehitler-mah-2-plus1-full-standart-zemin-kat-1358186113/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** SÜMER MAHALLESİNDE SATILIK FULL EŞYALI 1+1 DAİRE! — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sumer-mahallesinde-satilik-full-esyali-1-plus1-daire-1358316153/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** PUSULA'DAN HASANEFENDİ MAH. 2+1 FIRSAT DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-pusula-dan-hasanefendi-mah-2-plus1-firsat-daire-1358273450/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** KARAÇAYDA EŞYALI 2+1 SATILIK DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-karacayda-esyali-2-plus1-satilik-daire-1358168434/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** GERÇEK İLAN ACİL SATILIK 2+1 KAPALI MUTFAK — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-gercek-ilan-acil-satilik-2-plus1-kapali-mutfak-1358202242/detay)
