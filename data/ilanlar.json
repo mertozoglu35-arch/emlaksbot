@@ -1,11 +1,11 @@
 {
-  "son_guncelleme": "2026-12-24T17:15:05",
-  "son_kontrol_zamani": "2026-12-24T17:15:05",
-  "son_degisiklik_zamani": "2026-12-24T16:15:27",
-  "toplam_taranan_detay": 337,
-  "tekillestirilen_toplam": 293,
+  "son_guncelleme": "2026-12-24T17:45:14",
+  "son_kontrol_zamani": "2026-12-24T17:45:14",
+  "son_degisiklik_zamani": "2026-12-24T17:45:14",
+  "toplam_taranan_detay": 339,
+  "tekillestirilen_toplam": 295,
   "uygun_ilan_sayisi": 88,
-  "elenen_ilan_sayisi": 205,
+  "elenen_ilan_sayisi": 207,
   "emsal_kiralar": [
     {
       "il": "İzmir",
@@ -6977,7 +6977,7 @@
       "portal": "emlakjet",
       "ilan_id": "20197697",
       "baslik": "H-s Gayrimenkul'den Cadde Üstünde 2+1 Kat Mülkiyetli Daire",
-      "fiyat_tl": 1480000,
+      "fiyat_tl": 1450000,
       "il": "İzmir",
       "ilce": "Karabağlar",
       "mahalle": "Çalıkuşu",
@@ -7001,7 +7001,7 @@
       "endeksa_1y_prim_yuzde": 6.7,
       "mahalle_m2_ort_tl": 38471,
       "ilce_m2_ort_tl": 44031,
-      "bolge_iskonto_yuzde": 44.0,
+      "bolge_iskonto_yuzde": 45.0,
       "ofis_kimligi": "ofis:h s gayrimenkul",
       "portallar": [
         "emlakjet"
@@ -7012,7 +7012,7 @@
       "kat_sinifi": "son_kat",
       "kat_etiketi": "4. Kat (Son Kat)",
       "bina_yasi_sayisal": 31,
-      "fiyat_m2_brut": 21449,
+      "fiyat_m2_brut": 21014,
       "bolge_ref_m2": 32000,
       "supheli_dusuk_fiyat": false,
       "pazarlik_payli": false,
@@ -7033,17 +7033,17 @@
       },
       "gercekci_aylik_kira_tl": 20000,
       "satici_kira_iddiasi_tl": null,
-      "amortisman_yil": 6.2,
-      "yillik_brut_getiri_pct": 16.2,
+      "amortisman_yil": 6.0,
+      "yillik_brut_getiri_pct": 16.6,
       "bolge_potansiyel": {
         "yillik_prim_yuzde": 6.7,
         "prim_kaynagi": "Endeksa Canlı",
         "potansiyel_rozeti": "Sınırlı",
         "katalizor": "Merkezi ulaşım, hastane yakını ve kentsel dönüşüm beklentisi",
         "mahalle_m2_ort_tl": 38471,
-        "bolge_iskonto_yuzde": 44.0,
+        "bolge_iskonto_yuzde": 45.0,
         "iskonto_kaynagi": "Endeksa Canlı",
-        "toplam_yatirim_gucu_pct": 22.9
+        "toplam_yatirim_gucu_pct": 23.3
       },
       "deprem_riski": {
         "seviye": "yuksek",
@@ -7056,15 +7056,15 @@
       },
       "kredi_ozeti": {
         "ltv_band": "%65–%70",
-        "azami_kredi_min_tl": 960000,
-        "azami_kredi_max_tl": 1035000,
-        "gereken_pesinat_min_tl": 445000,
-        "gereken_pesinat_max_tl": 520000,
-        "tahmini_aylik_taksit_tl": 30924,
+        "azami_kredi_min_tl": 940000,
+        "azami_kredi_max_tl": 1015000,
+        "gereken_pesinat_min_tl": 435000,
+        "gereken_pesinat_max_tl": 510000,
+        "tahmini_aylik_taksit_tl": 30327,
         "kredi_aylik_faiz_orani": 0.0289,
         "kredi_vade_ay": 120,
-        "kira_karsilama_orani_pct": 64.7,
-        "aylik_net_cepten_cikis_tl": 10924,
+        "kira_karsilama_orani_pct": 65.9,
+        "aylik_net_cepten_cikis_tl": 10327,
         "enerji_notu": "Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski)"
       },
       "skor_detay": {
@@ -7081,10 +7081,10 @@
       "toplam_puan": 63.0,
       "artilar": [
         "Hedef bandında emsal kira (~20,000 TL/ay)",
-        "Çok hızlı brüt amortisman (6.2 yıl / %16.2 getiri)",
+        "Çok hızlı brüt amortisman (6.0 yıl / %16.6 getiri)",
         "Konum avantajı: Üniversite/kampüs yakını, Ana cadde/meydan/ulaşım lokasyonu, Merkezi / toplu ulaşım kolay",
         "Kat Mülkiyeti tapulu (iskanlı/güvenli)",
-        "Öncelikli bütçe bandında (≤ 1.500.000 TL: 1,480,000 TL)",
+        "Öncelikli bütçe bandında (≤ 1.500.000 TL: 1,450,000 TL)",
         "İzmir / Salihli–Turgutlu–Manisa Merkez yakınlık bonusu (+5 puan)"
       ],
       "eksiler": [
@@ -7096,11 +7096,11 @@
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
       "ilk_gorulme": "2026-12-12T20:27:12",
-      "fiyat_degisimi_tl": -15000,
-      "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 1.0,
-      "onceki_fiyat_tl": 1495000,
-      "son_fiyat_dususu_tarihi": "2026-12-24T12:15:45",
+      "fiyat_degisimi_tl": -30000,
+      "durum_degisimi": "FIYAT_DUSTU",
+      "fiyat_degisimi_yuzde": 2.0,
+      "onceki_fiyat_tl": 1480000,
+      "son_fiyat_dususu_tarihi": "2026-12-24T17:45:14",
       "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": true
     },
