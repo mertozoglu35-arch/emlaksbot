@@ -139,3 +139,11 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** PUSULA'DAN HASANEFENDİ MAH. 2+1 FIRSAT DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-pusula-dan-hasanefendi-mah-2-plus1-firsat-daire-1358273450/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** KARAÇAYDA EŞYALI 2+1 SATILIK DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-karacayda-esyali-2-plus1-satilik-daire-1358168434/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** GERÇEK İLAN ACİL SATILIK 2+1 KAPALI MUTFAK — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-gercek-ilan-acil-satilik-2-plus1-kapali-mutfak-1358202242/detay)
+
+## [25.12.2026 10:44] — E-posta Bildirim Köprüsü (5 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** SART KONUTLARDA 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sart-konutlarda-2-plus1-daire-1358462779/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ERTAŞ EMLAK'TAN ÖĞRETMENEVİ YAKINI 2+1 ZEMİN KAT DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ertas-emlak-tan-ogretmenevi-yakini-2-plus1-zemin-kat-daire-1358327860/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** BAYRAKLI ALPASLAN DA AÇIK MUTFAK 2+1 SATILIK DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-bayrakli-alpaslan-da-acik-mutfak-2-plus1-satilik-daire-1358418584/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** HAFTASONUNA ÖZEL! 1+1 ARAKAT EŞYALI KİRA GARANTİLİ GENİŞ DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-haftasonuna-ozel-1-plus1-arakat-esyali-kira-garantili-genis-daire-1358412544/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** NURFEN'DEN CADDE YANI GİRİŞ KAT BAKIMLI 2+1 SATILIK DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-nurfen-den-cadde-yani-giris-kat-bakimli-2-plus1-satilik-daire-1358338854/detay)
