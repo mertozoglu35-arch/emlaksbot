@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-25T09:45:24",
-  "son_kontrol_zamani": "2026-12-25T09:45:24",
+  "son_guncelleme": "2026-12-25T10:14:59",
+  "son_kontrol_zamani": "2026-12-25T10:14:59",
   "son_degisiklik_zamani": "2026-12-25T09:45:24",
   "toplam_taranan_detay": 346,
   "tekillestirilen_toplam": 300,
@@ -813,6 +813,18 @@
     },
     {
       "il": "Manisa",
+      "ilce": "Şehzadeler",
+      "mahalle": "Şehitler",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 18000,
+      "medyan_kira_tl": 21500,
+      "max_kira_tl": 25000,
+      "ornek_sayisi": 2,
+      "kaynak": "emlakjet",
+      "not": "Şehzadeler Şehitler 2+1 canlı kiralık taraması (2 örnek)"
+    },
+    {
+      "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
       "oda_tipi": "2+1",
@@ -1254,18 +1266,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Şehzadeler",
-      "mahalle": "Şehitler",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 18000,
-      "medyan_kira_tl": 21500,
-      "max_kira_tl": 25000,
-      "ornek_sayisi": 2,
-      "kaynak": "emlakjet",
-      "not": "Şehzadeler Şehitler 2+1 canlı kiralık taraması (2 örnek)"
     }
   ],
   "ilanlar": [
@@ -11080,11 +11080,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.476g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-25T09:45:24",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-25T09:45:24",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
