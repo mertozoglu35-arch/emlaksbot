@@ -1,0 +1,14 @@
+[
+  {
+    "il": "Manisa",
+    "ilce": "Salihli",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 12000,
+    "medyan_kira_tl": 24000,
+    "max_kira_tl": 35000,
+    "ornek_sayisi": 18,
+    "kaynak": "emlakjet",
+    "not": "Salihli ilçe geneli 2+1 canlı kiralık taraması (18 örnek)"
+  }
+]

@@ -1,8 +1,8 @@
 # İzmir, Ege & İstanbul Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 25.12.2026 13:15
+- **Tarama Tarihi:** 25.12.2026 13:45
 - **Bütçe Limiti (`config.json`):** Ege ≤ **2,250,000 TL** | İstanbul ≤ **2,500,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
-- **Canlı Veri Özeti:** 3 portal taraması → **349 canlı detay sayfası** → **302 tekilleştirilmiş ilan** → **90 kriter içi fırsat** | **212 elenen riskli/uygunsuz ilan**
+- **Canlı Veri Özeti:** 3 portal taraması → **350 canlı detay sayfası** → **303 tekilleştirilmiş ilan** → **91 kriter içi fırsat** | **212 elenen riskli/uygunsuz ilan**
 - **Öne Çıkanlar:** **14 adet 75+ puanlı** ilan | **1 yeni düşen** | **0 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
@@ -361,7 +361,7 @@
 | Emlakjet | İstanbul/Kartal (Soğanlık Yeni) | 2,149,000 | 1+1 / 39 m² | Tapu Kaydı Yok / Yüksek Giriş | 1+1 net alan yetersiz (39 m² < 55 m²) ; Konut kredisine uygun değil ; İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Tapu Kaydı Yok) ; İstanbul deprem kalkanı: 1999 öncesi (28 yaş > 25) bina otomatik elendi |
 | Emlakjet | İzmir/Menemen (85.yıl Cumhuriyet) | 2,250,000 | 1+1 / 35 m² | Kat İrtifakı / 3.Kat | 1+1 net alan yetersiz (35 m² < 55 m²) ; Konut kredisine uygun değil |
 | Emlakjet | İstanbul/Beylikdüzü (Kavaklı) | 2,200,000 | 2+1 / 140 m² | Tapu Kaydı Yok / Bahçe Katı | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Tapu Kaydı Yok) ; Anti-yem: Genç bina (8 yaş) piyasa ort. %65 altında ve somut daire bilgisi yetersiz/çelişkili |
-| Emlakjet | İstanbul/Bahçelievler (Fevzi Çakmak) | 2,100,000 | 2+1 / 80 m² | Hisseli Tapu / Bahçe Katı | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Hisseli Tapu) ; Yasaklı tapu türü: hisseli tapu ; İstanbul deprem kalkanı: 1999 öncesi (31 yaş > 25) bina otomatik elendi |
+| Emlakjet | İstanbul/Bahçelievler (Fevzi Çakmak) | 2,000,000 | 2+1 / 80 m² | Hisseli Tapu / Bahçe Katı | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Hisseli Tapu) ; Yasaklı tapu türü: hisseli tapu ; İstanbul deprem kalkanı: 1999 öncesi (31 yaş > 25) bina otomatik elendi |
 | Emlakjet | İstanbul/Beylikdüzü (Cumhuriyet) | 1,400,000 | 1+1 / 75 m² | Kat Mülkiyeti / 3.Kat | Yem / Peşinat Şüphesi (İstanbul 1 yaş bina m² ortalamasının %71 altında: 17,500 vs 60,083 TL/m²) ; Anti-yem: Genç bina (1 yaş) piyasa ort. %60 altında ve somut daire bilgisi yetersiz/çelişkili ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu) piyasa ortalamasının %40+ altında 5 adet ilan girmiş |
 | Emlakjet | İzmir/Konak (Barbaros) | 2,150,000 | 2+1 / 70 m² | Kat Mülkiyeti / Kot 1 (-1).Kat | Bodrum / Giriş Altı Kot kat elendi (Kot 1 (-1).Kat) |
 | Emlakjet | İstanbul/Beylikdüzü (Beylikdüzü OSB) | 1,560,000 | 2+1 / 95 m² | Kat Mülkiyeti / 1.Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('finans ekibimiz') ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu) piyasa ortalamasının %40+ altında 5 adet ilan girmiş |
