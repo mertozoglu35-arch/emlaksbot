@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20240963",
+    "baslik": "Müslüm Emlaktan Avcıların En Kelepir Yatırımlık 3+1 Bahçe Katı",
+    "fiyat_tl": 1890000,
+    "il": "İstanbul",
+    "ilce": "Avcılar",
+    "mahalle": "Cihangir",
+    "oda_sayisi": "3+1",
+    "brut_m2": 110,
+    "net_m2": 100,
+    "bulundugu_kat": "Bahçe Katı",
+    "kat_sayisi": 3,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "25 Aralık 2026",
+    "aciklama": "Avcılar Cihangir Mahallesinin nezih sokağında yer bahçe katı 3+1 dairemiz satılıktır. Dairemiz, ayrı mutfak olup, daireden bahçeye açılan kapıyla geniş ve rahat bahçe kullanım alanına sahiptir. Konut kredisine uygundur. Lokasyon olarak cihangirde yer alan dairemiz minibüs ve belediye otobüs duraklarına 5 dk dır. Bölgedeki emsallerinin çok altında bir dairedir. Hem düzenli gelir arayan yatırımcılar hem de bir evim olsun fırsatını değerlendirmek isteyenler için kaçırılmayacak bir portföydür.",
+    "url": "https://www.emlakjet.com/ilan/muslum-emlaktan-avcilarin-en-kelepir-yatirimlik-31-bahce-kati-20240963",
+    "ofis_adi": "Müslüm Emlak",
+    "deprem_pga": 0.577,
+    "endeksa_1y_prim_yuzde": 34.0,
+    "mahalle_m2_ort_tl": 48946,
+    "ilce_m2_ort_tl": 58422,
+    "bolge_iskonto_yuzde": 65.0,
+    "ofis_kimligi": "ofis:muslum emlak"
+  }
+]
