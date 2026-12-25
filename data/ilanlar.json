@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-25T16:15:23",
-  "son_kontrol_zamani": "2026-12-25T16:15:23",
+  "son_guncelleme": "2026-12-25T16:44:52",
+  "son_kontrol_zamani": "2026-12-25T16:44:52",
   "son_degisiklik_zamani": "2026-12-25T13:45:58",
   "toplam_taranan_detay": 353,
   "tekillestirilen_toplam": 305,
@@ -4352,13 +4352,13 @@
       ],
       "uyarilar": [],
       "ilk_gorulme": "2026-12-12T20:48:22",
-      "fiyat_degisimi_tl": -135000,
+      "fiyat_degisimi_tl": 0,
       "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 6.2,
-      "onceki_fiyat_tl": 2185000,
+      "fiyat_degisimi_yuzde": 0.0,
+      "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": "2026-12-24T16:15:27",
       "son_24_saatte_yeni": false,
-      "son_24_saatte_fiyat_dustu": true
+      "son_24_saatte_fiyat_dustu": false
     },
     {
       "portal": "emlakjet",
