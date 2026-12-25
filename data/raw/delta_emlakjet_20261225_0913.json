@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20241290",
+    "baslik": "Mehmet Akifte Satılık Güney Cepe 1-1 Ara Kat Daire",
+    "fiyat_tl": 1629000,
+    "il": "İstanbul",
+    "ilce": "Küçükçekmece",
+    "mahalle": "Mehmet Akif",
+    "oda_sayisi": "1+1",
+    "brut_m2": 75,
+    "net_m2": 70,
+    "bulundugu_kat": "4.Kat",
+    "kat_sayisi": 7,
+    "bina_yasi": "26-30",
+    "isitma": "Doğalgaz Sobalı",
+    "tapu_durumu": "Arsa Tapulu",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "25 Aralık 2026",
+    "aciklama": "Daire merkezi yerde bahariye metroya yakın 2 oda mutvsk ayrı vc banyo hise 10 m2 dir",
+    "url": "https://www.emlakjet.com/ilan/mehmet-akifte-satilik-guney-cepe-1-1-ara-kat-daire-20241290",
+    "ofis_adi": "Saray Emlak",
+    "deprem_pga": 0.367,
+    "endeksa_1y_prim_yuzde": 43.0,
+    "mahalle_m2_ort_tl": 35435,
+    "ilce_m2_ort_tl": 66699,
+    "bolge_iskonto_yuzde": 39.0,
+    "ofis_kimligi": "ofis:saray emlak"
+  }
+]
