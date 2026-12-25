@@ -147,3 +147,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** BAYRAKLI ALPASLAN DA AÇIK MUTFAK 2+1 SATILIK DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-bayrakli-alpaslan-da-acik-mutfak-2-plus1-satilik-daire-1358418584/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** HAFTASONUNA ÖZEL! 1+1 ARAKAT EŞYALI KİRA GARANTİLİ GENİŞ DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-haftasonuna-ozel-1-plus1-arakat-esyali-kira-garantili-genis-daire-1358412544/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** NURFEN'DEN CADDE YANI GİRİŞ KAT BAKIMLI 2+1 SATILIK DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-nurfen-den-cadde-yani-giris-kat-bakimli-2-plus1-satilik-daire-1358338854/detay)
+
+## [25.12.2026 13:15] — 1 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] Manisa/Turgutlu (Albayrak)** — **1,350,000 TL** | **Puan: 83.2/100** | 1+1, 55 m² net, Kat İrtifakı | Emsal Kira: ~18,500 TL (6.1 yıl) | [İlana Git](https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115)
