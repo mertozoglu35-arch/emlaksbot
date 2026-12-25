@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20241728",
+    "baslik": "Yenibosna Merkez Cami Yakını 2+1 3,kat Krediyeuygun Daire",
+    "fiyat_tl": 487000,
+    "il": "İstanbul",
+    "ilce": "Bahçelievler",
+    "mahalle": "Zafer",
+    "oda_sayisi": "2+1",
+    "brut_m2": 79,
+    "net_m2": 69,
+    "bulundugu_kat": "3.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "11-15",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "25 Aralık 2026",
+    "aciklama": "DEPREME DAYANIKLI -KREDİYE UYGUN DAİRE DAİREMİZDE KİRACI OTURMAKTADIR ŞUAN 20,000 TL KİRA VERMEKTEDİR SATILMASI DURUMUNDA KİRACI 3,AY SÜRE İSTİYOR 15 YILLIK BİNA",
+    "url": "https://www.emlakjet.com/ilan/yenibosna-merkez-cami-yakini-21-3-kat-krediyeuygun-daire-20241728",
+    "ofis_adi": "Serhat Emlak- Yenibosna Satılık Daire",
+    "deprem_pga": 0.367,
+    "endeksa_1y_prim_yuzde": 46.0,
+    "mahalle_m2_ort_tl": 56909,
+    "ilce_m2_ort_tl": 70737,
+    "bolge_iskonto_yuzde": 89.0,
+    "ofis_kimligi": "ofis:serhat emlak yenibosna satilik daire"
+  }
+]
