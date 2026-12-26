@@ -151,3 +151,9 @@
 ## [25.12.2026 13:15] — 1 Yeni Alarm Yakalandı
 
 - **[YENİ İLAN] Manisa/Turgutlu (Albayrak)** — **1,350,000 TL** | **Puan: 83.2/100** | 1+1, 55 m² net, Kat İrtifakı | Emsal Kira: ~18,500 TL (6.1 yıl) | [İlana Git](https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115)
+
+## [26.12.2026 10:45] — E-posta Bildirim Köprüsü (3 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** AYRANCILAR MERKEZDE 1+1 ARAKAT SIFIR EŞYALI SATILIK DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ayrancilar-merkezde-1-plus1-arakat-sifir-esyali-satilik-daire-1358571241/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ÜNİVERSİTE YAKINI 1+1 DUBLEKS KİRACISIZ EŞYALI TERASLI SATILIK — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-universite-yakini-1-plus1-dubleks-kiracisiz-esyali-terasli-satilik-1358557934/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Bergama'da Kale Manzaralı Satılık 2+1 Daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-bergama-da-kale-manzarali-satilik-2-plus1-daire-1358501024/detay)
