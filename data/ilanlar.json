@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-26T08:15:46",
-  "son_kontrol_zamani": "2026-12-26T08:15:46",
+  "son_guncelleme": "2026-12-26T08:44:52",
+  "son_kontrol_zamani": "2026-12-26T08:44:52",
   "son_degisiklik_zamani": "2026-12-26T08:15:46",
   "toplam_taranan_detay": 358,
   "tekillestirilen_toplam": 309,
@@ -8152,11 +8152,11 @@
         "Bölge emsal kirası (14,500 TL) 20.000 TL hedefinin altında"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-26T08:15:46",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-26T08:15:46",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
