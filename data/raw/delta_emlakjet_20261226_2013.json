@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20246755",
+    "baslik": "2+1 Kat İrtifaklı Teras Balkonlu Temiz Daire",
+    "fiyat_tl": 1850000,
+    "il": "İstanbul",
+    "ilce": "Bağcılar",
+    "mahalle": "Kazım Karabekir",
+    "oda_sayisi": "2+1",
+    "brut_m2": 90,
+    "net_m2": 85,
+    "bulundugu_kat": "Çatı Katı",
+    "kat_sayisi": 3,
+    "bina_yasi": "11-15",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "26 Aralık 2026",
+    "aciklama": "DAİRE 2+1 KAT İRTİFAKLIDIR FAKAT KREDİ ÇIKMIYOR . 4/1 PAY SATILIKTIR. DETAYLAR İÇİN ARAYINIZ…",
+    "url": "https://www.emlakjet.com/ilan/21-kat-irtifakli-teras-balkonlu-temiz-daire-20246755",
+    "ofis_adi": "İSTANBUL CİTY GAYRİMENKUL",
+    "deprem_pga": 0.367,
+    "endeksa_1y_prim_yuzde": 30.0,
+    "mahalle_m2_ort_tl": 43748,
+    "ilce_m2_ort_tl": 62408,
+    "bolge_iskonto_yuzde": 53.0,
+    "ofis_kimligi": "ofis:istanbul city gayrimenkul"
+  }
+]
