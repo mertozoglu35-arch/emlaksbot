@@ -157,3 +157,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** AYRANCILAR MERKEZDE 1+1 ARAKAT SIFIR EŞYALI SATILIK DAİRE — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ayrancilar-merkezde-1-plus1-arakat-sifir-esyali-satilik-daire-1358571241/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** ÜNİVERSİTE YAKINI 1+1 DUBLEKS KİRACISIZ EŞYALI TERASLI SATILIK — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-universite-yakini-1-plus1-dubleks-kiracisiz-esyali-terasli-satilik-1358557934/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** Bergama'da Kale Manzaralı Satılık 2+1 Daire — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-bergama-da-kale-manzarali-satilik-2-plus1-daire-1358501024/detay)
+
+## [26.12.2026 21:15] — 1 Yeni Alarm Yakalandı
+
+- **[FİYAT DÜŞTÜ (-%1.1 | -20,000 TL)] İzmir/Karabağlar (İhsan Alyanak)** — **1,780,000 TL** | **Puan: 78.0/100** | 1+1, 65 m² net, Kat Mülkiyeti | Emsal Kira: ~21,250 TL (7.0 yıl) | [İlana Git](https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981)

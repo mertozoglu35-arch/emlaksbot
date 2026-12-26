@@ -1,0 +1,14 @@
+[
+  {
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Genel",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 23500,
+    "max_kira_tl": 32000,
+    "ornek_sayisi": 16,
+    "kaynak": "emlakjet",
+    "not": "Karabağlar ilçe geneli 1+1 canlı kiralık taraması (16 örnek)"
+  }
+]
