@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-27T11:15:15",
-  "son_kontrol_zamani": "2026-12-27T11:15:15",
+  "son_guncelleme": "2026-12-27T11:45:09",
+  "son_kontrol_zamani": "2026-12-27T11:45:09",
   "son_degisiklik_zamani": "2026-12-27T11:15:15",
   "toplam_taranan_detay": 364,
   "tekillestirilen_toplam": 314,
@@ -861,6 +861,18 @@
     },
     {
       "il": "Manisa",
+      "ilce": "Yunusemre",
+      "mahalle": "Topçuasım",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 18000,
+      "medyan_kira_tl": 21500,
+      "max_kira_tl": 25000,
+      "ornek_sayisi": 2,
+      "kaynak": "emlakjet",
+      "not": "Yunusemre Topçuasım 2+1 canlı kiralık taraması (2 örnek)"
+    },
+    {
+      "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
       "oda_tipi": "2+1",
@@ -1302,18 +1314,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "Manisa",
-      "ilce": "Yunusemre",
-      "mahalle": "Topçuasım",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 18000,
-      "medyan_kira_tl": 21500,
-      "max_kira_tl": 25000,
-      "ornek_sayisi": 2,
-      "kaynak": "emlakjet",
-      "not": "Yunusemre Topçuasım 2+1 canlı kiralık taraması (2 örnek)"
     }
   ],
   "ilanlar": [
@@ -11007,7 +11007,7 @@
       ],
       "ilk_gorulme": "2026-12-12T20:27:12",
       "fiyat_degisimi_tl": -90000,
-      "durum_degisimi": "FIYAT_DUSTU",
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 4.3,
       "onceki_fiyat_tl": 2090000,
       "son_fiyat_dususu_tarihi": "2026-12-27T11:15:15",
