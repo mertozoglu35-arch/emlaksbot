@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20184444",
+    "baslik": "Manisa Topçuasım Mahallesi İzmir Caddesinde 2+1 Standart Daire",
+    "fiyat_tl": 2000000,
+    "il": "Manisa",
+    "ilce": "Yunusemre",
+    "mahalle": "Topçuasım",
+    "oda_sayisi": "2+1",
+    "brut_m2": 80,
+    "net_m2": 70,
+    "bulundugu_kat": "6.Kat",
+    "kat_sayisi": 6,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Isıtma Yok",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "27 Aralık 2026",
+    "aciklama": "Manisa merkez Karaköy pazartesi pazarına yakın Ana cadde üzerinde en üst kat dairemiz Detaylı bilgi ve yer gösterimi için iletişime geçebilirsiniz.",
+    "url": "https://www.emlakjet.com/ilan/manisa-topcuasim-mahallesi-izmir-caddesinde-21-standart-daire-20184444",
+    "ofis_adi": "Rookz Plus Gayrimenkul",
+    "deprem_pga": 0.476,
+    "endeksa_1y_prim_yuzde": 21.0,
+    "mahalle_m2_ort_tl": 39786,
+    "ilce_m2_ort_tl": 46544,
+    "bolge_iskonto_yuzde": 37.0,
+    "ofis_kimligi": "ofis:rookz plus gayrimenkul"
+  }
+]

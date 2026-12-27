@@ -1,8 +1,8 @@
 # İzmir, Ege & İstanbul Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 26.12.2026 21:15
+- **Tarama Tarihi:** 27.12.2026 11:15
 - **Bütçe Limiti (`config.json`):** Ege ≤ **2,250,000 TL** | İstanbul ≤ **2,500,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
-- **Canlı Veri Özeti:** 3 portal taraması → **360 canlı detay sayfası** → **311 tekilleştirilmiş ilan** → **92 kriter içi fırsat** | **219 elenen riskli/uygunsuz ilan**
+- **Canlı Veri Özeti:** 3 portal taraması → **364 canlı detay sayfası** → **314 tekilleştirilmiş ilan** → **92 kriter içi fırsat** | **222 elenen riskli/uygunsuz ilan**
 - **Öne Çıkanlar:** **14 adet 75+ puanlı** ilan | **0 yeni düşen** | **1 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
@@ -12,7 +12,7 @@
 - **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.
 
 ## Fiyatı Kırılan İlanlar
-- **İzmir/Karabağlar İhsan Alyanak** — 1,780,000 TL (-20,000 TL düşüş) | Puan: **78.0** | [İlan Linki](https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981)
+- **Manisa/Yunusemre Topçuasım** — 2,000,000 TL (-90,000 TL düşüş) | Puan: **51.5** | [İlan Linki](https://www.emlakjet.com/ilan/manisa-topcuasim-mahallesi-izmir-caddesinde-21-standart-daire-20184444)
 
 ## En Yüksek Puanlı İlk 10 Fırsat Karşılaştırma Tablosu
 
@@ -347,7 +347,7 @@
 | Emlakjet | İstanbul/Beylikdüzü (Yakuplu) | 2,010,000 | 2+1 / 82 m² | Kooperatiften Tapu / Düz Giriş (Zemin) | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Kooperatiften Tapu) ; Yasaklı tapu türü: kooperatiften ; Yem / Peşinat Şüphesi (İstanbul 5 yaş bina m² ortalamasının %47 altında: 22,333 vs 41,958 TL/m²) |
 | Emlakjet | İzmir/Bornova (Mevlana) | 2,025,000 | Stüdyo(1+0) / 22 m² | Kat Mülkiyeti / Düz Giriş (Zemin) | Stüdyo / 1+0 daire elendi |
 | Emlakjet | İstanbul/Başakşehir (Güvercintepe) | 2,275,000 | 1+1 / 15 m² | Müstakil Tapulu / Bahçe Katı | 1+1 net alan yetersiz (15 m² < 55 m²) ; İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Müstakil Tapulu) ; Anti-yem: Şablon/yem ifadesi tespit edildi ('finans ekibimiz') |
-| Emlakjet | İstanbul/Beylikdüzü (Yakuplu) | 1,230,000 | 1+1 / 75 m² | Kat Mülkiyeti / 4.Kat | Yem / Peşinat Şüphesi (İstanbul 1 yaş bina m² ortalamasının %63 altında: 15,375 vs 41,958 TL/m²) ; Anti-yem: Genç bina (1 yaş) piyasa ort. %65 altında ve somut daire bilgisi yetersiz/çelişkili ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu genel merkez) piyasa ortalamasının %40+ altında 3 adet ilan girmiş |
+| Emlakjet | İstanbul/Beylikdüzü (Yakuplu) | 1,220,000 | 1+1 / 80 m² | Kat Mülkiyeti / 1.Kat | Yem / Peşinat Şüphesi (İstanbul 2 yaş bina m² ortalamasının %66 altında: 14,352 vs 41,958 TL/m²) ; Anti-yem: Genç bina (2 yaş) piyasa ort. %67 altında ve somut daire bilgisi yetersiz/çelişkili ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu genel merkez) piyasa ortalamasının %40+ altında 3 adet ilan girmiş |
 | Emlakjet | İstanbul/Esenler (Fatih) | 1,350,000 | 1+1 / 75 m² | Hisseli Tapu / Çatı Katı | Konut kredisine uygun değil ; İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Hisseli Tapu) ; Yasaklı tapu türü: hisseli tapu ; İstanbul deprem kalkanı: 1999 öncesi (28 yaş > 25) bina otomatik elendi |
 | Emlakjet | İzmir/Buca (Adatepe) | 2,210,000 | 2+1 / 90 m² | Kat İrtifakı / 1.Kat | Anti-yem: Somut daire bilgisi yok (yalnızca arama şablonu; piyasa ort. %35 altı) ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:cagan emlak) piyasa ortalamasının %40+ altında 14 adet ilan girmiş |
 | Emlakjet | İzmir/Kemalpaşa (Bağyurdu Kazımpaşa) | 2,200,000 | 1+1 / 250 m² | Müstakil Tapulu / 1.Kat | Konut kredisine uygun değil ; Tapu uygun değil (Müstakil Tapulu — Kat Mülkiyeti/Kat İrtifakı şart) |
@@ -387,6 +387,9 @@
 | Emlakjet | İstanbul/Beylikdüzü (Barış) | 1,620,000 | 2+1 / 100 m² | Kat Mülkiyeti / 2.Kat | Yem / Peşinat Şüphesi (İstanbul 1 yaş bina m² ortalamasının %69 altında: 15,428 vs 49,375 TL/m²) ; Anti-yem: Şablon/yem ifadesi tespit edildi ('finans ekibimiz') ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu genel merkez) piyasa ortalamasının %40+ altında 3 adet ilan girmiş |
 | Emlakjet | İstanbul/Küçükçekmece (Yeşilova) | 2,200,000 | 2+1 / 80 m² | Hisseli Tapu / Bahçe Katı | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Hisseli Tapu) ; Yasaklı tapu türü: hisseli tapu ; İstanbul deprem kalkanı: 1999 öncesi (28 yaş > 25) bina otomatik elendi |
 | Emlakjet | İstanbul/Bağcılar (Kazım Karabekir) | 1,850,000 | 2+1 / 85 m² | Kat İrtifakı / Çatı Katı | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Kat İrtifakı) |
+| Emlakjet | Aydın/Efeler (Zafer) | 1,950,000 | 2+1 / 90 m² | Kat Mülkiyeti / Kot 1 (-1).Kat | Bodrum / Giriş Altı Kot kat elendi (Kot 1 (-1).Kat) |
+| Emlakjet | İstanbul/Pendik (Yayalar) | 1,450,000 | 1+1 / 35 m² | Tapu Kaydı Yok / 3.Kat | 1+1 net alan yetersiz (35 m² < 55 m²) ; İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Tapu Kaydı Yok) ; Bina yapım aşamasında (oturuma hazır değil) ; İstanbul anti-yem kalkanı: Yasaklı ifade ('peşinat') ; Yem / Peşinat Şüphesi (İstanbul 0 yaş bina m² ortalamasının %59 altında: 27,884 vs 67,668 TL/m²) |
+| Emlakjet | İstanbul/Avcılar (Tahtakale) | 2,250,000 | 1+1 / 30 m² | Tapu Kaydı Yok / 5.Kat | 1+1 net alan yetersiz (30 m² < 55 m²) ; İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Tapu Kaydı Yok) ; Bina yapım aşamasında (oturuma hazır değil) ; İstanbul anti-yem kalkanı: Yasaklı ifade ('peşinat') |
 | Hepsiemlak | Manisa/Salihli (Sağlık) | 1,450,000 | 2+1 / 70 m² | Hisseli Tapu / 5. Kat | Tapu uygun değil (Hisseli Tapu — Kat Mülkiyeti/Kat İrtifakı şart) ; Yasaklı tapu türü: hisseli tapu |
 | Hepsiemlak | Manisa/Turgutlu (Atatürk) | 1,750,000 | 2+1 / 67 m² | Kat Mülkiyeti / Yüksek Giriş | Komple/ağır tadilat gerektiriyor |
 | Hepsiemlak | İzmir/Buca (Adatepe) | 1,510,000 | 2+1 / 87 m² | Yabancıdan / 1. Kat | Tapu uygun değil (Yabancıdan — Kat Mülkiyeti/Kat İrtifakı şart) ; Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili daire seçenekleri') ; Anti-yem: Genç bina (1 yaş) piyasa ort. %54 altında ve somut daire bilgisi yetersiz/çelişkili |
