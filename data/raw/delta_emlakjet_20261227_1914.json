@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "19913158",
+    "baslik": "Er Yapı Emlak Merkezi Konumda 1+1 Eşyalı D.gazlı Kiracısız",
+    "fiyat_tl": 2235000,
+    "il": "İzmir",
+    "ilce": "Buca",
+    "mahalle": "Kozağaç",
+    "oda_sayisi": "1+1",
+    "brut_m2": 45,
+    "net_m2": 40,
+    "bulundugu_kat": "Kot 1 (-1).Kat",
+    "kat_sayisi": 5,
+    "bina_yasi": "6-10",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyalı",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "27 Aralık 2026",
+    "aciklama": "DAİREMİZ KAFELERE, ALIŞVERİŞ MERKEZLERİNE SOSYAL TESİSLERE YÜRÜME MESAFESİNDE YER ALMAKTADIR. TÜM İLANLARIMIZ İÇİN LİNKE TIKLAYINIZ. DETAYLI BİLGİ İÇİN LÜTFEN MÜŞTERİ TEMSİLCİNİZİ ARAYINIZ!",
+    "url": "https://www.emlakjet.com/ilan/er-yapi-emlak-merkezi-konumda-11-esyali-d-gazli-kiracisiz-19913158",
+    "ofis_adi": "Er Yapı Emlak Ofisi",
+    "deprem_pga": 0.446,
+    "endeksa_1y_prim_yuzde": 18.0,
+    "mahalle_m2_ort_tl": 48106,
+    "ilce_m2_ort_tl": 48132,
+    "bolge_iskonto_yuzde": null,
+    "ofis_kimligi": "ofis:er yapi emlak ofisi"
+  }
+]
