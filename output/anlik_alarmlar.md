@@ -161,3 +161,12 @@
 ## [26.12.2026 21:15] — 1 Yeni Alarm Yakalandı
 
 - **[FİYAT DÜŞTÜ (-%1.1 | -20,000 TL)] İzmir/Karabağlar (İhsan Alyanak)** — **1,780,000 TL** | **Puan: 78.0/100** | 1+1, 65 m² net, Kat Mülkiyeti | Emsal Kira: ~21,250 TL (7.0 yıl) | [İlana Git](https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981)
+
+## [27.12.2026 10:45] — E-posta Bildirim Köprüsü (6 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** KETHÜDA ! SINIRSIZ KREDİLİ ! CADDE ÜZERİNDE ARAKAT SATILIK DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-kethuda-sinirsiz-kredili-cadde-uzerinde-arakat-satilik-daire-1358722403/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** PUSULA GAYRİMENKUL'DEN SATILIK 2+1 DAİRE KURTULUŞ MH — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-pusula-gayrimenkul-den-satilik-2-plus1-daire-kurtulus-mh-1358675720/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** EYMEN EMLAKTAN YILDIRIM MH SATILIK 2+1 DOĞALGAZLI FIRSAT DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-eymen-emlaktan-yildirim-mh-satilik-2-plus1-dogalgazli-firsat-daire-1358670908/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ADLİYE YAKINI ACİL HEM SATILIK HEM KİRALIK DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-adliye-yakini-acil-hem-satilik-hem-kiralik-daire-1358654080/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** işyeri olabılecek nadır bır yer — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-isyeri-olabilecek-nadir-bir-yer-1358640876/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** || ŞEHİR'DEN ||KAMPÜS ULTRALÜX 1+1 KAT MÜLKİYETLİ/DAHA İYİSİ YOK — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sehir-den-kampus-ultralux-1-plus1-kat-mulkiyetli-daha-iyisi-yok-1358650938/detay)
