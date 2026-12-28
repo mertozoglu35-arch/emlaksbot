@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20243572",
+    "baslik": "Sahibinden Şehir Değişikliğinden Dolayı Satilik",
+    "fiyat_tl": 2475000,
+    "il": "İstanbul",
+    "ilce": "Küçükçekmece",
+    "mahalle": "Kanarya",
+    "oda_sayisi": "2+1",
+    "brut_m2": 98,
+    "net_m2": 80,
+    "bulundugu_kat": "3.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "31 Ve Üzeri",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Arsa Tapulu",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "28 Aralık 2026",
+    "aciklama": "Kanaryq mahallesi devekusu sokak da 3 kat kullanışlı ferah daire",
+    "url": "https://www.emlakjet.com/ilan/sehir-degisikliginden-dolayi-satilik-20243572",
+    "ofis_adi": "Cemil Selçuk ",
+    "deprem_pga": 0.375,
+    "endeksa_1y_prim_yuzde": 38.0,
+    "mahalle_m2_ort_tl": 48089,
+    "ilce_m2_ort_tl": 66699,
+    "bolge_iskonto_yuzde": 47.0,
+    "ofis_kimligi": "ofis:cemil selcuk"
+  }
+]
