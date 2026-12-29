@@ -170,3 +170,14 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** ADLİYE YAKINI ACİL HEM SATILIK HEM KİRALIK DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-adliye-yakini-acil-hem-satilik-hem-kiralik-daire-1358654080/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** işyeri olabılecek nadır bır yer — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-isyeri-olabilecek-nadir-bir-yer-1358640876/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** || ŞEHİR'DEN ||KAMPÜS ULTRALÜX 1+1 KAT MÜLKİYETLİ/DAHA İYİSİ YOK — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-sehir-den-kampus-ultralux-1-plus1-kat-mulkiyetli-daha-iyisi-yok-1358650938/detay)
+
+## [29.12.2026 11:15] — E-posta Bildirim Köprüsü (8 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** SATILIK ARAKAT FIRSAT DAİRE — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-satilik-arakat-firsat-daire-1359105083/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** SATILIK TOKİ KONUTLARINDA 2+1 DOĞALGAZLI DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-satilik-toki-konutlarinda-2-plus1-dogalgazli-daire-1359015904/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ERTAŞ EMLAK'TAN SATILIK 3+1 ACARLAR MAH — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ertas-emlak-tan-satilik-3-plus1-acarlar-mah-1358998654/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** TURGUTLU ALBAYRAK TOKİ EVLERİNDE ÖNÜ AÇIK SATILIK 2+1 DAİRE — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-turgutlu-albayrak-toki-evlerinde-onu-acik-satilik-2-plus1-daire-1358944652/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Acil satılık — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-acil-satilik-1359031452/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** ERTUĞRUL ÇARŞI MERKEZDE GENİŞ 3+1 DAİRE — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ertugrul-carsi-merkezde-genis-3-plus1-daire-1359099185/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** GOLD EMLAK'TAN ÜÇYOL METRO YAKINI 2+1 GİRİŞ KAT SATILIK — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-gold-emlak-tan-ucyol-metro-yakini-2-plus1-giris-kat-satilik-1358991454/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** 2027'NİN İLK FIRSATI! 30.000 TL KİRA GARANTİLİ LÜKS 1+1 — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-2027-nin-ilk-firsati-30.000-tl-kira-garantili-luks-1-plus1-1358938420/detay)
