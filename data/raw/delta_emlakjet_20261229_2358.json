@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20153836",
+    "baslik": "Rota 35 Den Satılık Ara Kat 1+1 Daire Seyrek Menemen",
+    "fiyat_tl": 2280000,
+    "il": "İzmir",
+    "ilce": "Menemen",
+    "mahalle": "İnönü",
+    "oda_sayisi": "1+1",
+    "brut_m2": 45,
+    "net_m2": 40,
+    "bulundugu_kat": "3.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "0 (Oturuma Hazır)",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "30 Kasım 2026",
+    "aciklama": "ROTA 35 GAYRIMENKUL’DEN MENEMEN SEYREK ARA KAT 1 + 1 DAIREMIZ SATILIKTIR PIYASA DEĞERININ ALTINDA NAKIT IHTIYACINDAN DOLAYI FIYAT UYGUN TUTULMUŞ OLUP ÇOK KÜÇÜK BIR PAZARLIK VARDIR DETAYLAR IÇIN ARAYINIZ",
+    "url": "https://www.emlakjet.com/ilan/rota-35-den-satilik-ara-kat-11-daire-seyrek-menemen-20153836",
+    "ofis_adi": "ROTA 35 GAYRİMENKUL",
+    "deprem_pga": 0.397,
+    "endeksa_1y_prim_yuzde": 11.0,
+    "mahalle_m2_ort_tl": 48842,
+    "ilce_m2_ort_tl": 50044,
+    "bolge_iskonto_yuzde": null,
+    "ofis_kimligi": "ofis:rota 35 gayrimenkul"
+  }
+]
