@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-29T09:45:31",
-  "son_kontrol_zamani": "2026-12-29T09:45:31",
+  "son_guncelleme": "2026-12-29T10:14:55",
+  "son_kontrol_zamani": "2026-12-29T10:14:55",
   "son_degisiklik_zamani": "2026-12-29T09:45:31",
   "toplam_taranan_detay": 378,
   "tekillestirilen_toplam": 326,
@@ -12673,11 +12673,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.570g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-29T09:45:31",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-29T09:45:31",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
