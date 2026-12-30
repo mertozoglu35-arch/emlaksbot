@@ -1,0 +1,14 @@
+[
+  {
+    "il": "İzmir",
+    "ilce": "Ödemiş",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 15000,
+    "medyan_kira_tl": 17250,
+    "max_kira_tl": 25000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Ödemiş ilçe geneli 2+1 canlı kiralık taraması (6 örnek)"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "17839542",
+    "baslik": "Gülcü Gayrimenkulden İnönü Mahallesinde Satılık Daire",
+    "fiyat_tl": 2000000,
+    "il": "İzmir",
+    "ilce": "Ödemiş",
+    "mahalle": "İnönü",
+    "oda_sayisi": "2+1",
+    "brut_m2": 110,
+    "net_m2": 100,
+    "bulundugu_kat": "4.Kat",
+    "kat_sayisi": 4,
+    "bina_yasi": "21 Ve Üzeri",
+    "isitma": "Isıtma Yok",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "30 Kasım 2026",
+    "aciklama": "GÜLCÜ GAYRİMENKULDEN ÖDEMİŞ MERKEZDE KONUM OLARAK BANKALARA OKULA ÇARŞI PAZARA MAKRETLERE YÜRÜME MESAFESİNDE OLAN DAİREMİZİN ÖZELLİKLERİ 2+1 LAMİNANT PARKELİ PVC DOĞRAMALI DUŞAKABİN VESTİYER KARANLIK ODASI BULUNMAYAN DOĞU CEPHELİ OLAN DAİREMİZ SATILIKTIR. PAZARLIK PAYIMIZ MEVCUTTUR.",
+    "url": "https://www.emlakjet.com/ilan/gulcu-gayrimenkulden-inonu-mahallesinde-satilik-daire-17839542",
+    "ofis_adi": "GÜLCÜ GAYRİMENKUL",
+    "deprem_pga": 0.286,
+    "endeksa_1y_prim_yuzde": 31.0,
+    "mahalle_m2_ort_tl": 27368,
+    "ilce_m2_ort_tl": 33349,
+    "bolge_iskonto_yuzde": 34.0,
+    "ofis_kimligi": "ofis:gulcu gayrimenkul"
+  }
+]
