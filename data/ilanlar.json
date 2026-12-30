@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-30T19:15:15",
-  "son_kontrol_zamani": "2026-12-30T19:15:15",
+  "son_guncelleme": "2026-12-30T19:45:21",
+  "son_kontrol_zamani": "2026-12-30T19:45:21",
   "son_degisiklik_zamani": "2026-12-30T19:15:15",
   "toplam_taranan_detay": 405,
   "tekillestirilen_toplam": 345,
@@ -944,6 +944,18 @@
       "not": "Menemen ilçe geneli 1+1 canlı kiralık taraması (17 örnek)"
     },
     {
+      "il": "İzmir",
+      "ilce": "Ödemiş",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 15000,
+      "medyan_kira_tl": 17250,
+      "max_kira_tl": 25000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Ödemiş ilçe geneli 2+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
       "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
@@ -1386,18 +1398,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Ödemiş",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 15000,
-      "medyan_kira_tl": 17250,
-      "max_kira_tl": 25000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Ödemiş ilçe geneli 2+1 canlı kiralık taraması (6 örnek)"
     }
   ],
   "ilanlar": [
@@ -8283,11 +8283,11 @@
         "Doğalgaz/kombi aktif değil (Isıtma Yok)"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T19:15:15",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T19:15:15",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
