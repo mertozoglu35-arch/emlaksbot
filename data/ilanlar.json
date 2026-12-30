@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-30T15:46:30",
-  "son_kontrol_zamani": "2026-12-30T15:46:30",
+  "son_guncelleme": "2026-12-30T15:51:24",
+  "son_kontrol_zamani": "2026-12-30T15:51:24",
   "son_degisiklik_zamani": "2026-12-30T15:46:30",
   "toplam_taranan_detay": 404,
   "tekillestirilen_toplam": 344,
@@ -932,6 +932,18 @@
       "not": "Torbalı Türkmenköy 1+1 canlı kiralık taraması (2 örnek)"
     },
     {
+      "il": "İzmir",
+      "ilce": "Menemen",
+      "mahalle": "Genel",
+      "oda_tipi": "1+1",
+      "min_kira_tl": 14900,
+      "medyan_kira_tl": 21000,
+      "max_kira_tl": 33000,
+      "ornek_sayisi": 17,
+      "kaynak": "emlakjet",
+      "not": "Menemen ilçe geneli 1+1 canlı kiralık taraması (17 örnek)"
+    },
+    {
       "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
@@ -1374,18 +1386,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Menemen",
-      "mahalle": "Genel",
-      "oda_tipi": "1+1",
-      "min_kira_tl": 14900,
-      "medyan_kira_tl": 21000,
-      "max_kira_tl": 33000,
-      "ornek_sayisi": 17,
-      "kaynak": "emlakjet",
-      "not": "Menemen ilçe geneli 1+1 canlı kiralık taraması (17 örnek)"
     }
   ],
   "ilanlar": [
@@ -5340,7 +5340,7 @@
       ],
       "ilk_gorulme": "2026-12-11T22:34:06",
       "fiyat_degisimi_tl": -25000,
-      "durum_degisimi": "FIYAT_DUSTU",
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 1.3,
       "onceki_fiyat_tl": 1950000,
       "son_fiyat_dususu_tarihi": "2026-12-30T15:46:30",
