@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-30T08:17:18",
-  "son_kontrol_zamani": "2026-12-30T08:17:18",
+  "son_guncelleme": "2026-12-30T08:44:58",
+  "son_kontrol_zamani": "2026-12-30T08:44:58",
   "son_degisiklik_zamani": "2026-12-30T08:17:18",
   "toplam_taranan_detay": 393,
   "tekillestirilen_toplam": 340,
@@ -872,6 +872,66 @@
       "not": "Yunusemre Topçuasım 2+1 canlı kiralık taraması (2 örnek)"
     },
     {
+      "il": "İzmir",
+      "ilce": "Karabağlar",
+      "mahalle": "Genel",
+      "oda_tipi": "1+1",
+      "min_kira_tl": 10000,
+      "medyan_kira_tl": 22500,
+      "max_kira_tl": 30000,
+      "ornek_sayisi": 18,
+      "kaynak": "emlakjet",
+      "not": "Karabağlar ilçe geneli 1+1 canlı kiralık taraması (18 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Konak",
+      "mahalle": "Atilla",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 22000,
+      "medyan_kira_tl": 25500,
+      "max_kira_tl": 35000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Konak Atilla 2+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Konak",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 20000,
+      "medyan_kira_tl": 32500,
+      "max_kira_tl": 70000,
+      "ornek_sayisi": 20,
+      "kaynak": "emlakjet",
+      "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Tire",
+      "mahalle": "Genel",
+      "oda_tipi": "2+1",
+      "min_kira_tl": 12000,
+      "medyan_kira_tl": 19000,
+      "max_kira_tl": 30000,
+      "ornek_sayisi": 6,
+      "kaynak": "emlakjet",
+      "not": "Tire ilçe geneli 2+1 canlı kiralık taraması (6 örnek)"
+    },
+    {
+      "il": "İzmir",
+      "ilce": "Torbalı",
+      "mahalle": "Türkmenköy",
+      "oda_tipi": "1+1",
+      "min_kira_tl": 18000,
+      "medyan_kira_tl": 18500,
+      "max_kira_tl": 19000,
+      "ornek_sayisi": 2,
+      "kaynak": "emlakjet",
+      "not": "Torbalı Türkmenköy 1+1 canlı kiralık taraması (2 örnek)"
+    },
+    {
       "il": "Manisa",
       "ilce": "Turgutlu",
       "mahalle": "Genel / Albayrak, Cumhuriyet, Şehitler",
@@ -1314,66 +1374,6 @@
       "ornek_sayisi": 6,
       "kaynak": "sahibinden",
       "not": "Üç Eylül & Umurbey toplam 6 canlı 3+1 örneği (standart daireler 15.000-18.500 TL)."
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Karabağlar",
-      "mahalle": "Genel",
-      "oda_tipi": "1+1",
-      "min_kira_tl": 10000,
-      "medyan_kira_tl": 22500,
-      "max_kira_tl": 30000,
-      "ornek_sayisi": 18,
-      "kaynak": "emlakjet",
-      "not": "Karabağlar ilçe geneli 1+1 canlı kiralık taraması (18 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Konak",
-      "mahalle": "Atilla",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 22000,
-      "medyan_kira_tl": 25500,
-      "max_kira_tl": 35000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Konak Atilla 2+1 canlı kiralık taraması (6 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Konak",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 20000,
-      "medyan_kira_tl": 32500,
-      "max_kira_tl": 70000,
-      "ornek_sayisi": 20,
-      "kaynak": "emlakjet",
-      "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Tire",
-      "mahalle": "Genel",
-      "oda_tipi": "2+1",
-      "min_kira_tl": 12000,
-      "medyan_kira_tl": 19000,
-      "max_kira_tl": 30000,
-      "ornek_sayisi": 6,
-      "kaynak": "emlakjet",
-      "not": "Tire ilçe geneli 2+1 canlı kiralık taraması (6 örnek)"
-    },
-    {
-      "il": "İzmir",
-      "ilce": "Torbalı",
-      "mahalle": "Türkmenköy",
-      "oda_tipi": "1+1",
-      "min_kira_tl": 18000,
-      "medyan_kira_tl": 18500,
-      "max_kira_tl": 19000,
-      "ornek_sayisi": 2,
-      "kaynak": "emlakjet",
-      "not": "Torbalı Türkmenköy 1+1 canlı kiralık taraması (2 örnek)"
     }
   ],
   "ilanlar": [
@@ -1891,11 +1891,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%12.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T08:17:18",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T08:17:18",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -4569,11 +4569,11 @@
         "Pazarlık paylı bant (2M–2.25M TL): 2,000,000 TL hedefi için ~%12.5 pazarlık gerekli"
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T08:17:18",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T08:17:18",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -4950,11 +4950,11 @@
         "Kiracılı daire (-5 puan): Açıklamada tahliye taahhütnamesi / boş teslim ibaresi yok; mevcut kira ve tahliye şartları sorulmalı."
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T08:17:18",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T08:17:18",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -5819,11 +5819,11 @@
         "Kiracılı daire (-5 puan): Açıklamada tahliye taahhütnamesi / boş teslim ibaresi yok; mevcut kira ve tahliye şartları sorulmalı."
       ],
       "uyarilar": [],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T08:17:18",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T08:17:18",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -8643,11 +8643,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.459g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T08:17:18",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T08:17:18",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
@@ -8902,11 +8902,11 @@
       "uyarilar": [
         "Yüksek Deprem / Yapısal Risk: 1999 öncesi (31+ yaş) ve yüksek yer ivmesi (PGA 0.459g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan)."
       ],
-      "durum_degisimi": "YENI",
+      "ilk_gorulme": "2026-12-30T08:17:18",
       "fiyat_degisimi_tl": 0,
+      "durum_degisimi": "MEVCUT",
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
-      "ilk_gorulme": "2026-12-30T08:17:18",
       "son_fiyat_dususu_tarihi": null,
       "son_24_saatte_yeni": true,
       "son_24_saatte_fiyat_dustu": false
