@@ -1,0 +1,62 @@
+[
+  {
+    "il": "İzmir",
+    "ilce": "Karabağlar",
+    "mahalle": "Genel",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 10000,
+    "medyan_kira_tl": 22500,
+    "max_kira_tl": 30000,
+    "ornek_sayisi": 18,
+    "kaynak": "emlakjet",
+    "not": "Karabağlar ilçe geneli 1+1 canlı kiralık taraması (18 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Konak",
+    "mahalle": "Atilla",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 22000,
+    "medyan_kira_tl": 25500,
+    "max_kira_tl": 35000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Konak Atilla 2+1 canlı kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Konak",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 20000,
+    "medyan_kira_tl": 32500,
+    "max_kira_tl": 70000,
+    "ornek_sayisi": 20,
+    "kaynak": "emlakjet",
+    "not": "Konak ilçe geneli 2+1 canlı kiralık taraması (20 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Tire",
+    "mahalle": "Genel",
+    "oda_tipi": "2+1",
+    "min_kira_tl": 12000,
+    "medyan_kira_tl": 19000,
+    "max_kira_tl": 30000,
+    "ornek_sayisi": 6,
+    "kaynak": "emlakjet",
+    "not": "Tire ilçe geneli 2+1 canlı kiralık taraması (6 örnek)"
+  },
+  {
+    "il": "İzmir",
+    "ilce": "Torbalı",
+    "mahalle": "Türkmenköy",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 18000,
+    "medyan_kira_tl": 18500,
+    "max_kira_tl": 19000,
+    "ornek_sayisi": 2,
+    "kaynak": "emlakjet",
+    "not": "Torbalı Türkmenköy 1+1 canlı kiralık taraması (2 örnek)"
+  }
+]

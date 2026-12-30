@@ -181,3 +181,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** ERTUĞRUL ÇARŞI MERKEZDE GENİŞ 3+1 DAİRE — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-ertugrul-carsi-merkezde-genis-3-plus1-daire-1359099185/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** GOLD EMLAK'TAN ÜÇYOL METRO YAKINI 2+1 GİRİŞ KAT SATILIK — Fiyat ilanda · 2+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-gold-emlak-tan-ucyol-metro-yakini-2-plus1-giris-kat-satilik-1358991454/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** 2027'NİN İLK FIRSATI! 30.000 TL KİRA GARANTİLİ LÜKS 1+1 — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-2027-nin-ilk-firsati-30.000-tl-kira-garantili-luks-1-plus1-1358938420/detay)
+
+## [30.12.2026 08:17] — 1 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] İzmir/Karabağlar (Gülyaka)** — **2,250,000 TL** | **Puan: 83.5/100** | 1+1, 60 m² net, Kat Mülkiyeti | Emsal Kira: ~21,250 TL (8.8 yıl) | [İlana Git](https://www.emlakjet.com/ilan/uzumcu-okulu-ve-bozyaka-hast-2-dk-yatirima-uygun-bahceli-daire-19231870)

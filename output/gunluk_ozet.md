@@ -1,9 +1,9 @@
 # İzmir, Ege & İstanbul Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 29.12.2026 09:45
+- **Tarama Tarihi:** 30.12.2026 08:17
 - **Bütçe Limiti (`config.json`):** Ege ≤ **2,250,000 TL** | İstanbul ≤ **2,500,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
-- **Canlı Veri Özeti:** 3 portal taraması → **378 canlı detay sayfası** → **326 tekilleştirilmiş ilan** → **94 kriter içi fırsat** | **232 elenen riskli/uygunsuz ilan**
-- **Öne Çıkanlar:** **14 adet 75+ puanlı** ilan | **1 yeni düşen** | **0 fiyatı kırılan**
+- **Canlı Veri Özeti:** 3 portal taraması → **393 canlı detay sayfası** → **340 tekilleştirilmiş ilan** → **100 kriter içi fırsat** | **240 elenen riskli/uygunsuz ilan**
+- **Öne Çıkanlar:** **15 adet 75+ puanlı** ilan | **6 yeni düşen** | **0 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
 - **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü (son 3 gün, tekilleştirmeli) ile takip edilir.
@@ -20,21 +20,21 @@
 | 1 | **85.5** | Manisa/Salihli (Beşeylül) | **1,950,000** | 1+1 / 55 m² | Düz Giriş (Zemin) / 11-15 | Kat İrtifakı | **20,000 TL** *(Medyan 20,000)* | 8.1 yıl | %75–%80 (1,560,000 / 390,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/m-s-gayrumenkulden-11-dairemiz-satiliktir-19574848) |
 | 2 | **85.1** | Manisa/Turgutlu (Albayrak) | **1,890,000** | 2+1 / 75 m² | 4. Kat (Son Kat) / 11-15 | Kat İrtifakı | **14,250 TL** *(Medyan 14,350)* | 11.1 yıl | %75–%80 (1,510,000 / 380,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/nova-dan-albayrak-mh-toki-de-satilik-21-20068903) |
 | 3 | **84.8** | Manisa/Turgutlu (Yıldırım) | **2,250,000** | 2+1 / 70 m² | 4. Kat (Son Kat) / 11-15 | Kat İrtifakı | **21,000 TL** *(Medyan 21,000)* | 8.9 yıl | %75–%80 (1,800,000 / 450,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/alankuyu-civari-21-daire-20138743) |
-| 4 | **83.2** | Manisa/Turgutlu (Albayrak) | **1,350,000** | 1+1 / 55 m² | 2. Kat (Ara Kat) / 6-10 | Kat İrtifakı | **18,500 TL** *(Medyan 18,500)* | 6.1 yıl | %75–%80 (1,080,000 / 270,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115) |
-| 5 | **81.2** | İzmir/Karabağlar (Bozyaka) | **1,850,000** | 1+1 / 59 m² | 3. Kat (Son Kat) / 21-25 | Kat Mülkiyeti | **22,750 TL** *(Medyan 22,750)* | 6.8 yıl | %70–%75 (1,390,000 / 460,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/bozyakada-yatirimlik-kentsel-donusum-alaninda-11-terasli-daire-19831953) |
-| 6 | **80.6** | Manisa/Turgutlu (Albayrak) | **1,700,000** | 2+1 / 75 m² | 2. Kat (Ara Kat) / 12 Yaşında | Kat Mülkiyeti | **14,250 TL** *(Medyan 14,350)* | 9.9 yıl | %75–%80 (1,360,000 / 340,000 TL) | ✅ Piyasa Uyumlu · [Hepsiemlak](https://www.hepsiemlak.com/manisa-turgutlu-albayrak-satilik/daire/165789-134) |
-| 7 | **78.0** | İzmir/Karabağlar (İhsan Alyanak) | **1,780,000** | 1+1 / 65 m² | Bahçe Katı / 21-25 | Kat Mülkiyeti | **21,250 TL** *(Medyan 21,250)* | 7.0 yıl | %70–%75 (1,335,000 / 445,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981) |
-| 8 | **77.8** | Manisa/Turgutlu (Yıldırım) | **2,200,000** | 2+1 / 90 m² | 5. Kat (Son Kat) / 21-25 | Kat İrtifakı | **21,000 TL** *(Medyan 21,000)* | 8.7 yıl | %70–%75 (1,650,000 / 550,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/cumhuriyet-caddesinde-satilik-daire-20138761) |
-| 9 | **77.4** | Manisa/Turgutlu (Mustafa Kemal) | **2,200,000** | 2+1 / 70 m² | 4. Kat (Son Kat) / 0 (Oturuma Hazır) | Kat İrtifakı | **19,750 TL** *(Medyan 19,750)* | 9.3 yıl | %80–%90 (1,980,000 / 220,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/eymen-emlaktan-mustafa-kemal-mh-satilik-21-sifir-firsat-daire-20091618) |
-| 10 | **77.4** | İzmir/Buca (Göksu) | **2,250,000** | 2+1 / 85 m² | Yüksek Giriş / 26-30 | Kat Mülkiyeti | **23,000 TL** *(Medyan 23,000)* | 8.2 yıl | %65–%70 (1,575,000 / 675,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/gercek-ilan-buca-goksu-mahallesi-yuksek-giris-21-satilik-daire-19879751) |
+| 4 | **83.5** | İzmir/Karabağlar (Gülyaka) | **2,250,000** | 1+1 / 60 m² | Bahçe Katı / 6-10 | Kat Mülkiyeti | **21,250 TL** *(Medyan 21,250)* | 8.8 yıl | %75–%80 (1,800,000 / 450,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/uzumcu-okulu-ve-bozyaka-hast-2-dk-yatirima-uygun-bahceli-daire-19231870) |
+| 5 | **83.2** | Manisa/Turgutlu (Albayrak) | **1,350,000** | 1+1 / 55 m² | 2. Kat (Ara Kat) / 6-10 | Kat İrtifakı | **18,500 TL** *(Medyan 18,500)* | 6.1 yıl | %75–%80 (1,080,000 / 270,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115) |
+| 6 | **81.2** | İzmir/Karabağlar (Bozyaka) | **1,850,000** | 1+1 / 59 m² | 3. Kat (Son Kat) / 21-25 | Kat Mülkiyeti | **22,750 TL** *(Medyan 22,750)* | 6.8 yıl | %70–%75 (1,390,000 / 460,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/bozyakada-yatirimlik-kentsel-donusum-alaninda-11-terasli-daire-19831953) |
+| 7 | **80.6** | Manisa/Turgutlu (Albayrak) | **1,700,000** | 2+1 / 75 m² | 2. Kat (Ara Kat) / 12 Yaşında | Kat Mülkiyeti | **14,250 TL** *(Medyan 14,350)* | 9.9 yıl | %75–%80 (1,360,000 / 340,000 TL) | ✅ Piyasa Uyumlu · [Hepsiemlak](https://www.hepsiemlak.com/manisa-turgutlu-albayrak-satilik/daire/165789-134) |
+| 8 | **78.0** | İzmir/Karabağlar (İhsan Alyanak) | **1,780,000** | 1+1 / 65 m² | Bahçe Katı / 21-25 | Kat Mülkiyeti | **21,250 TL** *(Medyan 21,250)* | 7.0 yıl | %70–%75 (1,335,000 / 445,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981) |
+| 9 | **77.8** | Manisa/Turgutlu (Yıldırım) | **2,200,000** | 2+1 / 90 m² | 5. Kat (Son Kat) / 21-25 | Kat İrtifakı | **21,000 TL** *(Medyan 21,000)* | 8.7 yıl | %70–%75 (1,650,000 / 550,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/cumhuriyet-caddesinde-satilik-daire-20138761) |
+| 10 | **77.4** | Manisa/Turgutlu (Mustafa Kemal) | **2,200,000** | 2+1 / 70 m² | 4. Kat (Son Kat) / 0 (Oturuma Hazır) | Kat İrtifakı | **19,750 TL** *(Medyan 19,750)* | 9.3 yıl | %80–%90 (1,980,000 / 220,000 TL) | ✅ Piyasa Uyumlu · [Emlakjet](https://www.emlakjet.com/ilan/eymen-emlaktan-mustafa-kemal-mh-satilik-21-sifir-firsat-daire-20091618) |
 
 ### Piyasa-Gerçekçi (Şüpheli Düşük Fiyat Uyarısız) Öne Çıkan İlk 5 Fırsat
 
 1. **Manisa / Salihli – Beşeylül** (1+1, 55 m² net, 1,950,000 TL) — **Puan: 85.5** | Emsal Kira: ~20,000 TL/ay (8.1 yıl) | Tapu: Kat İrtifakı | [İlana Git](https://www.emlakjet.com/ilan/m-s-gayrumenkulden-11-dairemiz-satiliktir-19574848)
 2. **Manisa / Turgutlu – Albayrak** (2+1, 75 m² net, 1,890,000 TL) — **Puan: 85.1** | Emsal Kira: ~14,250 TL/ay (11.1 yıl) | Tapu: Kat İrtifakı | [İlana Git](https://www.emlakjet.com/ilan/nova-dan-albayrak-mh-toki-de-satilik-21-20068903)
 3. **Manisa / Turgutlu – Yıldırım** (2+1, 70 m² net, 2,250,000 TL) — **Puan: 84.8** | Emsal Kira: ~21,000 TL/ay (8.9 yıl) | Tapu: Kat İrtifakı | [İlana Git](https://www.emlakjet.com/ilan/alankuyu-civari-21-daire-20138743)
-4. **Manisa / Turgutlu – Albayrak** (1+1, 55 m² net, 1,350,000 TL) — **Puan: 83.2** | Emsal Kira: ~18,500 TL/ay (6.1 yıl) | Tapu: Kat İrtifakı | [İlana Git](https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115)
-5. **İzmir / Karabağlar – Bozyaka** (1+1, 59 m² net, 1,850,000 TL) — **Puan: 81.2** | Emsal Kira: ~22,750 TL/ay (6.8 yıl) | Tapu: Kat Mülkiyeti | [İlana Git](https://www.emlakjet.com/ilan/bozyakada-yatirimlik-kentsel-donusum-alaninda-11-terasli-daire-19831953)
+4. **İzmir / Karabağlar – Gülyaka** (1+1, 60 m² net, 2,250,000 TL) — **Puan: 83.5** | Emsal Kira: ~21,250 TL/ay (8.8 yıl) | Tapu: Kat Mülkiyeti | [İlana Git](https://www.emlakjet.com/ilan/uzumcu-okulu-ve-bozyaka-hast-2-dk-yatirima-uygun-bahceli-daire-19231870)
+5. **Manisa / Turgutlu – Albayrak** (1+1, 55 m² net, 1,350,000 TL) — **Puan: 83.2** | Emsal Kira: ~18,500 TL/ay (6.1 yıl) | Tapu: Kat İrtifakı | [İlana Git](https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115)
 
 ## İlk 10 Fırsat İçin Satıcıya / Emlakçıya Sorulacak 5 Kritik Doğrulama Sorusu
 
@@ -78,7 +78,20 @@
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
-### 4. Manisa / Turgutlu (Albayrak) — 1,350,000 TL | Puan: 83.2/100
+### 4. İzmir / Karabağlar (Gülyaka) — 2,250,000 TL | Puan: 83.5/100
+- **İlan Başlığı:** Üzümcü Okulu Ve Bozyaka Hast. 2 Dk Yatırıma Uygun Bahçeli Daire
+- **Ana Link:** https://www.emlakjet.com/ilan/uzumcu-okulu-ve-bozyaka-hast-2-dk-yatirima-uygun-bahceli-daire-19231870
+- **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **21,250 TL/ay** (Emlakjet — Genel, 40 canlı kiralık ilan: min 13,000 / medyan 21,250 / max 44,000 TL)
+- **Kredi & Nakit Akışı Özeti:** 2010+ Bina / C Enerji Sınıfı Potansiyeli (%75–%80 Kredi Bandı) → Azami Kredi: **1,690,000–1,800,000 TL** | Min. Peşinat: **450,000 TL** | Taksit (120 ay): ~53,781 TL/ay | **Aylık Net Cepten Çıkış:** 32,531 TL (Kira Karşılama: %39.5)
+- **Bölge Primi & Deprem Riski:** 1Y Prim **+%29.0** (Dengeli, Toplam Yatırım Gücü: %40.3) · Deprem/Yaş: **Düşük Risk** (PGA 0.446g)
+
+  1. **Tapu Niteliği (Mesken mi?):** İlanda `Kat Mülkiyeti` yazıyor; tapuda bağımsız bölüm niteliği kesin olarak **'Mesken'** mi, yoksa depo/ofis/dükkan/bodrum ibaresi var mı?
+  2. **İskan ve Enerji Sınıfı (BDDK Kredi Avantajı):** Binanın yapı kullanma izin belgesi (iskan) ve enerji kimlik belgesi (EKB) sınıfı nedir?
+  3. **Gerçek Kredi / Ekspertiz Limiti:** İlan bedeli 2,250,000 TL; bu dairede tam satış bedeli üzerinden mi gösterim yapılıyor ve banka ekspertizinde öngörülen %75–%80 kredi (1,690,000–1,800,000 TL) sorunsuz çıkar mı?
+  4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
+  5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
+
+### 5. Manisa / Turgutlu (Albayrak) — 1,350,000 TL | Puan: 83.2/100
 - **İlan Başlığı:** Turgutlu Satılık Albayrak Mah C.b.ü Karşısı 1+1 Oda Dükkan Üstü 2. Kat 55 M2 Daire
 - **Ana Link:** https://www.emlakjet.com/ilan/turgutlu-satilik-albayrak-mah-c-b-u-karsisi-11-oda-dukkan-ustu-2-kat-55-m2-daire-20242115
 - **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **18,500 TL/ay** (Emlakjet — Albayrak, 2 canlı kiralık ilan: min 16,000 / medyan 18,500 / max 21,000 TL)
@@ -91,7 +104,7 @@
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
-### 5. İzmir / Karabağlar (Bozyaka) — 1,850,000 TL | Puan: 81.2/100
+### 6. İzmir / Karabağlar (Bozyaka) — 1,850,000 TL | Puan: 81.2/100
 - **İlan Başlığı:** Bozyakada Yatırımlık Kentsel Dönüşüm Alanında 1+1 Teraslı Daire
 - **Ana Link:** https://www.emlakjet.com/ilan/bozyakada-yatirimlik-kentsel-donusum-alaninda-11-terasli-daire-19831953
 - **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **22,750 TL/ay** (Emlakjet — Bozyaka, 2 canlı kiralık ilan: min 18,000 / medyan 22,750 / max 27,500 TL)
@@ -104,7 +117,7 @@
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
-### 6. Manisa / Turgutlu (Albayrak) — 1,700,000 TL | Puan: 80.6/100
+### 7. Manisa / Turgutlu (Albayrak) — 1,700,000 TL | Puan: 80.6/100
 - **İlan Başlığı:** TURGUTLU ALBAYRAK TOKİ’DE SATILIK 2 + 1 ACIL938112
 - **Ana Link:** https://www.hepsiemlak.com/manisa-turgutlu-albayrak-satilik/daire/165789-134
 - **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **14,250 TL/ay** (Emlakjet — Albayrak, 6 canlı kiralık ilan: min 13,000 / medyan 14,350 / max 18,000 TL)
@@ -117,7 +130,7 @@
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
-### 7. İzmir / Karabağlar (İhsan Alyanak) — 1,780,000 TL | Puan: 78.0/100
+### 8. İzmir / Karabağlar (İhsan Alyanak) — 1,780,000 TL | Puan: 78.0/100
 - **İlan Başlığı:** Şehir İçinde Bahçeli 1+1 Satılık Daire
 - **Ana Link:** https://www.emlakjet.com/ilan/sehir-icinde-bahceli-11-satilik-daire-20004981
 - **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **21,250 TL/ay** (Emlakjet — Genel, 40 canlı kiralık ilan: min 13,000 / medyan 21,250 / max 44,000 TL)
@@ -130,7 +143,7 @@
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
-### 8. Manisa / Turgutlu (Yıldırım) — 2,200,000 TL | Puan: 77.8/100
+### 9. Manisa / Turgutlu (Yıldırım) — 2,200,000 TL | Puan: 77.8/100
 - **İlan Başlığı:** Cumhurıyet Caddesınde Satılık Daıre
 - **Ana Link:** https://www.emlakjet.com/ilan/cumhuriyet-caddesinde-satilik-daire-20138761
 - **Alternatif Portal Linkleri:** Emlakjet (2,200,000 TL): https://www.emlakjet.com/ilan/yildirim-mah-dutluyol-uzeri-satilik-daire-19885839
@@ -144,7 +157,7 @@
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
-### 9. Manisa / Turgutlu (Mustafa Kemal) — 2,200,000 TL | Puan: 77.4/100
+### 10. Manisa / Turgutlu (Mustafa Kemal) — 2,200,000 TL | Puan: 77.4/100
 - **İlan Başlığı:** Eymen Emlaktan Mustafa Kemal Mh. Satılık 2+1 Sıfır Fırsat Daire
 - **Ana Link:** https://www.emlakjet.com/ilan/eymen-emlaktan-mustafa-kemal-mh-satilik-21-sifir-firsat-daire-20091618
 - **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **19,750 TL/ay** (Emlakjet — Mustafa Kemal, 2 canlı kiralık ilan: min 18,500 / medyan 19,750 / max 21,000 TL)
@@ -154,20 +167,6 @@
   1. **Tapu Niteliği (Mesken mi?):** İlanda `Kat İrtifakı` yazıyor; tapuda bağımsız bölüm niteliği kesin olarak **'Mesken'** mi, yoksa depo/ofis/dükkan/bodrum ibaresi var mı?
   2. **İskan ve Enerji Sınıfı (BDDK Kredi Avantajı):** Binanın yapı kullanma izin belgesi (iskan) ve enerji kimlik belgesi (EKB) sınıfı nedir?
   3. **Gerçek Kredi / Ekspertiz Limiti:** İlan bedeli 2,200,000 TL; bu dairede tam satış bedeli üzerinden mi gösterim yapılıyor ve banka ekspertizinde öngörülen %80–%90 kredi (1,760,000–1,980,000 TL) sorunsuz çıkar mı?
-  4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
-  5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
-
-### 10. İzmir / Buca (Göksu) — 2,250,000 TL | Puan: 77.4/100
-- **İlan Başlığı:** Gerçek İlan Buca Göksu Mahallesi Yüksek Giriş 2+1 Satılık Daire
-- **Ana Link:** https://www.emlakjet.com/ilan/gercek-ilan-buca-goksu-mahallesi-yuksek-giris-21-satilik-daire-19879751
-- **Emsal Kira Çapraz Doğrulama:** Gerçekçi tahmin **23,000 TL/ay** (Emlakjet — Göksu, 5 canlı kiralık ilan: min 17,000 / medyan 23,000 / max 32,000 TL)
-- **Kredi & Nakit Akışı Özeti:** Eski Bina (30+ yaş / %65–%70 Ekspertiz Riski) → Azami Kredi: **1,460,000–1,575,000 TL** | Min. Peşinat: **675,000 TL** | Taksit (120 ay): ~47,059 TL/ay | **Aylık Net Cepten Çıkış:** 24,059 TL (Kira Karşılama: %48.9)
-- **Bölge Primi & Deprem Riski:** 1Y Prim **+%15.0** (Yüksek Potansiyel, Toplam Yatırım Gücü: %27.3) · Deprem/Yaş: **Yüksek Risk** (PGA 0.446g)
-- **Risk Uyarıları:** Yüksek Deprem / Yapısal Risk: 1999 öncesi (28+ yaş) ve yüksek yer ivmesi (PGA 0.446g ≥ 0.40g). Kentsel dönüşüm, karot/zemin raporu ve DASK/ekspertiz riski mutlaka incelenmeli (-6 puan).
-
-  1. **Tapu Niteliği (Mesken mi?):** İlanda `Kat Mülkiyeti` yazıyor; tapuda bağımsız bölüm niteliği kesin olarak **'Mesken'** mi, yoksa depo/ofis/dükkan/bodrum ibaresi var mı?
-  2. **İskan ve Enerji Sınıfı (BDDK Kredi Avantajı):** Binanın yapı kullanma izin belgesi (iskan) ve enerji kimlik belgesi (EKB) sınıfı nedir?
-  3. **Gerçek Kredi / Ekspertiz Limiti:** İlan bedeli 2,250,000 TL; bu dairede tam satış bedeli üzerinden mi gösterim yapılıyor ve banka ekspertizinde öngörülen %65–%70 kredi (1,460,000–1,575,000 TL) sorunsuz çıkar mı?
   4. **İmar Barışı / Takyidat / Haciz Kontrolü:** Taşınmazda imar barışı/yapı kayıt belgesi, belediye yıkım/ceza kaydı, ipotek, haciz, intifa veya tapu şerhi var mı? Web-Tapu güncel takyidat belgesi görebilir miyiz?
   5. **Teslim Durumu ve Gerçek Kira Piyasası:** Daire boş görünüyor; abonelikler (doğalgaz/elektrik/su) aktif mi, aidat/bina borcu var mı ve aynı binadaki güncel kira kontratları kaç TL bandında?
 
@@ -300,7 +299,7 @@
 | Emlakjet | İzmir/Buca (Adatepe) | 1,400,000 | 1+1 / 45 m² | Kat İrtifakı / Düz Giriş (Zemin) | 1+1 net alan yetersiz (45 m² < 55 m²) |
 | Emlakjet | İzmir/Menemen (İnönü) | 2,070,000 | 1+1 / 40 m² | Kat İrtifakı / 2.Kat | 1+1 net alan yetersiz (40 m² < 55 m²) ; Bina yapım aşamasında (oturuma hazır değil) |
 | Emlakjet | İzmir/Menemen (85.yıl Cumhuriyet) | 2,250,000 | 1+1 / 40 m² | Kat Mülkiyeti / 2.Kat | 1+1 net alan yetersiz (40 m² < 55 m²) |
-| Emlakjet | İzmir/Menemen (İnönü) | 2,000,000 | 1+1 / 33 m² | Kat İrtifakı / Düz Giriş (Zemin) | 1+1 net alan yetersiz (33 m² < 55 m²) |
+| Emlakjet | İzmir/Menemen (İnönü) | 2,200,000 | 1+1 / 30 m² | Kat İrtifakı / 3.Kat | 1+1 net alan yetersiz (30 m² < 55 m²) ; Bina yapım aşamasında (oturuma hazır değil) |
 | Emlakjet | Manisa/Salihli (Gaziler) | 2,125,000 | 1+1 / 50 m² | Kat Mülkiyeti / 2.Kat | 1+1 net alan yetersiz (50 m² < 55 m²) |
 | Emlakjet | Manisa/Salihli (Gaziler) | 2,050,000 | 1+1 / 45 m² | Kat Mülkiyeti / 2.Kat | 1+1 net alan yetersiz (45 m² < 55 m²) |
 | Emlakjet | Manisa/Saruhanlı (Cengiz Topel) | 2,100,000 | 1+1 / 50 m² | Kat İrtifakı / Çatı Katı | 1+1 net alan yetersiz (50 m² < 55 m²) ; Konut kredisine uygun değil |
@@ -370,6 +369,7 @@
 | Emlakjet | İstanbul/Avcılar (Mustafa Kemalpaşa) | 2,350,000 | 2+1 / 98 m² | Tapu Kaydı Yok / 5.Kat | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Tapu Kaydı Yok) ; İstanbul deprem kalkanı: 1999 öncesi (28 yaş > 25) bina otomatik elendi ; Anti-yem: Şablon/yem ifadesi tespit edildi ('firmamıza özel kredi') |
 | Emlakjet | İstanbul/Beylikdüzü (Barış) | 2,450,000 | 3+1 / 115 m² | Kat Mülkiyeti / Yüksek Giriş | Yem / Peşinat Şüphesi (İstanbul 1 yaş bina m² ortalamasının %59 altında: 20,416 vs 49,375 TL/m²) ; Anti-yem: Şablon/yem ifadesi tespit edildi ('finans ekibimiz') ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu genel merkez) piyasa ortalamasının %40+ altında 5 adet ilan girmiş |
 | Emlakjet | İzmir/Buca (Şirinkapı) | 3,600,000 | 1+1 / 48 m² | Kat İrtifakı / Yüksek Giriş | Bütçe üstü (3,600,000 TL > 2,250,000 TL) ; 1+1 net alan yetersiz (48 m² < 55 m²) |
+| Emlakjet | İzmir/Menemen (İnönü) | 1,750,000 | 1+1 / 33 m² | Kat İrtifakı / Düz Giriş (Zemin) | 1+1 net alan yetersiz (33 m² < 55 m²) |
 | Emlakjet | İstanbul/Başakşehir (Güvercintepe) | 2,050,000 | 3+1 / 110 m² | Hisseli Tapu / 1.Kat | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Hisseli Tapu) ; Yasaklı tapu türü: hisseli tapu |
 | Emlakjet | İstanbul/Bahçelievler (Zafer) | 2,400,000 | 2+1 / 85 m² | Hisseli Tapu / 5.Kat | Konut kredisine uygun değil ; İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Hisseli Tapu) ; Yasaklı tapu türü: hisseli tapu ; İstanbul deprem kalkanı: 1999 öncesi (28 yaş > 25) bina otomatik elendi |
 | Emlakjet | İstanbul/Beylikdüzü (Barış) | 1,800,000 | 2+1 / 80 m² | Kat Mülkiyeti / Düz Giriş (Zemin) | Yem / Peşinat Şüphesi (İstanbul 5 yaş bina m² ortalamasının %59 altında: 20,000 vs 49,375 TL/m²) |
@@ -397,6 +397,7 @@
 | Emlakjet | İstanbul/Küçükçekmece (Cumhuriyet) | 1,980,000 | 2+1 / 90 m² | Kat İrtifakı / 2.Kat | İstanbul kalkanı: Yalnızca Kat Mülkiyeti (iskanlı) kabul edilir (Kat İrtifakı) ; İstanbul deprem kalkanı: 1999 öncesi (31 yaş > 25) bina otomatik elendi |
 | Emlakjet | İstanbul/Beylikdüzü (Yakuplu) | 1,650,000 | 2+1 / 100 m² | Kat Mülkiyeti / 5.Kat | Yem / Peşinat Şüphesi (İstanbul 1 yaş bina m² ortalamasının %64 altında: 15,000 vs 41,958 TL/m²) ; Anti-yem: Genç bina (1 yaş) piyasa ort. %65 altında ve somut daire bilgisi yetersiz/çelişkili ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu genel merkez) piyasa ortalamasının %40+ altında 5 adet ilan girmiş |
 | Emlakjet | İstanbul/Beylikdüzü (Yakuplu) | 1,500,000 | 1+1 / 75 m² | Kat Mülkiyeti / 5.Kat | Yem / Peşinat Şüphesi (İstanbul 1 yaş bina m² ortalamasının %55 altında: 18,750 vs 41,958 TL/m²) ; Anti-yem: Genç bina (1 yaş) piyasa ort. %57 altında ve somut daire bilgisi yetersiz/çelişkili ; Anti-yem (Ofis): Aynı emlak ofisi (ofis:sahin insaat ve sirketler grubu genel merkez) piyasa ortalamasının %40+ altında 5 adet ilan girmiş |
+| Emlakjet | Aydın/Kuşadası (Değirmendere) | 1,800,000 | Stüdyo(1+0) / 40 m² | Kat İrtifakı / Düz Giriş (Zemin) | Stüdyo / 1+0 daire elendi |
 | Hepsiemlak | Manisa/Salihli (Sağlık) | 1,450,000 | 2+1 / 70 m² | Hisseli Tapu / 5. Kat | Tapu uygun değil (Hisseli Tapu — Kat Mülkiyeti/Kat İrtifakı şart) ; Yasaklı tapu türü: hisseli tapu |
 | Hepsiemlak | Manisa/Turgutlu (Atatürk) | 1,750,000 | 2+1 / 67 m² | Kat Mülkiyeti / Yüksek Giriş | Komple/ağır tadilat gerektiriyor |
 | Hepsiemlak | İzmir/Buca (Adatepe) | 1,510,000 | 2+1 / 87 m² | Yabancıdan / 1. Kat | Tapu uygun değil (Yabancıdan — Kat Mülkiyeti/Kat İrtifakı şart) ; Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili daire seçenekleri') ; Anti-yem: Genç bina (1 yaş) piyasa ort. %54 altında ve somut daire bilgisi yetersiz/çelişkili |
@@ -407,3 +408,9 @@
 | Sahibinden | Manisa/Ahmetli (Altıeylül) | 1,700,000 | 3+1 / 149 m² | Kat İrtifakı / 2. Kat | Kaba inşaat / yapım aşamasında (oturuma hazır değil) ; Bina yapım aşamasında (oturuma hazır değil) |
 | Sahibinden | İzmir/Buca (Adatepe) | 1,510,000 | 2+1 / 90 m² | Kat İrtifakı / 2. Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili') ; Anti-yem: Genç bina (0 yaş) piyasa ort. %61 altında ve somut daire bilgisi yetersiz/çelişkili |
 | Sahibinden | İzmir/Buca (Atatürk) | 1,750,000 | 2+1 / 70 m² | Kat Mülkiyeti / 2. Kat | Anti-yem: Şablon/yem ifadesi tespit edildi ('kira garantili') |
+| Emlakjet | İzmir/Buca (Çamlıkule) | 2,199,000 | 2+0 / 50 m² | Kat İrtifakı / 2.Kat | Açıklamada 'imar barışı' geçiyor |
+| Emlakjet | İzmir/Tire (Ketenci) | 2,100,000 | 3+1 / 100 m² | Müstakil Tapulu / 4.Kat | Tapu uygun değil (Müstakil Tapulu — Kat Mülkiyeti/Kat İrtifakı şart) ; Komple/ağır tadilat gerektiriyor |
+| Emlakjet | İzmir/Karabağlar (Şehitler) | 1,049,000 | Stüdyo(1+0) / 22 m² | Kat Mülkiyeti / Yüksek Giriş | Stüdyo / 1+0 daire elendi ; Konut kredisine uygun değil |
+| Emlakjet | İzmir/Konak (Mehmet Akif) | 2,090,000 | 2+1 / 92 m² | Müstakil Tapulu / Düz Giriş (Zemin) | Tapu uygun değil (Müstakil Tapulu — Kat Mülkiyeti/Kat İrtifakı şart) |
+| Emlakjet | İzmir/Karabağlar (Vatan) | 1,740,000 | 2+1 / 75 m² | Kat Mülkiyeti / Bodrum Kat | Bodrum / Giriş Altı Kot kat elendi (Bodrum Kat) |
+| Emlakjet | İzmir/Buca (Mustafa Kemal) | 1,650,000 | 3+1 / 150 m² | Kat Mülkiyeti / 4.Kat | Açıklamada 'imar barışı' geçiyor |
