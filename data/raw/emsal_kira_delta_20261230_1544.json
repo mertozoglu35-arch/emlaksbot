@@ -1,0 +1,14 @@
+[
+  {
+    "il": "İzmir",
+    "ilce": "Menemen",
+    "mahalle": "Genel",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 14900,
+    "medyan_kira_tl": 21000,
+    "max_kira_tl": 33000,
+    "ornek_sayisi": 17,
+    "kaynak": "emlakjet",
+    "not": "Menemen ilçe geneli 1+1 canlı kiralık taraması (17 örnek)"
+  }
+]
