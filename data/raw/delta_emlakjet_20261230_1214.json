@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20011166",
+    "baslik": "Yalçınlar Gayrimenkulde",
+    "fiyat_tl": 2080000,
+    "il": "Manisa",
+    "ilce": "Akhisar",
+    "mahalle": "Efendi",
+    "oda_sayisi": "1+1",
+    "brut_m2": 50,
+    "net_m2": 45,
+    "bulundugu_kat": "3.Kat",
+    "kat_sayisi": 3,
+    "bina_yasi": "1",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat Mülkiyeti",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "30 Aralık 2026",
+    "aciklama": "SATILIK YATIRIMLIK 1+1 DAİRE! Efendi Mahallesi – Efendi Tur Yolu Üzeri Dairemiz, merkezi konumu ve yatırım fırsatıyla satışa sunulmuştur. 1+1 daire Asansörlü bina 3. kat ️ 1 yaşında, yeni daire Aylık 12.500 TL kira getirisi Hazır kiracılı, hemen gelir sağlayan yatırım fırsatı! Detaylı bilgi ve yerinde görmek için bizimle iletişime geçebilirsiniz.",
+    "url": "https://www.emlakjet.com/ilan/yalcinlar-gayrimenkulde-20011166",
+    "ofis_adi": "YALÇINLAR GAYRİMENKUL",
+    "deprem_pga": 0.409,
+    "endeksa_1y_prim_yuzde": 26.0,
+    "mahalle_m2_ort_tl": 34131,
+    "ilce_m2_ort_tl": 29663,
+    "bolge_iskonto_yuzde": null,
+    "ofis_kimligi": "ofis:yalcinlar gayrimenkul"
+  }
+]
