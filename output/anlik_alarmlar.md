@@ -185,3 +185,10 @@
 ## [30.12.2026 08:17] — 1 Yeni Alarm Yakalandı
 
 - **[YENİ İLAN] İzmir/Karabağlar (Gülyaka)** — **2,250,000 TL** | **Puan: 83.5/100** | 1+1, 60 m² net, Kat Mülkiyeti | Emsal Kira: ~21,250 TL (8.8 yıl) | [İlana Git](https://www.emlakjet.com/ilan/uzumcu-okulu-ve-bozyaka-hast-2-dk-yatirima-uygun-bahceli-daire-19231870)
+
+## [30.12.2026 10:44] — E-posta Bildirim Köprüsü (4 Yeni İlan)
+
+- **[YENİ İLAN (Mail) · Sahibinden]** SAĞLIK OCAĞI YAKINI 1+1 D.GAZLI FIRSAT EGE YAŞAM HASTANESİ 1 dk — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-saglik-ocagi-yakini-1-plus1-d.gazli-firsat-ege-yasam-hastanesi-1-dk-1359226084/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Akhisar Hilaliye caddesi 3+1 — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-akhisar-hilaliye-caddesi-3-plus1-1359135347/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** Kethüda Mahallesinde Satılık Daire — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-kethuda-mahallesinde-satilik-daire-1359109415/detay)
+- **[YENİ İLAN (Mail) · Sahibinden]** AYDIN NAZİLLİ SÜMER MAHALLESİNDE SATILIK 1+1 DAİRE! — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-aydin-nazilli-sumer-mahallesinde-satilik-1-plus1-daire-1359261245/detay)
