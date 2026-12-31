@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20259153",
+    "baslik": "Fatih Mahallesi 1+1 50 M2 Bahçe Katı Satılık 20 Yıllık Daire",
+    "fiyat_tl": 1990000,
+    "il": "İstanbul",
+    "ilce": "Esenler",
+    "mahalle": "Fatih",
+    "oda_sayisi": "1+1",
+    "brut_m2": 60,
+    "net_m2": 50,
+    "bulundugu_kat": "Bodrum Kat",
+    "kat_sayisi": 5,
+    "bina_yasi": "16-20",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Kiracı Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "31 Aralık 2026",
+    "aciklama": "ZİRVE GAYRİMENKUL FATİH MAHALLESİ MERKEZİ KONUMDA METROYA 100 METRE MESAFEDE ÜÇYÜZLÜ MEYDANDA BAĞCILAR DEVLET HASTANESİNE YÜRÜME MESAFESİNDE 1+1 50 M2 MUTFAK AYRI YATIRIMLIK KİRACILI 2005 YAPIM YILI",
+    "url": "https://www.emlakjet.com/ilan/fatih-mahallesi-11-50-m2-bahce-kati-satilik-20-yillik-daire-20259153",
+    "ofis_adi": "Zirve Gayrimenkul",
+    "deprem_pga": 0.367,
+    "endeksa_1y_prim_yuzde": 42.0,
+    "mahalle_m2_ort_tl": 49029,
+    "ilce_m2_ort_tl": 63309,
+    "bolge_iskonto_yuzde": 32.0,
+    "ofis_kimligi": "ofis:zirve gayrimenkul"
+  }
+]
