@@ -1,8 +1,8 @@
 {
-  "son_guncelleme": "2026-12-31T04:21:58",
-  "son_kontrol_zamani": "2026-12-31T04:21:58",
+  "son_guncelleme": "2026-12-31T08:14:59",
+  "son_kontrol_zamani": "2026-12-31T08:14:59",
   "son_degisiklik_zamani": "2026-12-30T19:15:15",
-  "toplam_taranan_detay": 406,
+  "toplam_taranan_detay": 407,
   "tekillestirilen_toplam": 346,
   "uygun_ilan_sayisi": 101,
   "elenen_ilan_sayisi": 245,
@@ -2464,6 +2464,12 @@
           "ilan_id": "19885839",
           "fiyat_tl": 2200000,
           "url": "https://www.emlakjet.com/ilan/yildirim-mah-dutluyol-uzeri-satilik-daire-19885839"
+        },
+        {
+          "portal": "emlakjet",
+          "ilan_id": "20258239",
+          "fiyat_tl": 2250000,
+          "url": "https://www.emlakjet.com/ilan/yildirim-mahallesinde-satilik-arakat-21-daire-20258239"
         }
       ],
       "tekil_anahtar": "2cddf060c8",
