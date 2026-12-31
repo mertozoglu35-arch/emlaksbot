@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-31T15:45:01",
-  "son_kontrol_zamani": "2026-12-31T15:45:01",
+  "son_guncelleme": "2026-12-31T16:06:15",
+  "son_kontrol_zamani": "2026-12-31T16:06:15",
   "son_degisiklik_zamani": "2026-12-31T11:16:01",
   "toplam_taranan_detay": 409,
   "tekillestirilen_toplam": 347,
@@ -5368,13 +5368,13 @@
         "Kredi uygunluğu ilanda 'Bilinmiyor' — bankadan ekspertiz/kredi uygunluğu teyit edilmeli"
       ],
       "ilk_gorulme": "2026-12-11T22:34:06",
-      "fiyat_degisimi_tl": -25000,
+      "fiyat_degisimi_tl": 0,
       "durum_degisimi": "MEVCUT",
-      "fiyat_degisimi_yuzde": 1.3,
-      "onceki_fiyat_tl": 1950000,
+      "fiyat_degisimi_yuzde": 0.0,
+      "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": "2026-12-30T15:46:30",
       "son_24_saatte_yeni": false,
-      "son_24_saatte_fiyat_dustu": true
+      "son_24_saatte_fiyat_dustu": false
     },
     {
       "portal": "hepsiemlak",
