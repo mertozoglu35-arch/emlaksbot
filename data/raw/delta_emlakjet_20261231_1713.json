@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20260025",
+    "baslik": "Satılık Bahce Kat Daire Sultangazi Cebeci Mahallesi Kartal Emlaktan",
+    "fiyat_tl": 1650000,
+    "il": "İstanbul",
+    "ilce": "Sultangazi",
+    "mahalle": "Cebeci",
+    "oda_sayisi": "2+1",
+    "brut_m2": 75,
+    "net_m2": 70,
+    "bulundugu_kat": "Bahçe Katı",
+    "kat_sayisi": 6,
+    "bina_yasi": "0 (Oturuma Hazır)",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Tapu Kaydı Yok",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "31 Aralık 2026",
+    "aciklama": "merkez konum haseki hastanesi sultangazi belediyesi hükümet binası emniyet kaymakamlık ulaşıma yürüme mesafe",
+    "url": "https://www.emlakjet.com/ilan/satilik-bahce-kat-daire-sultangazi-cebeci-mahallesi-kartal-emlaktan-20260025",
+    "ofis_adi": "Kartal Emlak",
+    "deprem_pga": 0.287,
+    "endeksa_1y_prim_yuzde": 31.0,
+    "mahalle_m2_ort_tl": 54874,
+    "ilce_m2_ort_tl": 51564,
+    "bolge_iskonto_yuzde": 60.0,
+    "ofis_kimligi": "ofis:kartal emlak"
+  }
+]
