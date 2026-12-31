@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "17752016",
+    "baslik": "Acill Konak Ulubatlı Mah.de 120m2 Arsa İçerisinde Tek Katlı Çatılı Müstakil Ev",
+    "fiyat_tl": 2250000,
+    "il": "İzmir",
+    "ilce": "Konak",
+    "mahalle": "Ulubatlı",
+    "oda_sayisi": "2+1",
+    "brut_m2": 120,
+    "net_m2": 100,
+    "bulundugu_kat": "Müstakil",
+    "kat_sayisi": 1,
+    "bina_yasi": "21 Ve Üzeri",
+    "isitma": "Isıtma Yok",
+    "tapu_durumu": "Müstakil Tapulu",
+    "krediye_uygun": "Bilinmiyor",
+    "esyali": "",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "30 Kasım 2026",
+    "aciklama": "UÇAN EMLAK'DAN KONAK ULUBATLI MAHALLESİNDE 120M2 ARSA İÇERİSİNDE BAHÇELİ İÇERİSİNDE 2+1 EV ANA YOL YAKINI SATILIK MÜSTAKİL EV KONUM İTİBARİYLE;OTOBÜS DOLMUŞ DURAK GÜZERGAHLARINA,KURUMSAL MARKETLERE,SAĞLIK OCAĞINA VB.YERLERE YAKIN MESAFEDEDİR. DAİRENİZİ BEĞENİN GERİSİNİ BİZE BIRAKIN TAPU İŞLEMLERİNİZ EKİBİMİZ TARAFINDAN TAPU TESLİMİNE KADAR TAKİP EDİLMEKTEDİR SATIŞ YETKİLİSİ EROL DURSUN TEL: Ara - Ara OFİSİMİZ ONAT CADDESİ UÇAN YOL HOMEROS BULVARINDADIR UÇAN EMLAK",
+    "url": "https://www.emlakjet.com/ilan/acill-konak-ulubatli-mah-de-120m2-arsa-icerisinde-tek-katli-catili-mustakil-ev-17752016",
+    "ofis_adi": "UÇAN EMLAK",
+    "deprem_pga": 0.459,
+    "endeksa_1y_prim_yuzde": 15.0,
+    "mahalle_m2_ort_tl": 27323,
+    "ilce_m2_ort_tl": 48745,
+    "bolge_iskonto_yuzde": 31.0,
+    "ofis_kimligi": "ofis:ucan emlak"
+  }
+]
