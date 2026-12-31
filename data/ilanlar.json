@@ -1,6 +1,6 @@
 {
-  "son_guncelleme": "2026-12-31T19:15:08",
-  "son_kontrol_zamani": "2026-12-31T19:15:08",
+  "son_guncelleme": "2026-12-31T19:44:53",
+  "son_kontrol_zamani": "2026-12-31T19:44:53",
   "son_degisiklik_zamani": "2026-12-31T11:16:01",
   "toplam_taranan_detay": 410,
   "tekillestirilen_toplam": 348,
@@ -8306,7 +8306,7 @@
       "fiyat_degisimi_yuzde": 0.0,
       "onceki_fiyat_tl": null,
       "son_fiyat_dususu_tarihi": null,
-      "son_24_saatte_yeni": true,
+      "son_24_saatte_yeni": false,
       "son_24_saatte_fiyat_dustu": false
     },
     {
