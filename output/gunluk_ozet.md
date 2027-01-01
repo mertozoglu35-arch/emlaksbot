@@ -1,15 +1,18 @@
 # İzmir, Ege & İstanbul Yatırımlık Konut Günlük Fırsat Özeti
 
-- **Tarama Tarihi:** 01.01.2027 09:15
+- **Tarama Tarihi:** 01.01.2027 18:15
 - **Bütçe Limiti (`config.json`):** Ege ≤ **2,250,000 TL** | İstanbul ≤ **2,500,000 TL** (Öncelikli eşik: ≤ 1,500,000 TL)
 - **Canlı Veri Özeti:** 3 portal taraması → **412 canlı detay sayfası** → **349 tekilleştirilmiş ilan** → **102 kriter içi fırsat** | **247 elenen riskli/uygunsuz ilan**
-- **Öne Çıkanlar:** **15 adet 75+ puanlı** ilan | **1 yeni düşen** | **0 fiyatı kırılan**
+- **Öne Çıkanlar:** **15 adet 75+ puanlı** ilan | **0 yeni düşen** | **1 fiyatı kırılan**
 
 ## Portal Durumu ve Veri Doğrulama Notları
 - **Sahibinden (`sahibinden.com`):** Yerel hibrit tarayıcı + resmi e-posta bildirim köprüsü (son 3 gün, tekilleştirmeli) ile takip edilir.
 - **Emlakjet (`emlakjet.com`):** 7/24 bulut Playwright motoru ile İzmir, Manisa, yakın Aydın ve İstanbul (15 ilçe, Esenyurt hariç) En Yeni sıralamada ilk 3 sayfa delta taraması yapılır.
 - **Hepsiemlak (`hepsiemlak.com`):** Bulut Playwright taraması + resmi e-posta bildirim köprüsü ile takip edilir.
 - **Tekilleştirme (Cross-Portal):** Aynı dairenin birden fazla portalda yayınlandığı kayıtlar otomatik olarak eşleştirilip tekilleştirilir.
+
+## Fiyatı Kırılan İlanlar
+- **Manisa/Turgutlu Yıldırım** — 1,999,999 TL (-49,001 TL düşüş) | Puan: **68.5** | [İlan Linki](https://www.emlakjet.com/ilan/agabey-den-mustafa-kemal-mahallesinde-satilik-kusursuz-daire-son-4-gun-pazarlik-yok-20230239)
 
 ## En Yüksek Puanlı İlk 10 Fırsat Karşılaştırma Tablosu
 
