@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20262864",
+    "baslik": "Hiba Gayrimenkulden Satılık",
+    "fiyat_tl": 2400000,
+    "il": "İstanbul",
+    "ilce": "Sultangazi",
+    "mahalle": "İsmetpaşa",
+    "oda_sayisi": "2+1",
+    "brut_m2": 85,
+    "net_m2": 75,
+    "bulundugu_kat": "Çatı Katı",
+    "kat_sayisi": 4,
+    "bina_yasi": "26-30",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Hisseli Tapu",
+    "krediye_uygun": "Hayır",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Mülk Sahibi Oturuyor",
+    "aidat": null,
+    "ilan_tarihi": "01 Ocak 2027",
+    "aciklama": "İsmetpaşa mh acil satılık Detayli bilgi için arayınız",
+    "url": "https://www.emlakjet.com/ilan/hiba-gayrimenkulden-satilik-20262864",
+    "ofis_adi": "HİBA İNSAAT & GAYRİMENKUL",
+    "deprem_pga": 0.287,
+    "endeksa_1y_prim_yuzde": 42.0,
+    "mahalle_m2_ort_tl": 49452,
+    "ilce_m2_ort_tl": 51564,
+    "bolge_iskonto_yuzde": 43.0,
+    "ofis_kimligi": "ofis:hiba insaat gayrimenkul"
+  }
+]
