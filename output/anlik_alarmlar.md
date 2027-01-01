@@ -192,3 +192,7 @@
 - **[YENİ İLAN (Mail) · Sahibinden]** Akhisar Hilaliye caddesi 3+1 — Fiyat ilanda · 3+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-akhisar-hilaliye-caddesi-3-plus1-1359135347/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** Kethüda Mahallesinde Satılık Daire — Fiyat ilanda | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-kethuda-mahallesinde-satilik-daire-1359109415/detay)
 - **[YENİ İLAN (Mail) · Sahibinden]** AYDIN NAZİLLİ SÜMER MAHALLESİNDE SATILIK 1+1 DAİRE! — Fiyat ilanda · 1+1 | [İlana Git](https://www.sahibinden.com/ilan/emlak-konut-satilik-aydin-nazilli-sumer-mahallesinde-satilik-1-plus1-daire-1359261245/detay)
+
+## [01.01.2027 09:15] — 1 Yeni Alarm Yakalandı
+
+- **[YENİ İLAN] İstanbul/Küçükçekmece (Mehmet Akif)** — **2,500,000 TL** | **Puan: 86.7/100** | 1+1, 65 m² net, Kat Mülkiyeti | Emsal Kira: ~21,500 TL (9.7 yıl) | [İlana Git](https://www.emlakjet.com/ilan/11-yeni-yapi-satilik-genis-ferah-bahce-kat-daire-20261148)

@@ -1,0 +1,14 @@
+[
+  {
+    "il": "İstanbul",
+    "ilce": "Küçükçekmece",
+    "mahalle": "Mehmet Akif",
+    "oda_tipi": "1+1",
+    "min_kira_tl": 17000,
+    "medyan_kira_tl": 21500,
+    "max_kira_tl": 27000,
+    "ornek_sayisi": 4,
+    "kaynak": "emlakjet",
+    "not": "Küçükçekmece Mehmet Akif 1+1 canlı kiralık taraması (4 örnek)"
+  }
+]
