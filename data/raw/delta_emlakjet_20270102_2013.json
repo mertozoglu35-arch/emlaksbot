@@ -1,0 +1,33 @@
+[
+  {
+    "portal": "emlakjet",
+    "ilan_id": "20265685",
+    "baslik": "Rota 35 Den Satılık 1+1 Daire Yüksek Zemin Seyrek Menemen",
+    "fiyat_tl": 1970000,
+    "il": "İzmir",
+    "ilce": "Menemen",
+    "mahalle": "İnönü",
+    "oda_sayisi": "1+1",
+    "brut_m2": 45,
+    "net_m2": 40,
+    "bulundugu_kat": "Yüksek Giriş",
+    "kat_sayisi": 4,
+    "bina_yasi": "0 (Yapım Aşamasında)",
+    "isitma": "Kombi Doğalgaz",
+    "tapu_durumu": "Kat İrtifakı",
+    "krediye_uygun": "Evet",
+    "esyali": "Eşyasız",
+    "kullanim_durumu": "Boş",
+    "aidat": null,
+    "ilan_tarihi": "02 Ocak 2027",
+    "aciklama": "ROTA 35 GAYRIMENKULDEN MENEMEN SEYREK’TE TAPUSU HAZIR YÜKSEK GIRIŞ 1 + 1 SATILIK DAIRE DAIREMIZ MAYIS AYINDA TESLIM EDILECEKTIR TAPUSU HAZIR HEMEN DEVIR TESLIM YAPILIR DAIREMIZIN KONUMU ECZANE VE OTOBÜS DURAĞINA 100 METRE SEYREK ILKÖĞRETIM OKULU’NA ISE 300 METRE MESAFEDE DETAYLAR IÇIN ARAYABILIRSINIZ",
+    "url": "https://www.emlakjet.com/ilan/rota-35-den-satilik-11-daire-yuksek-zemin-seyrek-menemen-20265685",
+    "ofis_adi": "ROTA 35 GAYRİMENKUL",
+    "deprem_pga": 0.397,
+    "endeksa_1y_prim_yuzde": 11.0,
+    "mahalle_m2_ort_tl": 48842,
+    "ilce_m2_ort_tl": 50044,
+    "bolge_iskonto_yuzde": 10.0,
+    "ofis_kimligi": "ofis:rota 35 gayrimenkul"
+  }
+]
